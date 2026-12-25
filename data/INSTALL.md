@@ -44,7 +44,9 @@ Install the native GSL and OpenGL development packages. On Ubuntu:
 ```sh
 sudo apt-get install build-essential libgsl-dev libgl-dev libegl1 libgl1-mesa-dri \
   libglu1-mesa-dev libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 libxcb-image0 \
-  libxcb-keysyms1 libxcb-render-util0 libxcb-xkb1
+  libxcb-keysyms1 libxcb-render-util0 libxcb-xkb1 libxcb-xinerama0 libxcb-glx0 \
+  libxcb-randr0 libxcb-render0 libxcb-shape0 libxcb-shm0 libxcb-sync1 libxcb-util1 \
+  libxcb-xfixes0 libx11-xcb1 libxrender1 libxext6 libxi6 libsm6 libice6 libfontconfig1
 mkdir build-release
 cd build-release
 qmake ../alphaplot.pro CONFIG+=release

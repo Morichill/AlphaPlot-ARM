@@ -37,15 +37,18 @@ QIcon Surface3D::getItemIcon() {
 
 QString Surface3D::getItemTooltip() { return getItemName(); }
 
-void Surface3D::setfunctiondata(
+bool Surface3D::setfunctiondata(
     QList<QPair<QPair<double, double>, double>> *data,
     const Graph3DCommon::Function3DData &funcdata) {
+  if (!data) return false;
+
   DataBlockSurface3D *block = new DataBlockSurface3D(data, funcdata);
   graph_->addSeries(block->getdataseries());
   data_ << block;
   block->setgradient(block->getdataseries(), Graph3DCommon::Gradient::BBRY);
   block->getdataseries()->setColorStyle(Q3DTheme::ColorStyleRangeGradient);
   emit dataAdded();
+  return true;
 }
 
 void Surface3D::setmatrixdatamodel(Matrix *matrix) {
@@ -467,8 +470,7 @@ void Surface3D::loadplot(XmlStreamReader *xmlreader, QList<Table *> tabs,
         funcdata.zu = zu;
         funcdata.xpoints = xpoints;
         funcdata.ypoints = ypoints;
-        setfunctiondata(app->generateFunction3ddata(funcdata), funcdata);
-        loadseries = true;
+        loadseries = setfunctiondata(app->generateFunction3ddata(funcdata), funcdata);
       }
     }
 

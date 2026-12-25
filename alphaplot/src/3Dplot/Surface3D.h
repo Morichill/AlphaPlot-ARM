@@ -34,7 +34,7 @@ class Surface3D : public QObject {
   QSurface3DSeries::DrawFlag getSurfaceMeshType(
       QSurface3DSeries *series) const;
 
-  void setfunctiondata(QList<QPair<QPair<double, double>, double>> *data,
+  bool setfunctiondata(QList<QPair<QPair<double, double>, double>> *data,
                        const Graph3DCommon::Function3DData &funcdata);
   void setmatrixdatamodel(Matrix *matrix);
   Q3DSurface *getGraph() const;

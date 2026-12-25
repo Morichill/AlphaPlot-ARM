@@ -31,6 +31,8 @@
 #define _ISOC99_SOURCE
 
 #include "MuParserScript.h"
+
+#include "MyParser.h"
 #include "MuParserScripting.h"
 #include "future/core/column/Column.h"
 #include "Table.h"
@@ -194,27 +196,7 @@ MuParserScript::MuParserScript(ScriptingEnv *environment, const QString &code,
   m_parser.SetVarFactory(variableFactory, this);
 
   // Set locale accordingly
-  QSettings settings;
-  settings.beginGroup("General");
-  QString localestring = settings.value("Locale", QLocale::system().name()).toString();
-  settings.endGroup();
-  QLocale locale;
-  (localestring == QLocale::system().name()) ? locale = QLocale::system()
-  : (localestring == QLocale::c().name())    ? locale = QLocale::c()
-  : (localestring == QLocale(QLocale::German).name())
-      ? locale = QLocale(QLocale::German)
-  : (localestring == QLocale(QLocale::French).name())
-      ? locale = QLocale(QLocale::French)
-      : locale = QLocale::system();
-  QChar decimalseperator = locale.decimalPoint().at(0);
-  QChar groupseperator = locale.groupSeparator().at(0);
-  QChar argseperator = QChar(',');
-  if(decimalseperator != QChar(',') && groupseperator != QChar(','))
-    argseperator = QChar(',');
-  else if(decimalseperator != QChar(';') && groupseperator != QChar(';'))
-    argseperator = QChar(';');
-  m_parser.SetDecSep(locale.decimalPoint().at(0).toLatin1());
-  m_parser.SetThousandsSep(locale.groupSeparator().at(0).toLatin1());
+  MyParser::configureLocale(m_parser);
 
   // redefine characters for operators to include ";"
   static const char opChars[] =
@@ -232,7 +214,8 @@ MuParserScript::MuParserScript(ScriptingEnv *environment, const QString &code,
   // statement separation needs lower precedence than everything else;
   // assignment has precedence
   // -1, everything else defined in mu::Parser has non-negative precedence
-  m_parser.DefineOprt(";", statementSeparator, -2);
+  if (m_parser.GetArgSep() != ';')
+    m_parser.DefineOprt(";", statementSeparator, -2);
 
   // aliases for _pi and _e
   m_parser.DefineConst("pi", M_PI);
@@ -811,7 +794,8 @@ bool MuParserScript::compile(bool asFunction) {
     intermediate.remove(commentStart, intermediate.size() - commentStart);
 
   // simplify statement separators
-  intermediate.replace(QRegularExpression("([;\\n]\\s*)+"), ", ");
+  const QString separator = QString(QChar::fromLatin1(m_parser.GetArgSep())) + ' ';
+  intermediate.replace(QRegularExpression("([;\\n]\\s*)+"), separator);
 
   // recursively translate legacy functions col(), tablecol() and cell()
   if (Context && Context->inherits("Table"))

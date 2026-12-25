@@ -1709,9 +1709,6 @@ Layout3D *ApplicationWindow::newPlot3D(const QString &formula, const double xl,
                                        const double xr, const double yl,
                                        const double yr, const double zl,
                                        const double zr) {
-  QString label = generateUniqueName(tr("Graph"));
-
-  Layout3D *layout = newGraph3D(Graph3DCommon::Plot3DType::Surface, label);
   Graph3DCommon::Function3DData funcdata;
   funcdata.function = formula;
   funcdata.xl = xl;
@@ -1722,8 +1719,11 @@ Layout3D *ApplicationWindow::newPlot3D(const QString &formula, const double xl,
   funcdata.zu = zr;
   funcdata.xpoints = 50;
   funcdata.ypoints = 50;
-  layout->getSurface3DModifier()->setfunctiondata(
-      generateFunction3ddata(funcdata), funcdata);
+  auto *data = generateFunction3ddata(funcdata);
+  if (!data) return nullptr;
+
+  Layout3D *layout = newGraph3D(Graph3DCommon::Plot3DType::Surface);
+  layout->getSurface3DModifier()->setfunctiondata(data, funcdata);
 
   emit modified();
   return layout;
@@ -1743,11 +1743,10 @@ Layout3D *ApplicationWindow::newPlot3D(const QString &caption,
                                        const double zr) {
   Layout3D *layout = newPlot3D(formula, xl, xr, yl, yr, zl, zr);
 
-  QString label = caption;
-  while (alreadyUsedName(label)) label = layout->name();
-
-  layout->setWindowTitle(label);
-  layout->setName(label);
+  if (layout && !caption.isEmpty() && !alreadyUsedName(caption)) {
+    layout->setWindowTitle(caption);
+    layout->setName(caption);
+  }
   return layout;
 }
 
@@ -6475,40 +6474,28 @@ ApplicationWindow::generateFunctiondata(const int type,
 QList<QPair<QPair<double, double>, double>>
     *ApplicationWindow::generateFunction3ddata(
         const Graph3DCommon::Function3DData &funcdata) {
-  QList<QPair<QPair<double, double>, double>> *data =
-      new QList<QPair<QPair<double, double>, double>>();
-  QString name = "surface3d";
+  if (funcdata.xpoints < 2 || funcdata.ypoints < 2) return nullptr;
+
+  auto data = std::make_unique<QList<QPair<QPair<double, double>, double>>>();
+  data->reserve(static_cast<qsizetype>(funcdata.xpoints) * funcdata.ypoints);
   std::unique_ptr<Script> script(
-      scriptEnv->newScript(funcdata.function, 0, name));
-  QObject::connect(script.get(),
-                   SIGNAL(error(const QString &, const QString &, int)), this,
-                   SLOT(scriptError(const QString &, const QString &, int)));
-  const double points = funcdata.xpoints;
-  const double xstep =
-      (funcdata.xu - funcdata.xl) / static_cast<double>(points - 1);
-  const double ystep =
-      (funcdata.yu - funcdata.yl) / static_cast<double>(points - 1);
-  for (int i = 0; i < points; i++) {
-    double x = qMin(funcdata.xu, i * xstep + funcdata.xl);
-    for (int j = 0; j < points; j++) {
-      double y = qMin(funcdata.yu, j * ystep + funcdata.yl);
-      script->setDouble(x, QString("x").toUtf8().constData());
-      script->setDouble(y, QString("y").toUtf8().constData());
-      QVariant result = script->eval();
-      if (result.type() != QVariant::Double) {
-        delete data;
-        data = nullptr;
-        return data;
-      } else {
-        QPair<QPair<double, double>, double> tuple;
-        tuple.first.first = x;
-        tuple.first.second = y;
-        tuple.second = result.toDouble();
-        data->append(tuple);
-      }
+      scriptEnv->newScript(funcdata.function, nullptr, "surface3d"));
+  connect(script.get(), &Script::error, this, &ApplicationWindow::scriptError);
+
+  const double xstep = (funcdata.xu - funcdata.xl) / (funcdata.xpoints - 1);
+  const double ystep = (funcdata.yu - funcdata.yl) / (funcdata.ypoints - 1);
+  for (int i = 0; i < funcdata.xpoints; ++i) {
+    const double x = qMin(funcdata.xu, i * xstep + funcdata.xl);
+    if (!script->setDouble(x, "x")) return nullptr;
+    for (int j = 0; j < funcdata.ypoints; ++j) {
+      const double y = qMin(funcdata.yu, j * ystep + funcdata.yl);
+      if (!script->setDouble(y, "y")) return nullptr;
+      const QVariant result = script->eval();
+      if (result.userType() != QMetaType::Double) return nullptr;
+      data->append(qMakePair(qMakePair(x, y), result.toDouble()));
     }
   }
-  return data;
+  return data.release();
 }
 
 void ApplicationWindow::clearLogInfo() {

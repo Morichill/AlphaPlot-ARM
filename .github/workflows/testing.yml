@@ -62,7 +62,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libgsl-dev libgl-dev libegl1 libgl1-mesa-dri libglu1-mesa-dev \
             libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \
-            libxcb-render-util0 libxcb-xkb1 xvfb xauth
+            libxcb-render-util0 libxcb-xkb1 libxcb-xinerama0 libxcb-glx0 libxcb-randr0 \
+            libxcb-render0 libxcb-shape0 libxcb-shm0 libxcb-sync1 libxcb-util1 libxcb-xfixes0 libxcb-xinput0 \
+            libx11-xcb1 libxrender1 libxext6 libxi6 libsm6 libice6 libfontconfig1 xvfb xauth
+          ldd "$(qmake -query QT_INSTALL_PLUGINS)/platforms/libqxcb.so" | awk '/not found/{print; missing=1} END{exit missing}'
 
       - name: Audit translation coverage
         if: matrix.os == 'ubuntu-24.04'
@@ -109,7 +112,10 @@ jobs:
           else
             qmake ../alphaplot.pro CONFIG+=release
             make -j2
-            xvfb-run -a ./alphaplot/alphaplot --smoke-test="$TARGET_CPU" --lang=zh
+            if ! QT_DEBUG_PLUGINS=1 xvfb-run -a ./alphaplot/alphaplot --smoke-test="$TARGET_CPU" --lang=zh > smoke-test.log 2>&1; then
+              tail -n 50 smoke-test.log
+              exit 1
+            fi
           fi
 
       - name: Build and smoke test on Windows

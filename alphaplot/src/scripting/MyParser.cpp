@@ -28,7 +28,11 @@
  ***************************************************************************/
 #include "MyParser.h"
 
+#include <QLocale>
+#include <QSettings>
+
 MyParser::MyParser() : Parser() {
+  configureLocale(*this);
   DefineConst("pi", M_PI);
   DefineConst("Pi", M_PI);
   DefineConst("PI", M_PI);
@@ -47,6 +51,25 @@ MyParser::MyParser() : Parser() {
   DefineFun("gamma", gamma);
   DefineFun("gammaln", gammaln);
   DefineFun("hazard", hazard);
+}
+
+void MyParser::configureLocale(mu::Parser &parser) {
+  const QSettings settings;
+  const QLocale systemLocale = QLocale::system();
+  const QString saved = settings.value("General/Locale", systemLocale.name()).toString();
+  const QLocale locale = saved == systemLocale.name() ? systemLocale : QLocale(saved);
+
+  const QString decimal = locale.decimalPoint();
+  const QString grouping = locale.groupSeparator();
+  const char decimalSeparator = decimal.isEmpty() ? '.' : decimal.at(0).toLatin1();
+  const char groupSeparator = grouping.isEmpty() ? '\0' : grouping.at(0).toLatin1();
+  const char argumentSeparator = decimalSeparator == ',' ? ';' : ',';
+  const bool useGrouping = settings.value("General/LocaleUseGroupSeparator", true).toBool();
+  parser.SetDecSep(decimalSeparator ? decimalSeparator : '.');
+  parser.SetArgSep(argumentSeparator);
+  parser.SetThousandsSep(useGrouping && groupSeparator != argumentSeparator
+                             ? groupSeparator
+                             : '\0');
 }
 
 QStringList MyParser::functionsList() {

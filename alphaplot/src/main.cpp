@@ -36,6 +36,7 @@
 #include "Table.h"
 #include "core/IconLoader.h"
 #include "globals.h"
+#include "scripting/MyParser.h"
 
 /*page style Coding Style
   The following rules are not used everywhere (yet), but are
@@ -251,11 +252,16 @@ int main(int argc, char** argv) {
       success = false;
     }
     if (args.contains("--check-3d")) {
-      auto* layout = mw->newPlot3D("x*y", -1, 1, -1, 1, -1, 1);
-      auto* graph = layout->getAbstractGraph();
       mw->show();
       app->processEvents();
-      if (!graph->hasContext() || graph->renderToImage(0, QSize(320, 240)).isNull()) {
+      MyParser parser;
+      const QString function = parser.GetArgSep() == ';' ? "max(x*y;0,5)"
+                                                         : "max(x*y,0.5)";
+      auto* layout = mw->newPlot3D(function, -1, 1, -1, 1, -1, 1);
+      auto* graph = layout ? layout->getAbstractGraph() : nullptr;
+      app->processEvents();
+      if (!graph || !graph->hasContext() ||
+          graph->renderToImage(0, QSize(320, 240)).isNull()) {
         qCritical("Unable to render a 3D surface using OpenGL");
         success = false;
       }

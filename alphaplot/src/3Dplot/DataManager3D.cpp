@@ -234,28 +234,19 @@ void DataBlockSurface3D::regenerateDataBlockValue() {
 
 void DataBlockSurface3D::regenerateDataBlockFunction(
     QList<QPair<QPair<double, double>, double> > *data) {
-  int points = funcData_.xpoints;
-  valueDataArray_->reserve(points);
-  for (int i = 0; i < points * points;) {
-    // create a new row
-    QSurfaceDataRow *newRow = new QSurfaceDataRow(points);
-    // get pointer to firsr row
-    QSurfaceDataItem *newRowPtr = &newRow->first();
-    for (int j = 0; j < points; j++) {
-      double x = data->at(i).first.first;
-      double y = data->at(i).first.second;
-      double z = data->at(i).second;
-      newRowPtr->setPosition(QVector3D(y, z, x));
-      newRowPtr++;
-      i++;
+  valueDataArray_->reserve(funcData_.xpoints);
+  qsizetype index = 0;
+  for (int row = 0; row < funcData_.xpoints; ++row) {
+    auto *surfaceRow = new QSurfaceDataRow(funcData_.ypoints);
+    for (auto &point : *surfaceRow) {
+      const auto &sample = data->at(index++);
+      point.setPosition(QVector3D(sample.first.second, sample.second,
+                                  sample.first.first));
     }
-    *valueDataArray_ << newRow;
+    valueDataArray_->append(surfaceRow);
   }
-  // delete data
-  data->clear();
   delete data;
 
-  // prepare data
   valueDataProxy_->resetArray(valueDataArray_);
   dataSeries_->setDataProxy(valueDataProxy_);
 }
