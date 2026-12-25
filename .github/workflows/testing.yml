@@ -56,7 +56,9 @@ jobs:
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update
-          sudo apt-get install -y libgsl-dev libgl-dev libglu1-mesa-dev libxkbcommon-x11-0 libxcb-cursor0 xvfb xauth
+          sudo apt-get install -y libgsl-dev libgl-dev libegl1 libgl1-mesa-dri libglu1-mesa-dev \
+            libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \
+            libxcb-render-util0 libxcb-xkb1 xvfb xauth
 
       - name: Audit translation coverage
         if: matrix.os == 'ubuntu-24.04'
@@ -84,6 +86,11 @@ jobs:
           $gsl = Join-Path $env:VCPKG_INSTALLATION_ROOT "installed/$env:VCPKG_TRIPLET"
           "GSL_ROOT=$gsl" >> $env:GITHUB_ENV
           Join-Path $gsl bin >> $env:GITHUB_PATH
+          $jomZip = Join-Path $env:RUNNER_TEMP jom.zip
+          $jomDir = Join-Path $env:RUNNER_TEMP jom
+          Invoke-WebRequest 'https://download.qt.io/official_releases/jom/jom_1_1_5.zip' -OutFile $jomZip -MaximumRetryCount 3
+          Expand-Archive $jomZip -DestinationPath $jomDir
+          $jomDir >> $env:GITHUB_PATH
 
       - name: Build and smoke test on Unix
         if: runner.os != 'Windows'
@@ -109,7 +116,7 @@ jobs:
           Set-Location ci-build
           qmake ../alphaplot.pro CONFIG+=release
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          nmake /NOLOGO
+          jom -j3
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $app = Get-ChildItem alphaplot -Recurse -Filter alphaplot.exe | Select-Object -First 1
           $env:QT_QPA_PLATFORM = 'offscreen'

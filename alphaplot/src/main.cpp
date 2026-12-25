@@ -222,7 +222,7 @@ int main(int argc, char** argv) {
       success = false;
     } else {
       constexpr double testValue = 42.25;
-      table->setCell(0, 0, testValue);
+      table->setCellValue(0, 0, testValue);
       if (table->cell(0, 0) != testValue) {
         qCritical("The initial table did not preserve the numeric value");
         success = false;

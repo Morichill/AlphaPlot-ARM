@@ -42,7 +42,9 @@ the matching Qt and GSL runtime libraries.
 Install the native GSL and OpenGL development packages. On Ubuntu:
 
 ```sh
-sudo apt-get install build-essential libgsl-dev libgl-dev libglu1-mesa-dev libxkbcommon-x11-0 libxcb-cursor0
+sudo apt-get install build-essential libgsl-dev libgl-dev libegl1 libgl1-mesa-dri \
+  libglu1-mesa-dev libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 libxcb-image0 \
+  libxcb-keysyms1 libxcb-render-util0 libxcb-xkb1
 mkdir build-release
 cd build-release
 qmake ../alphaplot.pro CONFIG+=release
@@ -70,7 +72,7 @@ open alphaplot/alphaplot.app
 
 ## Validation
 
-The smoke test checks startup, table creation, the compiled architecture and
+The smoke test checks startup, a numeric table edit, the compiled architecture and
 embedded translation catalogs. It accepts `--smoke-test=x86_64` or
 `--smoke-test=arm64`. Add `--lang=zh` to test that the Chinese catalog is applied.
 On Linux CI it runs via Xvfb.
