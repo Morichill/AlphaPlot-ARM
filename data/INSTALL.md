@@ -52,8 +52,9 @@ make -j2
 ./alphaplot/alphaplot
 ```
 
-Qt Data Visualization uses OpenGL. AlphaPlot defaults to X11 when a display
-is available. You can select a platform explicitly with `QT_QPA_PLATFORM`.
+On Linux, AlphaPlot defaults to X11 when an X11 display is available. You can
+select a platform explicitly with `QT_QPA_PLATFORM`. On all platforms the 3D
+module selects the OpenGL backend by default. [Qt Data Visualization known issues](https://doc.qt.io/qt-6.8/qtdatavisualization-known-issues.html)
 
 ## macOS
 
@@ -75,7 +76,7 @@ open alphaplot/alphaplot.app
 The smoke test checks startup, a numeric table edit, the compiled architecture and
 embedded translation catalogs. It accepts `--smoke-test=x86_64` or
 `--smoke-test=arm64`. Add `--lang=zh` to test that the Chinese catalog is applied.
-On Linux CI it runs via Xvfb.
+On Linux CI it runs via Xvfb. Add `--check-3d` on a desktop with an OpenGL context to render a test surface.
 
 Set the interface language in Preferences and restart, or start with
 `--lang=CODE`. The available codes include `en`, `ru`, `be`, `zh` (Simplified

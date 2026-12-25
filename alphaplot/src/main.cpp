@@ -31,6 +31,7 @@
 #include <cstdlib>
 #include <typeinfo>
 
+#include "3Dplot/Layout3D.h"
 #include "ApplicationWindow.h"
 #include "Table.h"
 #include "core/IconLoader.h"
@@ -173,6 +174,10 @@ static void loadTranslations(QApplication& app, const QStringList& args,
 int main(int argc, char** argv) {
   qInstallMessageHandler(logOutput);
 
+  // The Qt 6 Data Visualization module requires the OpenGL RHI backend.
+  if (!qEnvironmentVariableIsSet("QSG_RHI_BACKEND"))
+    qputenv("QSG_RHI_BACKEND", "opengl");
+
 #if defined(Q_OS_LINUX) || defined(Q_OS_FREEBSD)
   // Prefer X11 when available because Qt Data Visualization needs OpenGL.
   if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM") &&
@@ -216,7 +221,10 @@ int main(int argc, char** argv) {
 
   if (smokeTest) {
     const QString architecture = args.first().mid(smokeTestPrefix.size());
-    bool success = architecture == QSysInfo::buildCpuArchitecture();
+    const QString builtArchitecture = QSysInfo::buildCpuArchitecture();
+    bool success = architecture == builtArchitecture;
+    if (!success)
+      qCritical("Expected %s, built %s", qPrintable(architecture), qPrintable(builtArchitecture));
     if (!table || table->numRows() < 1 || table->numCols() < 1) {
       qCritical("The initial table has no editable cells");
       success = false;
@@ -241,6 +249,16 @@ int main(int argc, char** argv) {
         QCoreApplication::translate("ApplicationWindow", "&File") == "&File") {
       qCritical("The Chinese translation was not applied");
       success = false;
+    }
+    if (args.contains("--check-3d")) {
+      auto* layout = mw->newPlot3D("x*y", -1, 1, -1, 1, -1, 1);
+      auto* graph = layout->getAbstractGraph();
+      mw->show();
+      app->processEvents();
+      if (!graph->hasContext() || graph->renderToImage(0, QSize(320, 240)).isNull()) {
+        qCritical("Unable to render a 3D surface using OpenGL");
+        success = false;
+      }
     }
     delete mw;
     return success ? EXIT_SUCCESS : EXIT_FAILURE;

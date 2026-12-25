@@ -10,6 +10,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: alphaplot-build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: ${{ matrix.os }} / ${{ matrix.cpu }}
@@ -120,5 +124,7 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $app = Get-ChildItem alphaplot -Recurse -Filter alphaplot.exe | Select-Object -First 1
           $env:QT_QPA_PLATFORM = 'offscreen'
-          $test = Start-Process $app.FullName -ArgumentList "--smoke-test=$env:TARGET_CPU", "--lang=zh" -Wait -PassThru -WindowStyle Hidden
+          $log = Join-Path $PWD smoke-test.log
+          $test = Start-Process $app.FullName -ArgumentList "--smoke-test=$env:TARGET_CPU", "--lang=zh" -RedirectStandardError $log -Wait -PassThru -WindowStyle Hidden
+          Get-Content $log
           exit $test.ExitCode
