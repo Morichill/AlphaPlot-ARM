@@ -1,5 +1,4 @@
 QMAKE_PROJECT_DEPTH = 0
-linux-g++-64: libsuff=64
 
 include(../../config.pri)
 TARGET = exp_saturation
@@ -10,12 +9,7 @@ CONFIG += release
 DESTDIR = ../
 
 INSTALLS += target
-unix {
-    contains(CONFIG, flatpak): target.path = /app/lib$${libsuff}/AlphaPlot/plugins
-    else: target.path = /usr/lib$${libsuff}/AlphaPlot/plugins
-}
-win32: target.path = ../../output/plugins
-
-
+target.path = $$plugins.path
+unix:contains(CONFIG, flatpak): target.path = /app/lib/AlphaPlot/plugins
 
 SOURCES = exp_saturation.c

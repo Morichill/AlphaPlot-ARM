@@ -1440,11 +1440,11 @@ Are you sure you want to continue?</source>
     </message>
     <message>
         <source>&amp;Next</source>
-        <translation type="obsolete">&amp;Следующее</translation>
+        <translation type="unfinished">&amp;Следующее</translation>
     </message>
     <message>
         <source>&amp;Previous</source>
-        <translation type="obsolete">&amp;Предыдущее</translation>
+        <translation type="unfinished">&amp;Предыдущее</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10530"/>
@@ -1699,7 +1699,7 @@ Are you sure you want to continue?</source>
     </message>
     <message>
         <source>Print</source>
-        <translation type="obsolete">Печать</translation>
+        <translation type="unfinished">Печать</translation>
     </message>
     <message>
         <source>Backward</source>
@@ -3427,7 +3427,7 @@ Are you sure you want to continue?</source>
     </message>
     <message>
         <source>Windows</source>
-        <translation type="obsolete">Окна</translation>
+        <translation type="unfinished">Окна</translation>
     </message>
     <message>
         <source>Folders</source>
@@ -3528,7 +3528,7 @@ Are you sure you want to continue?</source>
     </message>
     <message>
         <source>Text</source>
-        <translation type="obsolete">Текст</translation>
+        <translation type="unfinished">Текст</translation>
     </message>
     <message>
         <source>Data</source>
@@ -4230,7 +4230,7 @@ Various parts of this file may not be displayed as expected.</source>
     </message>
     <message>
         <source>Released</source>
-        <translation type="obsolete">Дата релиза</translation>
+        <translation type="unfinished">Дата релиза</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="7922"/>
@@ -5593,7 +5593,7 @@ Various parts of this file may not be displayed as expected.</source>
     <name>AsciiTableImportFilter</name>
     <message>
         <source>Table</source>
-        <translation type="obsolete">Таблица</translation>
+        <translation type="unfinished">Таблица</translation>
     </message>
 </context>
 <context>
@@ -6321,58 +6321,58 @@ Various parts of this file may not be displayed as expected.</source>
     <name>Column</name>
     <message>
         <source>column type missing</source>
-        <translation type="obsolete">Не установлен тип колонки</translation>
+        <translation type="unfinished">Не установлен тип колонки</translation>
     </message>
     <message>
         <source>column type invalid</source>
-        <translation type="obsolete">Не правильный тип колонки</translation>
+        <translation type="unfinished">Не правильный тип колонки</translation>
     </message>
     <message>
         <source>column mode missing</source>
-        <translation type="obsolete">Формат колонки отсутсвует</translation>
+        <translation type="unfinished">Формат колонки отсутсвует</translation>
     </message>
     <message>
         <source>column mode invalid</source>
-        <translation type="obsolete">Не правильный формат колонки</translation>
+        <translation type="unfinished">Не правильный формат колонки</translation>
     </message>
     <message>
         <source>column type or mode invalid</source>
-        <translation type="obsolete">Не правильный тип или формат колонки</translation>
+        <translation type="unfinished">Не правильный тип или формат колонки</translation>
     </message>
     <message>
         <source>column plot designation invalid</source>
-        <translation type="obsolete">Не правильное обозначение длля построения колонки</translation>
+        <translation type="unfinished">Не правильное обозначение длля построения колонки</translation>
     </message>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">неизвестный элемент &apos;%1&apos;</translation>
+        <translation type="unfinished">неизвестный элемент '%1'</translation>
     </message>
     <message>
         <source>no column element found</source>
-        <translation type="obsolete">не найден элемент колонки</translation>
+        <translation type="unfinished">не найден элемент колонки</translation>
     </message>
     <message>
         <source>invalid or missing start or end row</source>
-        <translation type="obsolete">не правильный или отсутствующий элемент в начале или конце</translation>
+        <translation type="unfinished">не правильный или отсутствующий элемент в начале или конце</translation>
     </message>
     <message>
         <source>invalid or missing row type</source>
-        <translation type="obsolete">не правильный или не заданный тип ряда</translation>
+        <translation type="unfinished">не правильный или не заданный тип ряда</translation>
     </message>
     <message>
         <source>invalid or missing row index</source>
-        <translation type="obsolete">не правильный или потерянный индекс ряда</translation>
+        <translation type="unfinished">не правильный или потерянный индекс ряда</translation>
     </message>
     <message>
         <source>invalid row value</source>
-        <translation type="obsolete">неверное значение в ряду</translation>
+        <translation type="unfinished">неверное значение в ряду</translation>
     </message>
 </context>
 <context>
     <name>ColumnStringIO</name>
     <message>
         <source>as string</source>
-        <translation type="obsolete">как строку</translation>
+        <translation type="unfinished">как строку</translation>
     </message>
 </context>
 <context>
@@ -7049,7 +7049,7 @@ The following special codes can be used:
     <name>ControlTabs</name>
     <message>
         <source>Control Tabs</source>
-        <translation type="obsolete">Вкладки управления</translation>
+        <translation type="unfinished">Вкладки управления</translation>
     </message>
     <message>
         <source>Description</source>
@@ -7057,15 +7057,15 @@ The following special codes can be used:
     </message>
     <message>
         <source>go to previous column</source>
-        <translation type="obsolete">К предыдущей колонке</translation>
+        <translation type="unfinished">К предыдущей колонке</translation>
     </message>
     <message>
         <source>go to next column</source>
-        <translation type="obsolete">К следующей колонке</translation>
+        <translation type="unfinished">К следующей колонке</translation>
     </message>
     <message>
         <source>Appl&amp;y</source>
-        <translation type="obsolete">Приме&amp;нить</translation>
+        <translation type="unfinished">Приме&amp;нить</translation>
     </message>
     <message>
         <source>Name:</source>
@@ -7077,17 +7077,17 @@ The following special codes can be used:
     </message>
     <message>
         <source>Type</source>
-        <translation type="obsolete">Тип</translation>
+        <translation type="unfinished">Тип</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply new type and format to all selected columns&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Применить новый тип и формат ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Применить новый тип и формат ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Type:</source>
@@ -7098,10 +7098,10 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select the column type&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите тип колонки&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите тип колонки&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Format:</source>
@@ -7112,10 +7112,10 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Choose the display format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите формат отображения&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите формат отображения&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Decimal Digits:</source>
@@ -7126,10 +7126,10 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Enter the number of displayed decimal digits&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите число отображаемых десятичных знаков&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите число отображаемых десятичных знаков&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Numbers are</source>
@@ -7137,21 +7137,21 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>since</source>
-        <translation type="obsolete">Начало</translation>
+        <translation type="unfinished">Начало</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Information about the selected type and format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Информация о выбранном типе и формате&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Информация о выбранном типе и формате&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Formula</source>
-        <translation type="obsolete">Формула</translation>
+        <translation type="unfinished">Формула</translation>
     </message>
     <message>
         <source>Formula:</source>
@@ -7162,44 +7162,44 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply the formula to all selected cells&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Применить формулу ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Применить формулу ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a column reference to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите ссылку на колонку, для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите ссылку на колонку, для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Insert the column reference into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Вставка ссылки на колонку в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Вставка ссылки на колонку в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Add</source>
-        <translation type="obsolete">Добавить</translation>
+        <translation type="unfinished">Добавить</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a function to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите функцию для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите функцию для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -7645,7 +7645,7 @@ p, li { white-space: pre-wrap; }
     <name>Double2StringFilter</name>
     <message>
         <source>missing or invalid format attribute(s)</source>
-        <translation type="obsolete">не заданы или не правильные параметры формата</translation>
+        <translation type="unfinished">не заданы или не правильные параметры формата</translation>
     </message>
 </context>
 <context>
@@ -7735,6 +7735,10 @@ p, li { white-space: pre-wrap; }
         <location filename="../../libscidavis/src/ErrDialog.cpp" line="194"/>
         <source>Error Bars</source>
         <translation type="unfinished">Штрихи ошибок</translation>
+    </message>
+    <message>
+        <source>The selected columns have different numbers of rows!</source>
+        <translation type="unfinished">Выбранные колонки имеют разное число строк!</translation>
     </message>
 </context>
 <context>
@@ -12047,7 +12051,7 @@ Do you want to insert cells?</source>
     <name>MatrixControlTabs</name>
     <message>
         <source>Control Tabs</source>
-        <translation type="obsolete">Вкладки управления</translation>
+        <translation type="unfinished">Вкладки управления</translation>
     </message>
     <message>
         <source>Coordinates</source>
@@ -12055,7 +12059,7 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>Appl&amp;y</source>
-        <translation type="obsolete">Приме&amp;нить</translation>
+        <translation type="unfinished">Приме&amp;нить</translation>
     </message>
     <message>
         <source>Format</source>
@@ -12066,10 +12070,10 @@ Do you want to insert cells?</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply new type and format to all selected columns&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Применить новый тип и формат ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Применить новый тип и формат ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Format:</source>
@@ -12080,10 +12084,10 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Choose the display format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите формат отображения&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите формат отображения&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Decimal Digits:</source>
@@ -12094,24 +12098,24 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Enter the number of displayed decimal digits&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите число отображаемых десятичных знаков&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите число отображаемых десятичных знаков&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Information about the selected type and format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Информация о выбранном типе и формате&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Информация о выбранном типе и формате&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Formula</source>
-        <translation type="obsolete">Формула</translation>
+        <translation type="unfinished">Формула</translation>
     </message>
     <message>
         <source>Formula:</source>
@@ -12122,44 +12126,44 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply the formula to all selected cells&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Применить формулу ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Применить формулу ко всем выбранным колонкам&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a column reference to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите ссылку на колонку, для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите ссылку на колонку, для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Insert the column reference into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Вставка ссылки на колонку в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Вставка ссылки на колонку в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Add</source>
-        <translation type="obsolete">Добавить</translation>
+        <translation type="unfinished">Добавить</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a function to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Выберите функцию для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Выберите функцию для вставки в формулу&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -12323,23 +12327,23 @@ p, li { white-space: pre-wrap; }
     <name>MatrixView</name>
     <message>
         <source>Decimal</source>
-        <translation type="obsolete">Десятичный</translation>
+        <translation type="unfinished">Десятичный</translation>
     </message>
     <message>
         <source>Scientific (e)</source>
-        <translation type="obsolete">Научный (e)</translation>
+        <translation type="unfinished">Научный (e)</translation>
     </message>
     <message>
         <source>Scientific (E)</source>
-        <translation type="obsolete">Научный (E)</translation>
+        <translation type="unfinished">Научный (E)</translation>
     </message>
     <message>
         <source>Automatic (e)</source>
-        <translation type="obsolete">Автоматический (e)</translation>
+        <translation type="unfinished">Автоматический (e)</translation>
     </message>
     <message>
         <source>Automatic (E)</source>
-        <translation type="obsolete">Автоматический (E)</translation>
+        <translation type="unfinished">Автоматический (E)</translation>
     </message>
 </context>
 <context>
@@ -14901,7 +14905,7 @@ p, li { white-space: pre-wrap; }
     <name>QObject</name>
     <message>
         <source>&amp;Remove</source>
-        <translation type="obsolete">&amp;Удалить</translation>
+        <translation type="unfinished">&amp;Удалить</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11886"/>
@@ -14911,7 +14915,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>%1: move column %2 from position %3 to %4</source>
-        <translation type="obsolete">%1: переместить колонку %2 с позиции %3 на %4. {1:?} {2 ?} {3 ?} {4?}</translation>
+        <translation type="unfinished">%1: переместить колонку %2 с позиции %3 на %4. {1:?} {2 ?} {3 ?} {4?}</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/globals.cpp" line="160"/>
@@ -16287,7 +16291,7 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>Could not write to file: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Please verify that you have the right to write to this location!</source>
-        <translation type="obsolete">Невозможно выполнить записать в файл: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Пожалуйста, проверьте, есть ли у Вас права на запись в данное место!</translation>
+        <translation type="unfinished">Невозможно выполнить записать в файл: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Пожалуйста, проверьте, есть ли у Вас права на запись в данное место!</translation>
     </message>
     <message>
         <source>Go to Cell</source>
@@ -16685,43 +16689,43 @@ Do you want to insert cells?</source>
     <name>TableView</name>
     <message>
         <source>Numeric</source>
-        <translation type="obsolete">Цифровой</translation>
+        <translation type="unfinished">Цифровой</translation>
     </message>
     <message>
         <source>Text</source>
-        <translation type="obsolete">Текст</translation>
+        <translation type="unfinished">Текст</translation>
     </message>
     <message>
         <source>days</source>
-        <translation type="obsolete">дни</translation>
+        <translation type="unfinished">дни</translation>
     </message>
     <message>
         <source>hours</source>
-        <translation type="obsolete">часы</translation>
+        <translation type="unfinished">часы</translation>
     </message>
     <message>
         <source>Decimal</source>
-        <translation type="obsolete">Десятичный</translation>
+        <translation type="unfinished">Десятичный</translation>
     </message>
     <message>
         <source>Scientific (e)</source>
-        <translation type="obsolete">Научный (e)</translation>
+        <translation type="unfinished">Научный (e)</translation>
     </message>
     <message>
         <source>Scientific (E)</source>
-        <translation type="obsolete">Научный (E)</translation>
+        <translation type="unfinished">Научный (E)</translation>
     </message>
     <message>
         <source>Format:</source>
-        <translation type="obsolete">Формат:</translation>
+        <translation type="unfinished">Формат:</translation>
     </message>
     <message>
         <source>Automatic (e)</source>
-        <translation type="obsolete">Автоматический (e)</translation>
+        <translation type="unfinished">Автоматический (e)</translation>
     </message>
     <message>
         <source>Automatic (E)</source>
-        <translation type="obsolete">Автоматический (E)</translation>
+        <translation type="unfinished">Автоматический (E)</translation>
     </message>
 </context>
 <context>
@@ -18862,43 +18866,43 @@ Do you want to insert cells?</source>
     <name>future::Folder</name>
     <message>
         <source>Column %1</source>
-        <translation type="obsolete">Колонка %1</translation>
+        <translation type="unfinished">Колонка %1</translation>
     </message>
 </context>
 <context>
     <name>future::Matrix</name>
     <message>
         <source>Cu&amp;t</source>
-        <translation type="obsolete">В&amp;ырезать</translation>
+        <translation type="unfinished">В&amp;ырезать</translation>
     </message>
     <message>
         <source>&amp;Copy</source>
-        <translation type="obsolete">&amp;Копировать</translation>
+        <translation type="unfinished">&amp;Копировать</translation>
     </message>
     <message>
         <source>Past&amp;e</source>
-        <translation type="obsolete">&amp;Вставить</translation>
+        <translation type="unfinished">&amp;Вставить</translation>
     </message>
     <message>
         <source>Clea&amp;r</source>
         <comment>clear selection</comment>
-        <translation type="obsolete">&amp;Очистить</translation>
+        <translation type="unfinished">&amp;Очистить</translation>
     </message>
     <message>
         <source>Assign &amp;Formula</source>
-        <translation type="obsolete">З&amp;адать формулу</translation>
+        <translation type="unfinished">З&amp;адать формулу</translation>
     </message>
     <message>
         <source>Recalculate</source>
-        <translation type="obsolete">Пересчитать</translation>
+        <translation type="unfinished">Пересчитать</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="obsolete">Выделить все</translation>
+        <translation type="unfinished">Выделить все</translation>
     </message>
     <message>
         <source>&amp;Go to Cell</source>
-        <translation type="obsolete">&amp;Перейти к ячейке</translation>
+        <translation type="unfinished">&amp;Перейти к ячейке</translation>
     </message>
     <message>
         <source>&amp;Dimensions</source>
@@ -18907,79 +18911,79 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>&amp;Insert Empty Columns</source>
-        <translation type="obsolete">&amp;Вставить пустые колонки</translation>
+        <translation type="unfinished">&amp;Вставить пустые колонки</translation>
     </message>
     <message>
         <source>Remo&amp;ve Columns</source>
-        <translation type="obsolete">Удалить &amp;колонки</translation>
+        <translation type="unfinished">Удалить &amp;колонки</translation>
     </message>
     <message>
         <source>Clea&amp;r Columns</source>
-        <translation type="obsolete">&amp;Очистить колонки</translation>
+        <translation type="unfinished">&amp;Очистить колонки</translation>
     </message>
     <message>
         <source>&amp;Add Columns</source>
-        <translation type="obsolete">&amp;Добавить колонки</translation>
+        <translation type="unfinished">&amp;Добавить колонки</translation>
     </message>
     <message>
         <source>&amp;Insert Empty Rows</source>
-        <translation type="obsolete">&amp;Вставить пустые строки</translation>
+        <translation type="unfinished">&amp;Вставить пустые строки</translation>
     </message>
     <message>
         <source>Remo&amp;ve Rows</source>
-        <translation type="obsolete">&amp;Удалить строки</translation>
+        <translation type="unfinished">&amp;Удалить строки</translation>
     </message>
     <message>
         <source>Clea&amp;r Rows</source>
-        <translation type="obsolete">С&amp;тереть строки</translation>
+        <translation type="unfinished">С&amp;тереть строки</translation>
     </message>
     <message>
         <source>&amp;Add Rows</source>
-        <translation type="obsolete">&amp;Добавить строки</translation>
+        <translation type="unfinished">&amp;Добавить строки</translation>
     </message>
     <message>
         <source>&amp;Matrix</source>
-        <translation type="obsolete">&amp;Матрица</translation>
+        <translation type="unfinished">&amp;Матрица</translation>
     </message>
     <message>
         <source>Go to Cell</source>
-        <translation type="obsolete">Перейти к ячейке</translation>
+        <translation type="unfinished">Перейти к ячейке</translation>
     </message>
     <message>
         <source>Enter column</source>
-        <translation type="obsolete">Введите столбец</translation>
+        <translation type="unfinished">Введите столбец</translation>
     </message>
     <message>
         <source>Enter row</source>
-        <translation type="obsolete">Введите строку</translation>
+        <translation type="unfinished">Введите строку</translation>
     </message>
     <message>
         <source>invalid row or column count</source>
-        <translation type="obsolete">неправильное число строк или столбцов</translation>
+        <translation type="unfinished">неправильное число строк или столбцов</translation>
     </message>
     <message>
         <source>invalid or missing row index</source>
-        <translation type="obsolete">не правильный или потерянный индекс ряда</translation>
+        <translation type="unfinished">не правильный или потерянный индекс ряда</translation>
     </message>
     <message>
         <source>invalid or missing column index</source>
-        <translation type="obsolete">Не правильный или потерянный индекс колонки</translation>
+        <translation type="unfinished">Не правильный или потерянный индекс колонки</translation>
     </message>
     <message>
         <source>invalid column width</source>
-        <translation type="obsolete">Не правильная ширина колонки</translation>
+        <translation type="unfinished">Не правильная ширина колонки</translation>
     </message>
     <message>
         <source>Hide Controls</source>
-        <translation type="obsolete">Скрыть элементы управления</translation>
+        <translation type="unfinished">Скрыть элементы управления</translation>
     </message>
     <message>
         <source>Show Controls</source>
-        <translation type="obsolete">ПОказать элементы управления</translation>
+        <translation type="unfinished">ПОказать элементы управления</translation>
     </message>
     <message>
         <source>Matrix</source>
-        <translation type="obsolete">Матрица</translation>
+        <translation type="unfinished">Матрица</translation>
     </message>
     <message>
         <source>Alt+Q</source>
@@ -18999,121 +19003,121 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>&amp;Transpose</source>
-        <translation type="obsolete">&amp;Транспонировать</translation>
+        <translation type="unfinished">&amp;Транспонировать</translation>
     </message>
     <message>
         <source>&amp;Duplicate</source>
         <comment>duplicate matrix</comment>
-        <translation type="obsolete">&amp;Дублировать</translation>
+        <translation type="unfinished">&amp;Дублировать</translation>
     </message>
     <message>
         <source>Images</source>
-        <translation type="obsolete">Изображения</translation>
+        <translation type="unfinished">Изображения</translation>
     </message>
     <message>
         <source>Import image from file</source>
-        <translation type="obsolete">Импорт изображения из файла</translation>
+        <translation type="unfinished">Импорт изображения из файла</translation>
     </message>
     <message>
         <source>%1: apply formula to selection</source>
-        <translation type="obsolete">%1: применить формулу к выделенной области</translation>
+        <translation type="unfinished">%1: применить формулу к выделенной области</translation>
     </message>
     <message>
         <source>Import image...</source>
-        <translation type="obsolete">Импорт изображения...</translation>
+        <translation type="unfinished">Импорт изображения...</translation>
     </message>
     <message>
         <source>Matrix %1</source>
-        <translation type="obsolete">Матрица %1</translation>
+        <translation type="unfinished">Матрица %1</translation>
     </message>
 </context>
 <context>
     <name>future::SortDialog</name>
     <message>
         <source>Sorting Options</source>
-        <translation type="obsolete">Опции сортировки</translation>
+        <translation type="unfinished">Опции сортировки</translation>
     </message>
     <message>
         <source>Sort columns</source>
-        <translation type="obsolete">Сортировать колонки</translation>
+        <translation type="unfinished">Сортировать колонки</translation>
     </message>
     <message>
         <source>Separately</source>
-        <translation type="obsolete">Раздельно</translation>
+        <translation type="unfinished">Раздельно</translation>
     </message>
     <message>
         <source>Together</source>
-        <translation type="obsolete">Совместно</translation>
+        <translation type="unfinished">Совместно</translation>
     </message>
     <message>
         <source>Order</source>
-        <translation type="obsolete">Порядок</translation>
+        <translation type="unfinished">Порядок</translation>
     </message>
     <message>
         <source>Ascending</source>
-        <translation type="obsolete">По возрастанию</translation>
+        <translation type="unfinished">По возрастанию</translation>
     </message>
     <message>
         <source>Descending</source>
-        <translation type="obsolete">По убыванию</translation>
+        <translation type="unfinished">По убыванию</translation>
     </message>
     <message>
         <source>Leading column</source>
-        <translation type="obsolete">Ведущая колонка</translation>
+        <translation type="unfinished">Ведущая колонка</translation>
     </message>
     <message>
         <source>&amp;Sort</source>
-        <translation type="obsolete">&amp;Сортировать</translation>
+        <translation type="unfinished">&amp;Сортировать</translation>
     </message>
     <message>
         <source>&amp;Close</source>
-        <translation type="obsolete">&amp;Закрыть</translation>
+        <translation type="unfinished">&amp;Закрыть</translation>
     </message>
 </context>
 <context>
     <name>future::Table</name>
     <message>
         <source>%1: apply formula to selection</source>
-        <translation type="obsolete">%1: применить формулу к выделенной области</translation>
+        <translation type="unfinished">%1: применить формулу к выделенной области</translation>
     </message>
     <message>
         <source>&amp;Table</source>
-        <translation type="obsolete">&amp;Таблица</translation>
+        <translation type="unfinished">&amp;Таблица</translation>
     </message>
     <message>
         <source>S&amp;et Column(s) As</source>
-        <translation type="obsolete">Назначить колонк&amp;у(-ки) в качестве</translation>
+        <translation type="unfinished">Назначить колонк&amp;у(-ки) в качестве</translation>
     </message>
     <message>
         <source>Fi&amp;ll Selection with</source>
-        <translation type="obsolete">&amp;Заполнить выбранное</translation>
+        <translation type="unfinished">&amp;Заполнить выбранное</translation>
     </message>
     <message>
         <source>Cu&amp;t</source>
-        <translation type="obsolete">В&amp;ырезать</translation>
+        <translation type="unfinished">В&amp;ырезать</translation>
     </message>
     <message>
         <source>&amp;Copy</source>
-        <translation type="obsolete">&amp;Копировать</translation>
+        <translation type="unfinished">&amp;Копировать</translation>
     </message>
     <message>
         <source>Past&amp;e</source>
-        <translation type="obsolete">&amp;Вставить</translation>
+        <translation type="unfinished">&amp;Вставить</translation>
     </message>
     <message>
         <source>&amp;Mask</source>
         <comment>mask selection</comment>
         <translatorcomment>создать маску из выделения</translatorcomment>
-        <translation type="obsolete">&amp;Маска</translation>
+        <translation type="unfinished">&amp;Маска</translation>
     </message>
     <message>
         <source>&amp;Unmask</source>
         <comment>unmask selection</comment>
-        <translation type="obsolete">&amp;Убрать маску</translation>
+        <translation type="unfinished">&amp;Убрать маску</translation>
     </message>
     <message>
         <source>Assign &amp;Formula</source>
-        <translation type="obsolete">З&amp;адать формулу</translation>
+        <translation type="unfinished">З&amp;адать формулу</translation>
     </message>
     <message>
         <source>Alt+Q</source>
@@ -19122,11 +19126,11 @@ Do you want to insert cells?</source>
     <message>
         <source>Clea&amp;r</source>
         <comment>clear selection</comment>
-        <translation type="obsolete">&amp;Очистить</translation>
+        <translation type="unfinished">&amp;Очистить</translation>
     </message>
     <message>
         <source>Recalculate</source>
-        <translation type="obsolete">Пересчитать</translation>
+        <translation type="unfinished">Пересчитать</translation>
     </message>
     <message>
         <source>Ctrl+Return</source>
@@ -19134,11 +19138,11 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>Row Numbers</source>
-        <translation type="obsolete">Последовательные числа</translation>
+        <translation type="unfinished">Последовательные числа</translation>
     </message>
     <message>
         <source>Random Values</source>
-        <translation type="obsolete">Случайные числа</translation>
+        <translation type="unfinished">Случайные числа</translation>
     </message>
     <message>
         <source>F12</source>
@@ -19146,35 +19150,35 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>Formula Edit Mode</source>
-        <translation type="obsolete">Режим редактирования формулы</translation>
+        <translation type="unfinished">Режим редактирования формулы</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="obsolete">Выделить все</translation>
+        <translation type="unfinished">Выделить все</translation>
     </message>
     <message>
         <source>&amp;Add Column</source>
-        <translation type="obsolete">&amp;Добавить колонку</translation>
+        <translation type="unfinished">&amp;Добавить колонку</translation>
     </message>
     <message>
         <source>append a new column to the table</source>
-        <translation type="obsolete">добавить колонку к страница</translation>
+        <translation type="unfinished">добавить колонку к страница</translation>
     </message>
     <message>
         <source>Clear Table</source>
-        <translation type="obsolete">Очистить таблицу</translation>
+        <translation type="unfinished">Очистить таблицу</translation>
     </message>
     <message>
         <source>Clear Masks</source>
-        <translation type="obsolete">Очистить маски</translation>
+        <translation type="unfinished">Очистить маски</translation>
     </message>
     <message>
         <source>&amp;Sort Table</source>
-        <translation type="obsolete">&amp;Отсортировать таблицу</translation>
+        <translation type="unfinished">&amp;Отсортировать таблицу</translation>
     </message>
     <message>
         <source>&amp;Go to Cell</source>
-        <translation type="obsolete">&amp;Перейти к ячейке</translation>
+        <translation type="unfinished">&amp;Перейти к ячейке</translation>
     </message>
     <message>
         <source>Ctrl+Alt+G</source>
@@ -19191,19 +19195,19 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>&amp;Insert Empty Columns</source>
-        <translation type="obsolete">&amp;Вставить пустые колонки</translation>
+        <translation type="unfinished">&amp;Вставить пустые колонки</translation>
     </message>
     <message>
         <source>Remo&amp;ve Columns</source>
-        <translation type="obsolete">Удалить &amp;колонки</translation>
+        <translation type="unfinished">Удалить &amp;колонки</translation>
     </message>
     <message>
         <source>Clea&amp;r Columns</source>
-        <translation type="obsolete">&amp;Очистить колонки</translation>
+        <translation type="unfinished">&amp;Очистить колонки</translation>
     </message>
     <message>
         <source>&amp;Add Columns</source>
-        <translation type="obsolete">&amp;Добавить колонки</translation>
+        <translation type="unfinished">&amp;Добавить колонки</translation>
     </message>
     <message>
         <source>X</source>
@@ -19224,43 +19228,43 @@ Do you want to insert cells?</source>
         <source>X Error</source>
         <comment>plot designation</comment>
         <translatorcomment>назначения для построения</translatorcomment>
-        <translation type="obsolete">Ошибка по X</translation>
+        <translation type="unfinished">Ошибка по X</translation>
     </message>
     <message>
         <source>Y Error</source>
         <comment>plot designation</comment>
         <translatorcomment>назначение для построения</translatorcomment>
-        <translation type="obsolete">Ошибка по Y</translation>
+        <translation type="unfinished">Ошибка по Y</translation>
     </message>
     <message>
         <source>None</source>
         <comment>plot designation</comment>
         <translatorcomment>назначение для построения</translatorcomment>
-        <translation type="obsolete">Никакой(ая)</translation>
+        <translation type="unfinished">Никакой(ая)</translation>
     </message>
     <message>
         <source>&amp;Normalize Columns</source>
-        <translation type="obsolete">Нормирова&amp;ть колонки</translation>
+        <translation type="unfinished">Нормирова&amp;ть колонки</translation>
     </message>
     <message>
         <source>&amp;Normalize Selection</source>
-        <translation type="obsolete">Нормирова&amp;ть выделение</translation>
+        <translation type="unfinished">Нормирова&amp;ть выделение</translation>
     </message>
     <message>
         <source>&amp;Sort Columns</source>
-        <translation type="obsolete">&amp;Сортировать колонки</translation>
+        <translation type="unfinished">&amp;Сортировать колонки</translation>
     </message>
     <message>
         <source>Column Statisti&amp;cs</source>
-        <translation type="obsolete">&amp;Статистика колонок</translation>
+        <translation type="unfinished">&amp;Статистика колонок</translation>
     </message>
     <message>
         <source>statistics on columns</source>
-        <translation type="obsolete">Статистика на колонках</translation>
+        <translation type="unfinished">Статистика на колонках</translation>
     </message>
     <message>
         <source>Change &amp;Type &amp;&amp; Format</source>
-        <translation type="obsolete">Изменить &amp;тип и формат </translation>
+        <translation type="unfinished">Изменить &amp;тип и формат </translation>
     </message>
     <message>
         <source>Ctrl+Alt+O</source>
@@ -19268,47 +19272,47 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>Edit Column &amp;Description</source>
-        <translation type="obsolete">Редактировать &amp;описание колонки</translation>
+        <translation type="unfinished">Редактировать &amp;описание колонки</translation>
     </message>
     <message>
         <source>&amp;Insert Empty Rows</source>
-        <translation type="obsolete">&amp;Вставить пустые строки</translation>
+        <translation type="unfinished">&amp;Вставить пустые строки</translation>
     </message>
     <message>
         <source>Remo&amp;ve Rows</source>
-        <translation type="obsolete">&amp;Удалить строки</translation>
+        <translation type="unfinished">&amp;Удалить строки</translation>
     </message>
     <message>
         <source>Clea&amp;r Rows</source>
-        <translation type="obsolete">О&amp;чистить строки</translation>
+        <translation type="unfinished">О&amp;чистить строки</translation>
     </message>
     <message>
         <source>&amp;Add Rows</source>
-        <translation type="obsolete">&amp;Добавить строки</translation>
+        <translation type="unfinished">&amp;Добавить строки</translation>
     </message>
     <message>
         <source>Row Statisti&amp;cs</source>
-        <translation type="obsolete">&amp;Статистика строк</translation>
+        <translation type="unfinished">&amp;Статистика строк</translation>
     </message>
     <message>
         <source>statistics on rows</source>
-        <translation type="obsolete">статистика на строках</translation>
+        <translation type="unfinished">статистика на строках</translation>
     </message>
     <message>
         <source>Could not write to file: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Please verify that you have the right to write to this location!</source>
-        <translation type="obsolete">Невозможно выполнить записать в файл: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Пожалуйста, проверьте, есть ли у Вас права на запись в данное место!</translation>
+        <translation type="unfinished">Невозможно выполнить записать в файл: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Пожалуйста, проверьте, есть ли у Вас права на запись в данное место!</translation>
     </message>
     <message>
         <source>Go to Cell</source>
-        <translation type="obsolete">Перейти к ячейке</translation>
+        <translation type="unfinished">Перейти к ячейке</translation>
     </message>
     <message>
         <source>Enter column</source>
-        <translation type="obsolete">Введите столбец</translation>
+        <translation type="unfinished">Введите столбец</translation>
     </message>
     <message>
         <source>Enter row</source>
-        <translation type="obsolete">Введите строку</translation>
+        <translation type="unfinished">Введите строку</translation>
     </message>
     <message>
         <source>Set Table Dimensions</source>
@@ -19316,59 +19320,59 @@ Do you want to insert cells?</source>
     </message>
     <message>
         <source>%1: move column %2 from position %3 to %4.</source>
-        <translation type="obsolete">%1: переместить колонку %2 с позиции %3 на %4.</translation>
+        <translation type="unfinished">%1: переместить колонку %2 с позиции %3 на %4.</translation>
     </message>
     <message>
         <source>%1: sort column(s)</source>
-        <translation type="obsolete">%1: сортировать колонку(-ки)</translation>
+        <translation type="unfinished">%1: сортировать колонку(-ки)</translation>
     </message>
     <message>
         <source>invalid row or column count</source>
-        <translation type="obsolete">неправильное число строк или столбцов</translation>
+        <translation type="unfinished">неправильное число строк или столбцов</translation>
     </message>
     <message>
         <source>Column %1</source>
-        <translation type="obsolete">Колонка %1</translation>
+        <translation type="unfinished">Колонка %1</translation>
     </message>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">неизвестный элемент %1</translation>
+        <translation type="unfinished">неизвестный элемент %1</translation>
     </message>
     <message>
         <source>columns attribute and number of read columns do not match</source>
-        <translation type="obsolete">Аттрибуты колонки и число прочитанных колонок не совпадают</translation>
+        <translation type="unfinished">Аттрибуты колонки и число прочитанных колонок не совпадают</translation>
     </message>
     <message>
         <source>no table element found</source>
-        <translation type="obsolete">не найден элемент таблицы</translation>
+        <translation type="unfinished">не найден элемент таблицы</translation>
     </message>
     <message>
         <source>Hide Comments</source>
-        <translation type="obsolete">Скрыть комментарии</translation>
+        <translation type="unfinished">Скрыть комментарии</translation>
     </message>
     <message>
         <source>Show Comments</source>
-        <translation type="obsolete">Показывать комментарии</translation>
+        <translation type="unfinished">Показывать комментарии</translation>
     </message>
     <message>
         <source>Hide Controls</source>
-        <translation type="obsolete">Скрыть элементы управления</translation>
+        <translation type="unfinished">Скрыть элементы управления</translation>
     </message>
     <message>
         <source>Show Controls</source>
-        <translation type="obsolete">ПОказать элементы управления</translation>
+        <translation type="unfinished">ПОказать элементы управления</translation>
     </message>
     <message>
         <source>invalid or missing column index</source>
-        <translation type="obsolete">Не правильный или потерянный индекс колонки</translation>
+        <translation type="unfinished">Не правильный или потерянный индекс колонки</translation>
     </message>
     <message>
         <source>invalid column width</source>
-        <translation type="obsolete">Не правильная ширина колонки</translation>
+        <translation type="unfinished">Не правильная ширина колонки</translation>
     </message>
     <message>
         <source>Table</source>
-        <translation type="obsolete">Таблица</translation>
+        <translation type="unfinished">Таблица</translation>
     </message>
 </context>
 <context>
@@ -21913,6 +21917,104 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <source>For internal consistency reasons the underscore character is replaced with a minus sign.</source>
         <translation type="obsolete">Для обеспечения внутренней согласованности символ подчёркивания был заменён на знак минус.</translation>
+    </message>
+</context>
+<context>
+    <name>AddPlot2DDialog</name>
+    <message>
+        <source> Horizontal Bars</source>
+        <translation type="unfinished">Горизонтальные столбики</translation>
+    </message>
+</context>
+<context>
+    <name>ApplicationSettingsPage</name>
+    <message>
+        <source>Check for new versions at startup</source>
+        <translation type="unfinished">Проверять наличие новых версий при старте</translation>
+    </message>
+    <message>
+        <source>Restart AlphaPlot to apply the interface language.</source>
+        <translation>Перезапустите AlphaPlot, чтобы изменить язык интерфейса.</translation>
+    </message>
+</context>
+<context>
+    <name>AprojHandler</name>
+    <message>
+        <source>File opening error</source>
+        <translation type="unfinished">Ошибка открытия файла</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleWidget</name>
+    <message>
+        <source>Scripting Console</source>
+        <translation type="unfinished">Консоль команд</translation>
+    </message>
+
+</context>
+<context>
+    <name>FittingSettings</name>
+    <message>
+        <source>2 points for linear fits</source>
+        <translation type="unfinished">2 точки для линейного приближения</translation>
+    </message>
+    <message>
+        <source>Parameters Output</source>
+        <translation type="unfinished">Вывод параметров</translation>
+    </message>
+    <message>
+        <source>Write Parameters to Result Log</source>
+        <translation type="unfinished">Записать параметры в журнал результатов</translation>
+    </message>
+</context>
+<context>
+    <name>FolderTreeWidget</name>
+    <message>
+        <source>Please enter a valid name!</source>
+        <translation type="unfinished">Пожалуйста введите корректное название!</translation>
+    </message>
+</context>
+<context>
+    <name>Function2DDialog</name>
+    <message>
+        <source>Start limit error</source>
+        <translation type="unfinished">Ошибка начальной границы</translation>
+    </message>
+    <message>
+        <source>End limit error</source>
+        <translation type="unfinished">Ошибка конечной границы</translation>
+    </message>
+</context>
+<context>
+    <name>GeneralNumericFormatSettings</name>
+    <message>
+        <source>Default Number of Decimal Digits</source>
+        <translation type="unfinished">Количество десятичных знаков</translation>
+    </message>
+</context>
+<context>
+    <name>ImageExportDlg</name>
+    <message>
+        <source>Choose a filename to save under</source>
+        <translation type="unfinished">Выберите имя файла для сохранения</translation>
+    </message>
+    <message>
+        <source>Resolution (DPI)</source>
+        <translation type="unfinished">Разрешение (DPI)</translation>
+    </message>
+</context>
+<context>
+    <name>PropertyItem</name>
+    <message>
+        <source>Background Color</source>
+        <translation type="unfinished">Цвет фона</translation>
+    </message>
+</context>
+<context>
+    <name>TableBasicSettings</name>
+    <message>
+        <source>Default Column Separator</source>
+        <translation type="unfinished">Разделитель столбцов по умолчанию</translation>
     </message>
 </context>
 </TS>

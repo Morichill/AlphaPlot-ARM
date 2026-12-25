@@ -52,6 +52,10 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           Join-Path $qt "$env:QT_VERSION/$env:QT_DIR/bin" >> $env:GITHUB_PATH
 
+      - name: Audit translation coverage
+        if: matrix.os == 'ubuntu-24.04'
+        run: python scripts/check_translations.py
+
       - name: Install Linux dependencies
         if: runner.os == 'Linux'
         run: |
@@ -90,11 +94,11 @@ jobs:
           if [ "$RUNNER_OS" = macOS ]; then
             qmake ../alphaplot.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS="$TARGET_CPU"
             make -j2
-            QT_QPA_PLATFORM=offscreen ./alphaplot/alphaplot.app/Contents/MacOS/alphaplot --smoke-test="$TARGET_CPU"
+            QT_QPA_PLATFORM=offscreen ./alphaplot/alphaplot.app/Contents/MacOS/alphaplot --smoke-test="$TARGET_CPU" --lang=zh
           else
             qmake ../alphaplot.pro CONFIG+=release
             make -j2
-            xvfb-run -a ./alphaplot/alphaplot --smoke-test="$TARGET_CPU"
+            xvfb-run -a ./alphaplot/alphaplot --smoke-test="$TARGET_CPU" --lang=zh
           fi
 
       - name: Build and smoke test on Windows
@@ -108,5 +112,5 @@ jobs:
           nmake /NOLOGO
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $app = Get-ChildItem alphaplot -Recurse -Filter alphaplot.exe | Select-Object -First 1
-          $test = Start-Process $app.FullName -ArgumentList "--smoke-test=$env:TARGET_CPU" -Wait -PassThru -WindowStyle Hidden
+          $test = Start-Process $app.FullName -ArgumentList "--smoke-test=$env:TARGET_CPU", "--lang=zh" -Wait -PassThru -WindowStyle Hidden
           exit $test.ExitCode

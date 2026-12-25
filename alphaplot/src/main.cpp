@@ -26,7 +26,6 @@
 #include <QSettings>
 #include <QSplashScreen>
 #include <QSysInfo>
-#include <QSysInfo>
 #include <QTranslator>
 #include <QtGlobal>
 #include <cstdio>
@@ -62,6 +61,9 @@
 */
 
 struct Application : public QApplication {
+  Q_DECLARE_TR_FUNCTIONS(Application)
+
+ public:
   Application(int& argc, char** argv);
 
   // catch exception, and display their contents as msg box.
@@ -201,7 +203,7 @@ int main(int argc, char** argv) {
   loadTranslations(*app, args, appTranslator, qtTranslator);
 
   const QString smokeTestPrefix = "--smoke-test=";
-  const bool smokeTest = args.size() == 1 && args.first().startsWith(smokeTestPrefix);
+  const bool smokeTest = !args.isEmpty() && args.first().startsWith(smokeTestPrefix);
   QSplashScreen splash(QPixmap(":/splash/splash.png"));
   if (args.isEmpty()) {
     splash.show();
@@ -215,7 +217,21 @@ int main(int argc, char** argv) {
 
   if (smokeTest) {
     const QString architecture = args.first().mid(smokeTestPrefix.size());
-    const bool success = table && architecture == QSysInfo::buildCpuArchitecture();
+    bool success = table && architecture == QSysInfo::buildCpuArchitecture();
+    const QStringList requiredLocales{"ru", "be", "zh", "de", "fr", "ja", "my", "hi"};
+    for (const QString& code : requiredLocales) {
+      QTranslator catalog;
+      if (!catalog.load(":/translations/alphaplot_" + code + ".qm") ||
+          catalog.isEmpty()) {
+        qCritical("Missing embedded translations for %s", qPrintable(code));
+        success = false;
+      }
+    }
+    if (args.contains("--lang=zh") &&
+        QCoreApplication::translate("ApplicationWindow", "&File") == "&File") {
+      qCritical("The Chinese translation was not applied");
+      success = false;
+    }
     delete mw;
     return success ? EXIT_SUCCESS : EXIT_FAILURE;
   }

@@ -73,7 +73,6 @@ win32 {
 ###################### TRANSLATIONS #########################################
 TRANSLATIONS = $$files($$PWD/../data/translations/alphaplot_*.ts)
 CONFIG += lrelease embed_translations
-QMAKE_LRELEASE_FLAGS += -nounfinished
 QM_FILES_RESOURCE_PREFIX = /translations
 
 ###################### DOCUMENTATION ########################################

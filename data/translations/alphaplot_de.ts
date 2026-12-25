@@ -601,7 +601,7 @@ Die erste repräsentiert die Signal- und die zweite die Antwortfunktion!</transl
     <message>
         <source>XML read error: </source>
         <comment>prefix for XML error messages</comment>
-        <translation type="obsolete">Fehler beim Lesen von XML-Daten:</translation>
+        <translation type="unfinished">Fehler beim Lesen von XML-Daten:</translation>
     </message>
     <message>
         <source> (loading failed)</source>
@@ -615,73 +615,73 @@ Die erste repräsentiert die Signal- und die zweite die Antwortfunktion!</transl
     <message>
         <source> (non-critical)</source>
         <comment>postfix for XML error messages</comment>
-        <translation type="obsolete"> (unkritisch)</translation>
+        <translation type="unfinished"> (unkritisch)</translation>
     </message>
     <message>
         <source>aspect name missing or empty</source>
-        <translation type="obsolete">Name des Aspekts fehlt oder ist leer</translation>
+        <translation type="unfinished">Name des Aspekts fehlt oder ist leer</translation>
     </message>
     <message>
         <source>Invalid creation time for &apos;%1&apos;. Using current time.</source>
-        <translation type="obsolete">Ungültiger Erstellzeitpunkt für &apos;%1&apos;. Aktueller Zeitpunkt wird stattdessen verwendet.</translation>
+        <translation type="unfinished">Ungültiger Erstellzeitpunkt für '%1'. Aktueller Zeitpunkt wird stattdessen verwendet.</translation>
     </message>
     <message>
         <source>%1: add %2.</source>
-        <translation type="obsolete">%1: füge %2 hinzu.</translation>
+        <translation type="unfinished">%1: füge %2 hinzu.</translation>
     </message>
     <message>
         <source>Renaming &quot;%1&quot; to &quot;%2&quot; in order to avoid name collision.</source>
-        <translation type="obsolete">&quot;%1&quot; wird umbenannt nach &quot;%2&quot;, um eine Namenskollision zu vermeiden.</translation>
+        <translation type="unfinished">"%1" wird umbenannt nach "%2", um eine Namenskollision zu vermeiden.</translation>
     </message>
     <message>
         <source>%1: insert %2 at position %3.</source>
-        <translation type="obsolete">%1: füge %2 an Position %3 ein.</translation>
+        <translation type="unfinished">%1: füge %2 an Position %3 ein.</translation>
     </message>
     <message>
         <source>%1: remove %2.</source>
-        <translation type="obsolete">%1: entferne %2.</translation>
+        <translation type="unfinished">%1: entferne %2.</translation>
     </message>
     <message>
         <source>Intended name &quot;%1&quot; diverted to &quot;%2&quot; in order to avoid name collision.</source>
-        <translation type="obsolete">Beabsichtigter Name &quot;%1&quot; wird geändert nach &quot;%2&quot;, um eine Namenskollision zu vermeiden.</translation>
+        <translation type="unfinished">Beabsichtigter Name "%1" wird geändert nach "%2", um eine Namenskollision zu vermeiden.</translation>
     </message>
     <message>
         <source>%1: remove all children.</source>
-        <translation type="obsolete">%1: entferne alle Kindelemente.</translation>
+        <translation type="unfinished">%1: entferne alle Kindelemente.</translation>
     </message>
     <message>
         <source>%1: move %2 to %3.</source>
-        <translation type="obsolete">%1: verschiebe %2 nach %3.</translation>
+        <translation type="unfinished">%1: verschiebe %2 nach %3.</translation>
     </message>
 </context>
 <context>
     <name>AbstractPart</name>
     <message>
         <source>&amp;Restore</source>
-        <translation type="obsolete">&amp;Wiederherstellen</translation>
+        <translation type="unfinished">&amp;Wiederherstellen</translation>
     </message>
     <message>
         <source>Mi&amp;nimize</source>
-        <translation type="obsolete">Mi&amp;nimiere</translation>
+        <translation type="unfinished">Mi&amp;nimiere</translation>
     </message>
     <message>
         <source>Ma&amp;ximize</source>
-        <translation type="obsolete">Ma&amp;ximiere</translation>
+        <translation type="unfinished">Ma&amp;ximiere</translation>
     </message>
 </context>
 <context>
     <name>AbstractSimpleFilter</name>
     <message>
         <source>incompatible filter type</source>
-        <translation type="obsolete">inkompatibler Filter-Typ</translation>
+        <translation type="unfinished">inkompatibler Filter-Typ</translation>
     </message>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">unbekanntes Element: &apos;%1&apos;</translation>
+        <translation type="unfinished">unbekanntes Element: '%1'</translation>
     </message>
     <message>
         <source>no simple filter element found</source>
-        <translation type="obsolete">Kein Element vom Typ SimpleFilter gefunden</translation>
+        <translation type="unfinished">Kein Element vom Typ SimpleFilter gefunden</translation>
     </message>
 </context>
 <context>
@@ -1184,7 +1184,7 @@ Wollen Sie sie überschreiben?</translation>
     </message>
     <message>
         <source>Print</source>
-        <translation type="obsolete">Drucken</translation>
+        <translation type="unfinished">Drucken</translation>
     </message>
     <message>
         <source>Backward</source>
@@ -2447,7 +2447,7 @@ Operation aborted!</source>
     </message>
     <message>
         <source>Alt+A</source>
-        <translation type="obsolete">ALT+A</translation>
+        <translation type="unfinished">ALT+A</translation>
     </message>
     <message>
         <source>Import i&amp;mage...</source>
@@ -3073,11 +3073,11 @@ Wollen Sie fortfahren?</translation>
     </message>
     <message>
         <source>&amp;Next</source>
-        <translation type="obsolete">&amp;Nächstes</translation>
+        <translation type="unfinished">&amp;Nächstes</translation>
     </message>
     <message>
         <source>&amp;Previous</source>
-        <translation type="obsolete">&amp;Voriges</translation>
+        <translation type="unfinished">&amp;Voriges</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="7548"/>
@@ -4305,7 +4305,7 @@ Einige Teile der Datei werden eventuell nicht wie erwartet dargestellt.</transla
     </message>
     <message>
         <source>Windows</source>
-        <translation type="obsolete">Fenster</translation>
+        <translation type="unfinished">Fenster</translation>
     </message>
     <message>
         <source>Folders</source>
@@ -5101,7 +5101,7 @@ Einige Teile der Datei werden eventuell nicht wie erwartet dargestellt.</transla
     </message>
     <message>
         <source>Released</source>
-        <translation type="obsolete">Herausgegeben</translation>
+        <translation type="unfinished">Herausgegeben</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10236"/>
@@ -6177,7 +6177,7 @@ Die erste repräsentiert die Signal- und die zweite die Antwortfunktion!</transl
     <name>AsciiTableImportFilter</name>
     <message>
         <source>Table</source>
-        <translation type="obsolete">Tabelle</translation>
+        <translation type="unfinished">Tabelle</translation>
     </message>
 </context>
 <context>
@@ -6966,58 +6966,58 @@ Die erste repräsentiert die Signal- und die zweite die Antwortfunktion!</transl
     <name>Column</name>
     <message>
         <source>column type missing</source>
-        <translation type="obsolete">Spaltentyp fehlt</translation>
+        <translation type="unfinished">Spaltentyp fehlt</translation>
     </message>
     <message>
         <source>column type invalid</source>
-        <translation type="obsolete">Spaltentyp ist ungültig</translation>
+        <translation type="unfinished">Spaltentyp ist ungültig</translation>
     </message>
     <message>
         <source>column mode missing</source>
-        <translation type="obsolete">Spaltenmodus fehlt</translation>
+        <translation type="unfinished">Spaltenmodus fehlt</translation>
     </message>
     <message>
         <source>column mode invalid</source>
-        <translation type="obsolete">Spaltenmodus ist ungültig</translation>
+        <translation type="unfinished">Spaltenmodus ist ungültig</translation>
     </message>
     <message>
         <source>column type or mode invalid</source>
-        <translation type="obsolete">Spaltentyp oder -modus ist ungültig</translation>
+        <translation type="unfinished">Spaltentyp oder -modus ist ungültig</translation>
     </message>
     <message>
         <source>column plot designation invalid</source>
-        <translation type="obsolete">Darstellungszuordnung der Spalte ist ungültig</translation>
+        <translation type="unfinished">Darstellungszuordnung der Spalte ist ungültig</translation>
     </message>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">unbekanntes Element &apos;%1&apos;</translation>
+        <translation type="unfinished">unbekanntes Element '%1'</translation>
     </message>
     <message>
         <source>no column element found</source>
-        <translation type="obsolete">kein Spalten-Element gefunden</translation>
+        <translation type="unfinished">kein Spalten-Element gefunden</translation>
     </message>
     <message>
         <source>invalid or missing start or end row</source>
-        <translation type="obsolete">ungültige oder fehlende Anfangs- oder Endzeile</translation>
+        <translation type="unfinished">ungültige oder fehlende Anfangs- oder Endzeile</translation>
     </message>
     <message>
         <source>invalid or missing row type</source>
-        <translation type="obsolete">ungültiger oder fehlender Zeilentyp</translation>
+        <translation type="unfinished">ungültiger oder fehlender Zeilentyp</translation>
     </message>
     <message>
         <source>invalid or missing row index</source>
-        <translation type="obsolete">ungültiger oder fehlender Zeilenindex</translation>
+        <translation type="unfinished">ungültiger oder fehlender Zeilenindex</translation>
     </message>
     <message>
         <source>invalid row value</source>
-        <translation type="obsolete">ungültiger Zeileninhalt</translation>
+        <translation type="unfinished">ungültiger Zeileninhalt</translation>
     </message>
 </context>
 <context>
     <name>ColumnStringIO</name>
     <message>
         <source>as string</source>
-        <translation type="obsolete">Textversion</translation>
+        <translation type="unfinished">Textversion</translation>
     </message>
 </context>
 <context>
@@ -7802,7 +7802,7 @@ Die folgenden Spezialcodes können benutzt werden:
     <name>ControlTabs</name>
     <message>
         <source>Control Tabs</source>
-        <translation type="obsolete">Kontrollreiter</translation>
+        <translation type="unfinished">Kontrollreiter</translation>
     </message>
     <message>
         <source>Description</source>
@@ -7810,7 +7810,7 @@ Die folgenden Spezialcodes können benutzt werden:
     </message>
     <message>
         <source>go to previous column</source>
-        <translation type="obsolete">gehe zu vorheriger Spalte</translation>
+        <translation type="unfinished">gehe zu vorheriger Spalte</translation>
     </message>
     <message>
         <source>...</source>
@@ -7818,11 +7818,11 @@ Die folgenden Spezialcodes können benutzt werden:
     </message>
     <message>
         <source>go to next column</source>
-        <translation type="obsolete">gehe zu nächster Spalte</translation>
+        <translation type="unfinished">gehe zu nächster Spalte</translation>
     </message>
     <message>
         <source>Appl&amp;y</source>
-        <translation type="obsolete">A&amp;nwenden</translation>
+        <translation type="unfinished">A&amp;nwenden</translation>
     </message>
     <message>
         <source>Name:</source>
@@ -7834,14 +7834,14 @@ Die folgenden Spezialcodes können benutzt werden:
     </message>
     <message>
         <source>Type</source>
-        <translation type="obsolete">Typ</translation>
+        <translation type="unfinished">Typ</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply new type and format to all selected columns&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wende neuen Typ und neues Format auf alle ausgewählten Spalten an.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wende neuen Typ und neues Format auf alle ausgewählten Spalten an.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Type:</source>
@@ -7852,7 +7852,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select the column type&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wähle den Spaltentyp aus&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wähle den Spaltentyp aus&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Format:</source>
@@ -7863,7 +7863,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Choose the display format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wähle das Anzeigeformat aus&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wähle das Anzeigeformat aus&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Decimal Digits:</source>
@@ -7874,7 +7874,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Enter the number of displayed decimal digits&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Gib die Anzahl der anzuzeigenden Dezimalstellen ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Gib die Anzahl der anzuzeigenden Dezimalstellen ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Numbers are</source>
@@ -7882,18 +7882,18 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>since</source>
-        <translation type="obsolete">seit</translation>
+        <translation type="unfinished">seit</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Information about the selected type and format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Informationen zum ausgewählten Typ und Format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Informationen zum ausgewählten Typ und Format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Formula</source>
-        <translation type="obsolete">Formel</translation>
+        <translation type="unfinished">Formel</translation>
     </message>
     <message>
         <source>Formula:</source>
@@ -7904,32 +7904,32 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply the formula to all selected cells&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">Wende Formel auf alle ausgewählten Zellen an</translation>
+        <translation type="unfinished">Wende Formel auf alle ausgewählten Zellen an</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a column reference to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wähle eine Spaltenreferenz zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wähle eine Spaltenreferenz zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Insert the column reference into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Füge Spaltenreferenz in die Formel ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Füge Spaltenreferenz in die Formel ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Add</source>
-        <translation type="obsolete">Hinzufügen</translation>
+        <translation type="unfinished">Hinzufügen</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a function to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wähle ein Funktion zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wähle ein Funktion zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -7937,7 +7937,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Bitstream Vera Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Sans Serif&apos;;&quot;&gt;Insert the function into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;￼&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Bitstream Vera Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Sans Serif&apos;;&quot;&gt;Füge die Funktion in die Formel ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;￼&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Bitstream Vera Sans'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif';"&gt;Füge die Funktion in die Formel ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -8407,7 +8407,7 @@ p, li { white-space: pre-wrap; }
     <name>Double2StringFilter</name>
     <message>
         <source>missing or invalid format attribute(s)</source>
-        <translation type="obsolete">fehlende oder ungültige Formatattribute</translation>
+        <translation type="unfinished">fehlende oder ungültige Formatattribute</translation>
     </message>
 </context>
 <context>
@@ -8525,6 +8525,10 @@ p, li { white-space: pre-wrap; }
         <location filename="../../libscidavis/src/ErrDialog.cpp" line="194"/>
         <source>Error Bars</source>
         <translation type="unfinished">Fehlerbalken</translation>
+    </message>
+    <message>
+        <source>The selected columns have different numbers of rows!</source>
+        <translation type="unfinished">Die ausgewählten Spalen haben eine unterschiedliche Anzahl Zeilen!</translation>
     </message>
 </context>
 <context>
@@ -13851,7 +13855,7 @@ Wollen sie Zellen einfügen?</translation>
     <name>MatrixControlTabs</name>
     <message>
         <source>Control Tabs</source>
-        <translation type="obsolete">Kontrollreiter</translation>
+        <translation type="unfinished">Kontrollreiter</translation>
     </message>
     <message>
         <source>Coordinates</source>
@@ -13859,19 +13863,19 @@ Wollen sie Zellen einfügen?</translation>
     </message>
     <message>
         <source>Appl&amp;y</source>
-        <translation type="obsolete">&amp;Anwenden</translation>
+        <translation type="unfinished">&amp;Anwenden</translation>
     </message>
     <message>
         <source>First column X =</source>
-        <translation type="obsolete">X-Wert erste Spalte:</translation>
+        <translation type="unfinished">X-Wert erste Spalte:</translation>
     </message>
     <message>
         <source>Last column X =</source>
-        <translation type="obsolete">X-Wert letzte Spalte:</translation>
+        <translation type="unfinished">X-Wert letzte Spalte:</translation>
     </message>
     <message>
         <source>First row Y =</source>
-        <translation type="obsolete">Y-Wert erste Spalte</translation>
+        <translation type="unfinished">Y-Wert erste Spalte</translation>
     </message>
     <message>
         <source>Format</source>
@@ -13882,7 +13886,7 @@ Wollen sie Zellen einfügen?</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply new type and format to all selected columns&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wende neuen Typ und neues Format auf alle ausgewählten Spalten an.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wende neuen Typ und neues Format auf alle ausgewählten Spalten an.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Format:</source>
@@ -13893,7 +13897,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Choose the display format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wähle das Anzeigeformat aus&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wähle das Anzeigeformat aus&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Decimal Digits:</source>
@@ -13904,18 +13908,18 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Enter the number of displayed decimal digits&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Gib die Anzahl der anzuzeigenden Dezimalstellen ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Gib die Anzahl der anzuzeigenden Dezimalstellen ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Information about the selected type and format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Informationen zum ausgewählten Typ und Format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Informationen zum ausgewählten Typ und Format&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Formula</source>
-        <translation type="obsolete">Formel</translation>
+        <translation type="unfinished">Formel</translation>
     </message>
     <message>
         <source>Formula:</source>
@@ -13926,43 +13930,43 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Apply the formula to all selected cells&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wende die Formel auf alle gewählten Zellen an&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wende die Formel auf alle gewählten Zellen an&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a column reference to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wähle eine Spaltenreferenz zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wähle eine Spaltenreferenz zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Insert the column reference into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Füge Spaltenreferenz in die Formel ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Füge Spaltenreferenz in die Formel ein&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Add</source>
-        <translation type="obsolete">Hinzufügen</translation>
+        <translation type="unfinished">Hinzufügen</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Select a function to insert into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Wähle ein Funktion zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Wähle ein Funktion zum Einfügen in die Formel&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Inset the function into the formula&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Funktion in die Formel einfügen&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;￼&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;Funktion in die Formel einfügen&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Last row Y =</source>
-        <translation type="obsolete">Y-Wert letzte Zeile:</translation>
+        <translation type="unfinished">Y-Wert letzte Zeile:</translation>
     </message>
 </context>
 <context>
@@ -14147,31 +14151,31 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Show/hide control tabs</source>
-        <translation type="obsolete">Zeige/verstecke Kontrollreiter</translation>
+        <translation type="unfinished">Zeige/verstecke Kontrollreiter</translation>
     </message>
     <message>
         <source>Decimal</source>
-        <translation type="obsolete">Dezimal</translation>
+        <translation type="unfinished">Dezimal</translation>
     </message>
     <message>
         <source>Scientific (e)</source>
-        <translation type="obsolete">Wissenschaftlich (e)</translation>
+        <translation type="unfinished">Wissenschaftlich (e)</translation>
     </message>
     <message>
         <source>Scientific (E)</source>
-        <translation type="obsolete">Wissenschaftlich (E)</translation>
+        <translation type="unfinished">Wissenschaftlich (E)</translation>
     </message>
     <message>
         <source>Example: %1</source>
-        <translation type="obsolete">Beispiel: %1</translation>
+        <translation type="unfinished">Beispiel: %1</translation>
     </message>
     <message>
         <source>Automatic (e)</source>
-        <translation type="obsolete">Automatisch (e)</translation>
+        <translation type="unfinished">Automatisch (e)</translation>
     </message>
     <message>
         <source>Automatic (E)</source>
-        <translation type="obsolete">Automatisch (E)</translation>
+        <translation type="unfinished">Automatisch (E)</translation>
     </message>
 </context>
 <context>
@@ -17182,15 +17186,15 @@ Absolutbetrag von x.</translation>
     <name>Project</name>
     <message>
         <source>Unnamed</source>
-        <translation type="obsolete">Unbenannt</translation>
+        <translation type="unfinished">Unbenannt</translation>
     </message>
     <message>
         <source>invalid or missing project version</source>
-        <translation type="obsolete">ungültige oder fehlende Projektversion</translation>
+        <translation type="unfinished">ungültige oder fehlende Projektversion</translation>
     </message>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">unbekanntes Element &apos;%1&apos;</translation>
+        <translation type="unfinished">unbekanntes Element '%1'</translation>
     </message>
     <message>
         <source>no scidavis_project element found</source>
@@ -17198,30 +17202,30 @@ Absolutbetrag von x.</translation>
     </message>
     <message>
         <source>no valid XML document found</source>
-        <translation type="obsolete">kein gültiges XML-Dokument gefunden</translation>
+        <translation type="unfinished">kein gültiges XML-Dokument gefunden</translation>
     </message>
 </context>
 <context>
     <name>ProjectConfigPage</name>
     <message>
         <source>Form</source>
-        <translation type="obsolete">Formular</translation>
+        <translation type="unfinished">Formular</translation>
     </message>
     <message>
         <source>By default, show the subwindows ...</source>
-        <translation type="obsolete">Zeige standardmäßig Unterfenster...</translation>
+        <translation type="unfinished">Zeige standardmäßig Unterfenster...</translation>
     </message>
     <message>
         <source>in the current folder</source>
-        <translation type="obsolete">im aktuellen Ordner</translation>
+        <translation type="unfinished">im aktuellen Ordner</translation>
     </message>
     <message>
         <source>in the current folder and its subfolders</source>
-        <translation type="obsolete">im aktuellen Ordner und Unterordnern</translation>
+        <translation type="unfinished">im aktuellen Ordner und Unterordnern</translation>
     </message>
     <message>
         <source>all subwindows in the project</source>
-        <translation type="obsolete">alle Unterfenster im Projekt</translation>
+        <translation type="unfinished">alle Unterfenster im Projekt</translation>
     </message>
 </context>
 <context>
@@ -17241,87 +17245,87 @@ Absolutbetrag von x.</translation>
     <name>QObject</name>
     <message>
         <source>&amp;Remove</source>
-        <translation type="obsolete">&amp;Entfernen</translation>
+        <translation type="unfinished">&amp;Entfernen</translation>
     </message>
     <message>
         <source>%1: insert %2 column(s)</source>
-        <translation type="obsolete">%1: %2 Spalte(n) eingefügt</translation>
+        <translation type="unfinished">%1: %2 Spalte(n) eingefügt</translation>
     </message>
     <message>
         <source>%1: remove %2 column(s)</source>
-        <translation type="obsolete">%1: %2 Spalte(n) entfernt</translation>
+        <translation type="unfinished">%1: %2 Spalte(n) entfernt</translation>
     </message>
     <message>
         <source>%1: remove %2 row(s)</source>
-        <translation type="obsolete">%1: %2 Zeile(n) entfernt</translation>
+        <translation type="unfinished">%1: %2 Zeile(n) entfernt</translation>
     </message>
     <message>
         <source>%1: insert %2 row(s)</source>
-        <translation type="obsolete">%1: %2 Zeile(n) eingefügt</translation>
+        <translation type="unfinished">%1: %2 Zeile(n) eingefügt</translation>
     </message>
     <message>
         <source>%1: set matrix size to %2x%3</source>
-        <translation type="obsolete">%1: Matrixabmessungen auf %2x%3 gesetzt</translation>
+        <translation type="unfinished">%1: Matrixabmessungen auf %2x%3 gesetzt</translation>
     </message>
     <message>
         <source>%1: clear</source>
-        <translation type="obsolete">%1: leeren</translation>
+        <translation type="unfinished">%1: leeren</translation>
     </message>
     <message>
         <source>%1: insert empty column(s)</source>
-        <translation type="obsolete">%1: leere Spalte(n) eingefügt</translation>
+        <translation type="unfinished">%1: leere Spalte(n) eingefügt</translation>
     </message>
     <message>
         <source>%1: remove selected column(s)</source>
-        <translation type="obsolete">%1: gewählte Spalte(n) entfernt</translation>
+        <translation type="unfinished">%1: gewählte Spalte(n) entfernt</translation>
     </message>
     <message>
         <source>%1: clear selected column(s)</source>
-        <translation type="obsolete">%1: gewählte Spalte(n) geleert</translation>
+        <translation type="unfinished">%1: gewählte Spalte(n) geleert</translation>
     </message>
     <message>
         <source>%1: insert empty rows(s)</source>
-        <translation type="obsolete">%1: leere Zeile(n) eingefügt</translation>
+        <translation type="unfinished">%1: leere Zeile(n) eingefügt</translation>
     </message>
     <message>
         <source>%1: remove selected rows(s)</source>
-        <translation type="obsolete">%1: gewählte Zeile(n) entfernt</translation>
+        <translation type="unfinished">%1: gewählte Zeile(n) entfernt</translation>
     </message>
     <message>
         <source>%1: clear selected rows(s)</source>
-        <translation type="obsolete">%1: gewählte Zeile(n) geleert</translation>
+        <translation type="unfinished">%1: gewählte Zeile(n) geleert</translation>
     </message>
     <message>
         <source>%1: add %2 rows(s)</source>
-        <translation type="obsolete">%1: %2 Zeile(n) hinzugefügt</translation>
+        <translation type="unfinished">%1: %2 Zeile(n) hinzugefügt</translation>
     </message>
     <message>
         <source>%1: add %2 column(s)</source>
-        <translation type="obsolete">%1: %2 Spalte(n) hinzugefügt</translation>
+        <translation type="unfinished">%1: %2 Spalte(n) hinzugefügt</translation>
     </message>
     <message>
         <source>%1: clear column %2</source>
-        <translation type="obsolete">%1: Spalte %2 geleert</translation>
+        <translation type="unfinished">%1: Spalte %2 geleert</translation>
     </message>
     <message>
         <source>%1: set cell value</source>
-        <translation type="obsolete">%1: Zellinhalt geändert</translation>
+        <translation type="unfinished">%1: Zellinhalt geändert</translation>
     </message>
     <message>
         <source>%1: set matrix coordinates</source>
-        <translation type="obsolete">%1: Matrixkoordinaten geändert</translation>
+        <translation type="unfinished">%1: Matrixkoordinaten geändert</translation>
     </message>
     <message>
         <source>%1: set numeric format to &apos;%2&apos;</source>
-        <translation type="obsolete">%1: numerisches Format auf &apos;%2&apos; gesetzt</translation>
+        <translation type="unfinished">%1: numerisches Format auf '%2' gesetzt</translation>
     </message>
     <message>
         <source>%1: set decimal digits to %2</source>
-        <translation type="obsolete">%1: Anzahl Dezimalstellen auf %2 gesetzt</translation>
+        <translation type="unfinished">%1: Anzahl Dezimalstellen auf %2 gesetzt</translation>
     </message>
     <message>
         <source>%1: set formula</source>
-        <translation type="obsolete">%1: Formel geändert</translation>
+        <translation type="unfinished">%1: Formel geändert</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11886"/>
@@ -17331,198 +17335,198 @@ Absolutbetrag von x.</translation>
     </message>
     <message>
         <source>In%1</source>
-        <translation type="obsolete">Ein%1</translation>
+        <translation type="unfinished">Ein%1</translation>
     </message>
     <message>
         <source>General</source>
-        <translation type="obsolete">Allgemein</translation>
+        <translation type="unfinished">Allgemein</translation>
     </message>
     <message>
         <source>%1: rename to %2</source>
-        <translation type="obsolete">%1: umbenannt nach %2</translation>
+        <translation type="unfinished">%1: umbenannt nach %2</translation>
     </message>
     <message>
         <source>%1: change comment</source>
-        <translation type="obsolete">%1: Kommentar geändert</translation>
+        <translation type="unfinished">%1: Kommentar geändert</translation>
     </message>
     <message>
         <source>%1: change caption</source>
-        <translation type="obsolete">%1: Beschriftung geändert</translation>
+        <translation type="unfinished">%1: Beschriftung geändert</translation>
     </message>
     <message>
         <source>%1: set creation time</source>
-        <translation type="obsolete">%1: Erstellzeitpunkt geändert</translation>
+        <translation type="unfinished">%1: Erstellzeitpunkt geändert</translation>
     </message>
     <message>
         <source>%1: remove %2</source>
-        <translation type="obsolete">%1: %2 entfernt</translation>
+        <translation type="unfinished">%1: %2 entfernt</translation>
     </message>
     <message>
         <source>%1: add %2</source>
-        <translation type="obsolete">%1: %2 hinzugefügt</translation>
+        <translation type="unfinished">%1: %2 hinzugefügt</translation>
     </message>
     <message>
         <source>%1: move child from position %2 to %3.</source>
-        <translation type="obsolete">%1: Kindelement von %2 nach %3 verschoben.</translation>
+        <translation type="unfinished">%1: Kindelement von %2 nach %3 verschoben.</translation>
     </message>
     <message>
         <source>%1: move %2 to %3.</source>
-        <translation type="obsolete">%1: verschiebe %2 nach %3.</translation>
+        <translation type="unfinished">%1: verschiebe %2 nach %3.</translation>
     </message>
     <message>
         <source>%1: change column type</source>
-        <translation type="obsolete">%1: Spaltentyp geändert</translation>
+        <translation type="unfinished">%1: Spaltentyp geändert</translation>
     </message>
     <message>
         <source>%1: change cell value(s)</source>
-        <translation type="obsolete">%1: Zellwert(e) geändert</translation>
+        <translation type="unfinished">%1: Zellwert(e) geändert</translation>
     </message>
     <message>
         <source>%1: set plot designation</source>
-        <translation type="obsolete">%1: Darstellungszuordnung geändert</translation>
+        <translation type="unfinished">%1: Darstellungszuordnung geändert</translation>
     </message>
     <message>
         <source>%1: clear column</source>
-        <translation type="obsolete">%1: Spalte geleert</translation>
+        <translation type="unfinished">%1: Spalte geleert</translation>
     </message>
     <message>
         <source>%1: mark all cells valid</source>
-        <translation type="obsolete">%1: Zellen als ungültig markiert</translation>
+        <translation type="unfinished">%1: Zellen als ungültig markiert</translation>
     </message>
     <message>
         <source>%1: clear masks</source>
-        <translation type="obsolete">%1: alle Maskierungen entfernt</translation>
+        <translation type="unfinished">%1: alle Maskierungen entfernt</translation>
     </message>
     <message>
         <source>%1: mark cells invalid</source>
-        <translation type="obsolete">%1: Zellen als ungültig markiert</translation>
+        <translation type="unfinished">%1: Zellen als ungültig markiert</translation>
     </message>
     <message>
         <source>%1: mark cells valid</source>
-        <translation type="obsolete">%1: Zellen als gültig markiert</translation>
+        <translation type="unfinished">%1: Zellen als gültig markiert</translation>
     </message>
     <message>
         <source>%1: mask cells</source>
-        <translation type="obsolete">%1: Zellen maskiert</translation>
+        <translation type="unfinished">%1: Zellen maskiert</translation>
     </message>
     <message>
         <source>%1: unmask cells</source>
-        <translation type="obsolete">%1: Maskierung entfernt</translation>
+        <translation type="unfinished">%1: Maskierung entfernt</translation>
     </message>
     <message>
         <source>%1: set cell formula</source>
-        <translation type="obsolete">%1: Formel geändert</translation>
+        <translation type="unfinished">%1: Formel geändert</translation>
     </message>
     <message>
         <source>%1: clear all formulas</source>
-        <translation type="obsolete">%1: alle Formeln gelöscht</translation>
+        <translation type="unfinished">%1: alle Formeln gelöscht</translation>
     </message>
     <message>
         <source>%1: set text for row %2</source>
-        <translation type="obsolete">%1: Text in Zeile %2 geändert</translation>
+        <translation type="unfinished">%1: Text in Zeile %2 geändert</translation>
     </message>
     <message>
         <source>%1: set value for row %2</source>
-        <translation type="obsolete">%1: Wert in Zeile %2 geändert</translation>
+        <translation type="unfinished">%1: Wert in Zeile %2 geändert</translation>
     </message>
     <message>
         <source>%1: replace the texts for rows %2 to %3</source>
-        <translation type="obsolete">%1: Texte in Zeilen %2 bis %3 geändert</translation>
+        <translation type="unfinished">%1: Texte in Zeilen %2 bis %3 geändert</translation>
     </message>
     <message>
         <source>%1: replace the values for rows %2 to %3</source>
-        <translation type="obsolete">%1: Werte in Zeilen %2 bis %3 geändert</translation>
+        <translation type="unfinished">%1: Werte in Zeilen %2 bis %3 geändert</translation>
     </message>
     <message>
         <source>%1: set date-time format to %2</source>
-        <translation type="obsolete">%1: Datum/Uhrzeit-Format auf %2 gesetzt</translation>
+        <translation type="unfinished">%1: Datum/Uhrzeit-Format auf %2 gesetzt</translation>
     </message>
     <message>
         <source>set date-time format to %1</source>
-        <translation type="obsolete">Datum/Uhrzeit-Format auf %1 gesetzt</translation>
+        <translation type="unfinished">Datum/Uhrzeit-Format auf %1 gesetzt</translation>
     </message>
     <message>
         <source>set numeric format to &apos;%1&apos;</source>
-        <translation type="obsolete">numerisches Format auf &apos;%1&apos; gesetzt</translation>
+        <translation type="unfinished">numerisches Format auf '%1' gesetzt</translation>
     </message>
     <message>
         <source>set decimal digits to %1</source>
-        <translation type="obsolete">Anzahl Dezimalstellen auf %1 gesetzt</translation>
+        <translation type="unfinished">Anzahl Dezimalstellen auf %1 gesetzt</translation>
     </message>
     <message>
         <source>XML reader error: </source>
         <comment>prefix for XML error messages</comment>
-        <translation type="obsolete">Fehler beim Lesen von XML-Daten:</translation>
+        <translation type="unfinished">Fehler beim Lesen von XML-Daten:</translation>
     </message>
     <message>
         <source> (loading failed)</source>
         <comment>postfix for XML error messages</comment>
-        <translation type="obsolete">(öffnen ist fehlgeschlagen)</translation>
+        <translation type="unfinished">(öffnen ist fehlgeschlagen)</translation>
     </message>
     <message>
         <source>XML reader warning: </source>
         <comment>prefix for XML warning messages</comment>
-        <translation type="obsolete">Warnung beim Lesen von XML-Daten:</translation>
+        <translation type="unfinished">Warnung beim Lesen von XML-Daten:</translation>
     </message>
     <message>
         <source>line %1, column %2: </source>
-        <translation type="obsolete">Zeile %1, Spalte %2:</translation>
+        <translation type="unfinished">Zeile %1, Spalte %2:</translation>
     </message>
     <message>
         <source>unexpected end of document</source>
-        <translation type="obsolete">unerwartetes Ende der Datei</translation>
+        <translation type="unfinished">unerwartetes Ende der Datei</translation>
     </message>
     <message>
         <source>%1: copy %2</source>
-        <translation type="obsolete">%1: Daten von %2 kopiert</translation>
+        <translation type="unfinished">%1: Daten von %2 kopiert</translation>
     </message>
     <message>
         <source>%1: set cell values</source>
-        <translation type="obsolete">%1: Zellwerte geändert</translation>
+        <translation type="unfinished">%1: Zellwerte geändert</translation>
     </message>
     <message>
         <source>%1: transpose</source>
-        <translation type="obsolete">%1: transponiert</translation>
+        <translation type="unfinished">%1: transponiert</translation>
     </message>
     <message>
         <source>%1: mirror horizontally</source>
-        <translation type="obsolete">%1: horizontal gespiegelt</translation>
+        <translation type="unfinished">%1: horizontal gespiegelt</translation>
     </message>
     <message>
         <source>%1: mirror vertically</source>
-        <translation type="obsolete">%1: vertikal gespiegelt</translation>
+        <translation type="unfinished">%1: vertikal gespiegelt</translation>
     </message>
     <message>
         <source>ASCII table</source>
-        <translation type="obsolete">ASCII-Tabelle</translation>
+        <translation type="unfinished">ASCII-Tabelle</translation>
     </message>
     <message>
         <source>%1: set the number of rows to %2</source>
-        <translation type="obsolete">%1: Anzahl Zeilen auf %2 geändert</translation>
+        <translation type="unfinished">%1: Anzahl Zeilen auf %2 geändert</translation>
     </message>
     <message>
         <source>%1: clear all masks</source>
-        <translation type="obsolete">%1: alle Maskierungen gelöscht</translation>
+        <translation type="unfinished">%1: alle Maskierungen gelöscht</translation>
     </message>
     <message>
         <source>%1: add column</source>
-        <translation type="obsolete">%1: Spalte hinzugefügt</translation>
+        <translation type="unfinished">%1: Spalte hinzugefügt</translation>
     </message>
     <message>
         <source>%1: set plot designation(s)</source>
-        <translation type="obsolete">%1: Darstellungszuordnung(en) geändert</translation>
+        <translation type="unfinished">%1: Darstellungszuordnung(en) geändert</translation>
     </message>
     <message>
         <source>%1: normalize column(s)</source>
-        <translation type="obsolete">%1: Spalte(n) normiert</translation>
+        <translation type="unfinished">%1: Spalte(n) normiert</translation>
     </message>
     <message>
         <source>%1: normalize selection</source>
-        <translation type="obsolete">%1: Auswahl normiert</translation>
+        <translation type="unfinished">%1: Auswahl normiert</translation>
     </message>
     <message>
         <source>%1: move column %2 from position %3 to %4</source>
-        <translation type="obsolete">%1: Spalte %2 von %3 nach %4 verschoben</translation>
+        <translation type="unfinished">%1: Spalte %2 von %3 nach %4 verschoben</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/globals.cpp" line="160"/>
@@ -17537,7 +17541,7 @@ Absolutbetrag von x.</translation>
     </message>
     <message>
         <source>%1: clear selected cell(s)</source>
-        <translation type="obsolete">%1: gewählte Zelle(n) leeren</translation>
+        <translation type="unfinished">%1: gewählte Zelle(n) leeren</translation>
     </message>
 </context>
 <context>
@@ -19038,7 +19042,7 @@ Wollen sie Zellen einfügen?</translation>
     </message>
     <message>
         <source>Could not write to file: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Please verify that you have the right to write to this location!</source>
-        <translation type="obsolete">Konnte nicht in Datei &lt;br&gt;&lt;h4&gt; %1 &lt;/h4&gt; schreiben.&lt;p&gt;Bitte überprüfen Sie Ihre Schreibrechte!</translation>
+        <translation type="unfinished">Konnte nicht in Datei &lt;br&gt;&lt;h4&gt; %1 &lt;/h4&gt; schreiben.&lt;p&gt;Bitte überprüfen Sie Ihre Schreibrechte!</translation>
     </message>
     <message>
         <source>Go to Cell</source>
@@ -19354,12 +19358,12 @@ Wollen sie Zellen einfügen?</translation>
     <name>TableModel</name>
     <message>
         <source>(masked)</source>
-        <translation type="obsolete">(maskiert)</translation>
+        <translation type="unfinished">(maskiert)</translation>
     </message>
     <message>
         <source>invalid cell (ignored in all operations)</source>
         <comment>tooltip string for invalid rows</comment>
-        <translation type="obsolete">ungültige Zelle (wird von allen Operationen ignoriert)</translation>
+        <translation type="unfinished">ungültige Zelle (wird von allen Operationen ignoriert)</translation>
     </message>
     <message>
         <source>-</source>
@@ -19470,11 +19474,11 @@ Wollen sie Zellen einfügen?</translation>
     </message>
     <message>
         <source>Show/hide control tabs</source>
-        <translation type="obsolete">Zeige/verstecke Kontrollreiter</translation>
+        <translation type="unfinished">Zeige/verstecke Kontrollreiter</translation>
     </message>
     <message>
         <source>Numeric</source>
-        <translation type="obsolete">Numerisch</translation>
+        <translation type="unfinished">Numerisch</translation>
     </message>
     <message>
         <source>Text</source>
@@ -19490,83 +19494,83 @@ Wollen sie Zellen einfügen?</translation>
     </message>
     <message>
         <source>Date and time</source>
-        <translation type="obsolete">Datum und Uhrzeit</translation>
+        <translation type="unfinished">Datum und Uhrzeit</translation>
     </message>
     <message>
         <source>years</source>
-        <translation type="obsolete">Jahre</translation>
+        <translation type="unfinished">Jahre</translation>
     </message>
     <message>
         <source>months</source>
-        <translation type="obsolete">Monate</translation>
+        <translation type="unfinished">Monate</translation>
     </message>
     <message>
         <source>days</source>
-        <translation type="obsolete">Tage</translation>
+        <translation type="unfinished">Tage</translation>
     </message>
     <message>
         <source>hours</source>
-        <translation type="obsolete">Stunden</translation>
+        <translation type="unfinished">Stunden</translation>
     </message>
     <message>
         <source>minutes</source>
-        <translation type="obsolete">Minuten</translation>
+        <translation type="unfinished">Minuten</translation>
     </message>
     <message>
         <source>seconds</source>
-        <translation type="obsolete">Sekunden</translation>
+        <translation type="unfinished">Sekunden</translation>
     </message>
     <message>
         <source>milliseconds</source>
-        <translation type="obsolete">Millisekunden</translation>
+        <translation type="unfinished">Millisekunden</translation>
     </message>
     <message>
         <source>Current column:
 Name: %1
 Position: %2</source>
-        <translation type="obsolete">Aktuelle Spalte:
+        <translation type="unfinished">Aktuelle Spalte:
 Name: %1
 Position: %2</translation>
     </message>
     <message>
         <source>Decimal</source>
-        <translation type="obsolete">Dezimal</translation>
+        <translation type="unfinished">Dezimal</translation>
     </message>
     <message>
         <source>Scientific (e)</source>
-        <translation type="obsolete">Wissenschaftlich (e)</translation>
+        <translation type="unfinished">Wissenschaftlich (e)</translation>
     </message>
     <message>
         <source>Scientific (E)</source>
-        <translation type="obsolete">Wissenschaftlich (E)</translation>
+        <translation type="unfinished">Wissenschaftlich (E)</translation>
     </message>
     <message>
         <source>Number without leading zero</source>
-        <translation type="obsolete">Zahl ohne führend Null</translation>
+        <translation type="unfinished">Zahl ohne führend Null</translation>
     </message>
     <message>
         <source>Number with leading zero</source>
-        <translation type="obsolete">Zahl mit führender Null</translation>
+        <translation type="unfinished">Zahl mit führender Null</translation>
     </message>
     <message>
         <source>Abbreviated month name</source>
-        <translation type="obsolete">Abgekürzter Monatsname</translation>
+        <translation type="unfinished">Abgekürzter Monatsname</translation>
     </message>
     <message>
         <source>Full month name</source>
-        <translation type="obsolete">Ausgeschriebener Monatsname</translation>
+        <translation type="unfinished">Ausgeschriebener Monatsname</translation>
     </message>
     <message>
         <source>Abbreviated day name</source>
-        <translation type="obsolete">Abgekürzter Wochentag</translation>
+        <translation type="unfinished">Abgekürzter Wochentag</translation>
     </message>
     <message>
         <source>Full day name</source>
-        <translation type="obsolete">Ausgeschriebener Wochentag</translation>
+        <translation type="unfinished">Ausgeschriebener Wochentag</translation>
     </message>
     <message>
         <source>Predefined:</source>
-        <translation type="obsolete">Vordefiniert:</translation>
+        <translation type="unfinished">Vordefiniert:</translation>
     </message>
     <message>
         <source>Format:</source>
@@ -19575,14 +19579,14 @@ Position: %2</translation>
     <message>
         <source>Selected column type:
 </source>
-        <translation type="obsolete">Ausgewählter Spaltentyp:
+        <translation type="unfinished">Ausgewählter Spaltentyp:
 </translation>
     </message>
     <message>
         <source>Double precision
 floating point values
 </source>
-        <translation type="obsolete">Fließkommawerte
+        <translation type="unfinished">Fließkommawerte
 doppelter Präzision
 </translation>
     </message>
@@ -19595,38 +19599,38 @@ doppelter Präzision
     <message>
         <source>Month names
 </source>
-        <translation type="obsolete">Monatsnamen
+        <translation type="unfinished">Monatsnamen
 </translation>
     </message>
     <message>
         <source>Days of the week
 </source>
-        <translation type="obsolete">Wochentage
+        <translation type="unfinished">Wochentage
 </translation>
     </message>
     <message>
         <source>Dates and/or times
 </source>
-        <translation type="obsolete">Datum und/oder Uhrzeit
+        <translation type="unfinished">Datum und/oder Uhrzeit
 </translation>
     </message>
     <message>
         <source>Example: </source>
-        <translation type="obsolete">Beispiel:</translation>
+        <translation type="unfinished">Beispiel:</translation>
     </message>
     <message>
         <source>Hello world!
 </source>
-        <translation type="obsolete">Hallo Welt!
+        <translation type="unfinished">Hallo Welt!
 </translation>
     </message>
     <message>
         <source>Automatic (e)</source>
-        <translation type="obsolete">Automatisch (e)</translation>
+        <translation type="unfinished">Automatisch (e)</translation>
     </message>
     <message>
         <source>Automatic (E)</source>
-        <translation type="obsolete">Automatisch (E)</translation>
+        <translation type="unfinished">Automatisch (E)</translation>
     </message>
 </context>
 <context>
@@ -19969,79 +19973,79 @@ doppelter Präzision
     <name>future::Folder</name>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">unbekanntes Element &apos;%1&apos;</translation>
+        <translation type="unfinished">unbekanntes Element '%1'</translation>
     </message>
     <message>
         <source>no folder element found</source>
-        <translation type="obsolete">kein Ordner-Element gefunden</translation>
+        <translation type="unfinished">kein Ordner-Element gefunden</translation>
     </message>
     <message>
         <source>Folder %1</source>
-        <translation type="obsolete">Ordner %1</translation>
+        <translation type="unfinished">Ordner %1</translation>
     </message>
     <message>
         <source>Column %1</source>
-        <translation type="obsolete">Spalte %1</translation>
+        <translation type="unfinished">Spalte %1</translation>
     </message>
     <message>
         <source>creation of aspect from element &apos;%1&apos; failed</source>
-        <translation type="obsolete">Erzeugung eines Aspects aus dem Element &apos;%1&apos; fehlgeschlagen</translation>
+        <translation type="unfinished">Erzeugung eines Aspects aus dem Element '%1' fehlgeschlagen</translation>
     </message>
     <message>
         <source>no plugin to load element &apos;%1&apos; found</source>
-        <translation type="obsolete">kein Plugin gefunden, um Element &apos;%1&apos; zu laden</translation>
+        <translation type="unfinished">kein Plugin gefunden, um Element '%1' zu laden</translation>
     </message>
 </context>
 <context>
     <name>future::Matrix</name>
     <message>
         <source>%1: cut selected cell(s)</source>
-        <translation type="obsolete">%1: gewählte Zelle(n) ausschneiden</translation>
+        <translation type="unfinished">%1: gewählte Zelle(n) ausschneiden</translation>
     </message>
     <message>
         <source>%1: paste from clipboard</source>
-        <translation type="obsolete">%1: einfügen aus Zwischenablage</translation>
+        <translation type="unfinished">%1: einfügen aus Zwischenablage</translation>
     </message>
     <message>
         <source>%1: clear selected cell(s)</source>
-        <translation type="obsolete">%1: gewählte Zelle(n) leeren</translation>
+        <translation type="unfinished">%1: gewählte Zelle(n) leeren</translation>
     </message>
     <message>
         <source>Cu&amp;t</source>
-        <translation type="obsolete">&amp;Ausschneiden</translation>
+        <translation type="unfinished">&amp;Ausschneiden</translation>
     </message>
     <message>
         <source>&amp;Copy</source>
-        <translation type="obsolete">&amp;Kopieren</translation>
+        <translation type="unfinished">&amp;Kopieren</translation>
     </message>
     <message>
         <source>Past&amp;e</source>
-        <translation type="obsolete">&amp;Einfügen</translation>
+        <translation type="unfinished">&amp;Einfügen</translation>
     </message>
     <message>
         <source>Clea&amp;r</source>
         <comment>clear selection</comment>
-        <translation type="obsolete">&amp;Leeren</translation>
+        <translation type="unfinished">&amp;Leeren</translation>
     </message>
     <message>
         <source>Assign &amp;Formula</source>
-        <translation type="obsolete">&amp;Formel zuweisen</translation>
+        <translation type="unfinished">&amp;Formel zuweisen</translation>
     </message>
     <message>
         <source>Recalculate</source>
-        <translation type="obsolete">Neu berechnen</translation>
+        <translation type="unfinished">Neu berechnen</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="obsolete">Alles auswählen</translation>
+        <translation type="unfinished">Alles auswählen</translation>
     </message>
     <message>
         <source>Clear Matrix</source>
-        <translation type="obsolete">Matrix leeren</translation>
+        <translation type="unfinished">Matrix leeren</translation>
     </message>
     <message>
         <source>&amp;Go to Cell</source>
-        <translation type="obsolete">&amp;Gehe zu Zelle</translation>
+        <translation type="unfinished">&amp;Gehe zu Zelle</translation>
     </message>
     <message>
         <source>&amp;Dimensions</source>
@@ -20050,43 +20054,43 @@ doppelter Präzision
     </message>
     <message>
         <source>Set &amp;Coordinates</source>
-        <translation type="obsolete">Setze &amp;Koordinaten</translation>
+        <translation type="unfinished">Setze &amp;Koordinaten</translation>
     </message>
     <message>
         <source>Set Display &amp;Format</source>
-        <translation type="obsolete">Setze Anzeige&amp;format</translation>
+        <translation type="unfinished">Setze Anzeige&amp;format</translation>
     </message>
     <message>
         <source>&amp;Insert Empty Columns</source>
-        <translation type="obsolete">Leere Spalten &amp;einfügen</translation>
+        <translation type="unfinished">Leere Spalten &amp;einfügen</translation>
     </message>
     <message>
         <source>Remo&amp;ve Columns</source>
-        <translation type="obsolete">Spalten &amp;löschen</translation>
+        <translation type="unfinished">Spalten &amp;löschen</translation>
     </message>
     <message>
         <source>Clea&amp;r Columns</source>
-        <translation type="obsolete">Spalten &amp;leeren</translation>
+        <translation type="unfinished">Spalten &amp;leeren</translation>
     </message>
     <message>
         <source>&amp;Add Columns</source>
-        <translation type="obsolete">Sp&amp;alten hinzufügen</translation>
+        <translation type="unfinished">Sp&amp;alten hinzufügen</translation>
     </message>
     <message>
         <source>&amp;Insert Empty Rows</source>
-        <translation type="obsolete">Leere &amp;Zeilen einfügen</translation>
+        <translation type="unfinished">Leere &amp;Zeilen einfügen</translation>
     </message>
     <message>
         <source>Remo&amp;ve Rows</source>
-        <translation type="obsolete">Zeilen &amp;löschen</translation>
+        <translation type="unfinished">Zeilen &amp;löschen</translation>
     </message>
     <message>
         <source>Clea&amp;r Rows</source>
-        <translation type="obsolete">Zeilen&amp;inhalte löschen</translation>
+        <translation type="unfinished">Zeilen&amp;inhalte löschen</translation>
     </message>
     <message>
         <source>&amp;Add Rows</source>
-        <translation type="obsolete">Zeilen hinzufügen</translation>
+        <translation type="unfinished">Zeilen hinzufügen</translation>
     </message>
     <message>
         <source>&amp;Matrix</source>
@@ -20094,15 +20098,15 @@ doppelter Präzision
     </message>
     <message>
         <source>Go to Cell</source>
-        <translation type="obsolete">Gehe zu Zelle</translation>
+        <translation type="unfinished">Gehe zu Zelle</translation>
     </message>
     <message>
         <source>Enter column</source>
-        <translation type="obsolete">Spalte eingeben</translation>
+        <translation type="unfinished">Spalte eingeben</translation>
     </message>
     <message>
         <source>Enter row</source>
-        <translation type="obsolete">Zeile eingeben</translation>
+        <translation type="unfinished">Zeile eingeben</translation>
     </message>
     <message>
         <source>Set Matrix Dimensions</source>
@@ -20118,67 +20122,67 @@ doppelter Präzision
     </message>
     <message>
         <source>invalid row or column count</source>
-        <translation type="obsolete">ungültige Zeilen- oder Spaltenanzahl</translation>
+        <translation type="unfinished">ungültige Zeilen- oder Spaltenanzahl</translation>
     </message>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">unbekanntes Element &apos;%1&apos;</translation>
+        <translation type="unfinished">unbekanntes Element '%1'</translation>
     </message>
     <message>
         <source>no matrix element found</source>
-        <translation type="obsolete">kein Matrix-Element gefunden</translation>
+        <translation type="unfinished">kein Matrix-Element gefunden</translation>
     </message>
     <message>
         <source>invalid or missing numeric format</source>
-        <translation type="obsolete">ungültiges oder fehlendes numerisches Format</translation>
+        <translation type="unfinished">ungültiges oder fehlendes numerisches Format</translation>
     </message>
     <message>
         <source>invalid or missing number of displayed digits</source>
-        <translation type="obsolete">ungültige oder fehlende Anzahl Dezimalstellen</translation>
+        <translation type="unfinished">ungültige oder fehlende Anzahl Dezimalstellen</translation>
     </message>
     <message>
         <source>invalid x start value</source>
-        <translation type="obsolete">ungültiger X-Anfangswert</translation>
+        <translation type="unfinished">ungültiger X-Anfangswert</translation>
     </message>
     <message>
         <source>invalid x end value</source>
-        <translation type="obsolete">ungültiger X-Endwert</translation>
+        <translation type="unfinished">ungültiger X-Endwert</translation>
     </message>
     <message>
         <source>invalid y start value</source>
-        <translation type="obsolete">ungültiger Y-Anfangswert</translation>
+        <translation type="unfinished">ungültiger Y-Anfangswert</translation>
     </message>
     <message>
         <source>invalid y end value</source>
-        <translation type="obsolete">ungültiger Y-Endwert</translation>
+        <translation type="unfinished">ungültiger Y-Endwert</translation>
     </message>
     <message>
         <source>invalid or missing row index</source>
-        <translation type="obsolete">ungültiger oder fehlender Zeilenindex</translation>
+        <translation type="unfinished">ungültiger oder fehlender Zeilenindex</translation>
     </message>
     <message>
         <source>invalid row height</source>
-        <translation type="obsolete">ungültige Zeilenhöhe</translation>
+        <translation type="unfinished">ungültige Zeilenhöhe</translation>
     </message>
     <message>
         <source>invalid or missing column index</source>
-        <translation type="obsolete">ungültiger oder fehlender Spaltenindex</translation>
+        <translation type="unfinished">ungültiger oder fehlender Spaltenindex</translation>
     </message>
     <message>
         <source>invalid column width</source>
-        <translation type="obsolete">ungültige Spaltenbreite</translation>
+        <translation type="unfinished">ungültige Spaltenbreite</translation>
     </message>
     <message>
         <source>invalid cell value</source>
-        <translation type="obsolete">ungültiger Zelleninhalt</translation>
+        <translation type="unfinished">ungültiger Zelleninhalt</translation>
     </message>
     <message>
         <source>Hide Controls</source>
-        <translation type="obsolete">Verstecke Kontrollreiter</translation>
+        <translation type="unfinished">Verstecke Kontrollreiter</translation>
     </message>
     <message>
         <source>Show Controls</source>
-        <translation type="obsolete">Zeige Kontrollreiter</translation>
+        <translation type="unfinished">Zeige Kontrollreiter</translation>
     </message>
     <message>
         <source>Matrix</source>
@@ -20202,45 +20206,45 @@ doppelter Präzision
     </message>
     <message>
         <source>&amp;Transpose</source>
-        <translation type="obsolete">&amp;Transponieren</translation>
+        <translation type="unfinished">&amp;Transponieren</translation>
     </message>
     <message>
         <source>Mirror &amp;Horizontally</source>
-        <translation type="obsolete">&amp;horizontal spiegeln</translation>
+        <translation type="unfinished">&amp;horizontal spiegeln</translation>
     </message>
     <message>
         <source>Mirror &amp;Vertically</source>
-        <translation type="obsolete">&amp;vertikal spiegeln</translation>
+        <translation type="unfinished">&amp;vertikal spiegeln</translation>
     </message>
     <message>
         <source>&amp;Import Image</source>
         <comment>import image as matrix</comment>
-        <translation type="obsolete">Bild &amp;importieren</translation>
+        <translation type="unfinished">Bild &amp;importieren</translation>
     </message>
     <message>
         <source>&amp;Duplicate</source>
         <comment>duplicate matrix</comment>
-        <translation type="obsolete">&amp;Duplizieren</translation>
+        <translation type="unfinished">&amp;Duplizieren</translation>
     </message>
     <message>
         <source>Images</source>
-        <translation type="obsolete">Bilder</translation>
+        <translation type="unfinished">Bilder</translation>
     </message>
     <message>
         <source>Import image from file</source>
-        <translation type="obsolete">Bild aus Datei importieren</translation>
+        <translation type="unfinished">Bild aus Datei importieren</translation>
     </message>
     <message>
         <source>Error importing image</source>
-        <translation type="obsolete">Fehler beim Importieren des Bildes</translation>
+        <translation type="unfinished">Fehler beim Importieren des Bildes</translation>
     </message>
     <message>
         <source>Import of image &apos;%1&apos; failed</source>
-        <translation type="obsolete">Import des Bildes &apos;%1&apos; fehlgeschlagen</translation>
+        <translation type="unfinished">Import des Bildes '%1' fehlgeschlagen</translation>
     </message>
     <message>
         <source>%1: apply formula to selection</source>
-        <translation type="obsolete">%1: wende Formel auf Auswahl an</translation>
+        <translation type="unfinished">%1: wende Formel auf Auswahl an</translation>
     </message>
     <message>
         <source>SciDAVis</source>
@@ -20248,7 +20252,7 @@ doppelter Präzision
     </message>
     <message>
         <source>Import image...</source>
-        <translation type="obsolete">Bild importieren...</translation>
+        <translation type="unfinished">Bild importieren...</translation>
     </message>
     <message>
         <source>Matrix %1</source>
@@ -20259,74 +20263,74 @@ doppelter Präzision
     <name>future::SortDialog</name>
     <message>
         <source>Sorting Options</source>
-        <translation type="obsolete">Sortierungsoptionen</translation>
+        <translation type="unfinished">Sortierungsoptionen</translation>
     </message>
     <message>
         <source>Sort columns</source>
-        <translation type="obsolete">Spalten sortieren</translation>
+        <translation type="unfinished">Spalten sortieren</translation>
     </message>
     <message>
         <source>Separately</source>
-        <translation type="obsolete">Einzeln</translation>
+        <translation type="unfinished">Einzeln</translation>
     </message>
     <message>
         <source>Together</source>
-        <translation type="obsolete">Zusammen</translation>
+        <translation type="unfinished">Zusammen</translation>
     </message>
     <message>
         <source>Order</source>
-        <translation type="obsolete">Reihenfolge</translation>
+        <translation type="unfinished">Reihenfolge</translation>
     </message>
     <message>
         <source>Ascending</source>
-        <translation type="obsolete">Aufsteigend</translation>
+        <translation type="unfinished">Aufsteigend</translation>
     </message>
     <message>
         <source>Descending</source>
-        <translation type="obsolete">Absteigend</translation>
+        <translation type="unfinished">Absteigend</translation>
     </message>
     <message>
         <source>Leading column</source>
-        <translation type="obsolete">Sortieren nach</translation>
+        <translation type="unfinished">Sortieren nach</translation>
     </message>
     <message>
         <source>&amp;Sort</source>
-        <translation type="obsolete">&amp;Sortieren</translation>
+        <translation type="unfinished">&amp;Sortieren</translation>
     </message>
     <message>
         <source>&amp;Close</source>
-        <translation type="obsolete">S&amp;chließen</translation>
+        <translation type="unfinished">S&amp;chließen</translation>
     </message>
 </context>
 <context>
     <name>future::Table</name>
     <message>
         <source>%1: cut selected cell(s)</source>
-        <translation type="obsolete">%1: gewählte Zelle(n) ausschneiden</translation>
+        <translation type="unfinished">%1: gewählte Zelle(n) ausschneiden</translation>
     </message>
     <message>
         <source>%1: paste from clipboard</source>
-        <translation type="obsolete">%1: aus Zwischenablage einfügen</translation>
+        <translation type="unfinished">%1: aus Zwischenablage einfügen</translation>
     </message>
     <message>
         <source>%1: mask selected cell(s)</source>
-        <translation type="obsolete">%1: gewählte Zelle(n) maskiert</translation>
+        <translation type="unfinished">%1: gewählte Zelle(n) maskiert</translation>
     </message>
     <message>
         <source>%1: unmask selected cell(s)</source>
-        <translation type="obsolete">%1: gewählte Zelle(n) demaskiert</translation>
+        <translation type="unfinished">%1: gewählte Zelle(n) demaskiert</translation>
     </message>
     <message>
         <source>%1: apply formula to selection</source>
-        <translation type="obsolete">%1: Formel auf Auswahl angewendet</translation>
+        <translation type="unfinished">%1: Formel auf Auswahl angewendet</translation>
     </message>
     <message>
         <source>%1: fill cells with row numbers</source>
-        <translation type="obsolete">%1: Zellen mit Zeilennummern gefüllt</translation>
+        <translation type="unfinished">%1: Zellen mit Zeilennummern gefüllt</translation>
     </message>
     <message>
         <source>%1: fill cells with random values</source>
-        <translation type="obsolete">%1: Zellen mit Zufallswerten gefüllt</translation>
+        <translation type="unfinished">%1: Zellen mit Zufallswerten gefüllt</translation>
     </message>
     <message>
         <source>%1: clear selected cell(s)</source>
@@ -20334,41 +20338,41 @@ doppelter Präzision
     </message>
     <message>
         <source>&amp;Table</source>
-        <translation type="obsolete">&amp;Tabelle</translation>
+        <translation type="unfinished">&amp;Tabelle</translation>
     </message>
     <message>
         <source>S&amp;et Column(s) As</source>
-        <translation type="obsolete">Darstellungszuordnung</translation>
+        <translation type="unfinished">Darstellungszuordnung</translation>
     </message>
     <message>
         <source>Fi&amp;ll Selection with</source>
-        <translation type="obsolete">Auswahl fü&amp;llen mit</translation>
+        <translation type="unfinished">Auswahl fü&amp;llen mit</translation>
     </message>
     <message>
         <source>Cu&amp;t</source>
-        <translation type="obsolete">&amp;Ausschneiden</translation>
+        <translation type="unfinished">&amp;Ausschneiden</translation>
     </message>
     <message>
         <source>&amp;Copy</source>
-        <translation type="obsolete">&amp;Kopieren</translation>
+        <translation type="unfinished">&amp;Kopieren</translation>
     </message>
     <message>
         <source>Past&amp;e</source>
-        <translation type="obsolete">&amp;Einfügen</translation>
+        <translation type="unfinished">&amp;Einfügen</translation>
     </message>
     <message>
         <source>&amp;Mask</source>
         <comment>mask selection</comment>
-        <translation type="obsolete">&amp;Maskieren</translation>
+        <translation type="unfinished">&amp;Maskieren</translation>
     </message>
     <message>
         <source>&amp;Unmask</source>
         <comment>unmask selection</comment>
-        <translation type="obsolete">&amp;Demaskieren</translation>
+        <translation type="unfinished">&amp;Demaskieren</translation>
     </message>
     <message>
         <source>Assign &amp;Formula</source>
-        <translation type="obsolete">&amp;Formel zuweisen</translation>
+        <translation type="unfinished">&amp;Formel zuweisen</translation>
     </message>
     <message>
         <source>Alt+Q</source>
@@ -20377,11 +20381,11 @@ doppelter Präzision
     <message>
         <source>Clea&amp;r</source>
         <comment>clear selection</comment>
-        <translation type="obsolete">&amp;Leeren</translation>
+        <translation type="unfinished">&amp;Leeren</translation>
     </message>
     <message>
         <source>Recalculate</source>
-        <translation type="obsolete">Neu berechnen</translation>
+        <translation type="unfinished">Neu berechnen</translation>
     </message>
     <message>
         <source>Ctrl+Return</source>
@@ -20389,11 +20393,11 @@ doppelter Präzision
     </message>
     <message>
         <source>Row Numbers</source>
-        <translation type="obsolete">Zeilennummern</translation>
+        <translation type="unfinished">Zeilennummern</translation>
     </message>
     <message>
         <source>Random Values</source>
-        <translation type="obsolete">Zufallswerte</translation>
+        <translation type="unfinished">Zufallswerte</translation>
     </message>
     <message>
         <source>F12</source>
@@ -20401,35 +20405,35 @@ doppelter Präzision
     </message>
     <message>
         <source>Formula Edit Mode</source>
-        <translation type="obsolete">Formeleingabe-Modus</translation>
+        <translation type="unfinished">Formeleingabe-Modus</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="obsolete">Alles auswählen</translation>
+        <translation type="unfinished">Alles auswählen</translation>
     </message>
     <message>
         <source>&amp;Add Column</source>
-        <translation type="obsolete">Sp&amp;alte hinzufügen</translation>
+        <translation type="unfinished">Sp&amp;alte hinzufügen</translation>
     </message>
     <message>
         <source>append a new column to the table</source>
-        <translation type="obsolete">neue Spalte an Tabelle anfügen</translation>
+        <translation type="unfinished">neue Spalte an Tabelle anfügen</translation>
     </message>
     <message>
         <source>Clear Table</source>
-        <translation type="obsolete">Tabelle leeren</translation>
+        <translation type="unfinished">Tabelle leeren</translation>
     </message>
     <message>
         <source>Clear Masks</source>
-        <translation type="obsolete">Maskierungen löschen</translation>
+        <translation type="unfinished">Maskierungen löschen</translation>
     </message>
     <message>
         <source>&amp;Sort Table</source>
-        <translation type="obsolete">Ta&amp;belle sortieren</translation>
+        <translation type="unfinished">Ta&amp;belle sortieren</translation>
     </message>
     <message>
         <source>&amp;Go to Cell</source>
-        <translation type="obsolete">&amp;Gehe zu Zelle</translation>
+        <translation type="unfinished">&amp;Gehe zu Zelle</translation>
     </message>
     <message>
         <source>Ctrl+Alt+G</source>
@@ -20446,19 +20450,19 @@ doppelter Präzision
     </message>
     <message>
         <source>&amp;Insert Empty Columns</source>
-        <translation type="obsolete">Leere Spalten &amp;einfügen</translation>
+        <translation type="unfinished">Leere Spalten &amp;einfügen</translation>
     </message>
     <message>
         <source>Remo&amp;ve Columns</source>
-        <translation type="obsolete">Spalten &amp;löschen</translation>
+        <translation type="unfinished">Spalten &amp;löschen</translation>
     </message>
     <message>
         <source>Clea&amp;r Columns</source>
-        <translation type="obsolete">Spalten &amp;leeren</translation>
+        <translation type="unfinished">Spalten &amp;leeren</translation>
     </message>
     <message>
         <source>&amp;Add Columns</source>
-        <translation type="obsolete">Sp&amp;alten hinzufügen</translation>
+        <translation type="unfinished">Sp&amp;alten hinzufügen</translation>
     </message>
     <message>
         <source>X</source>
@@ -20478,41 +20482,41 @@ doppelter Präzision
     <message>
         <source>X Error</source>
         <comment>plot designation</comment>
-        <translation type="obsolete">X-Fehler</translation>
+        <translation type="unfinished">X-Fehler</translation>
     </message>
     <message>
         <source>Y Error</source>
         <comment>plot designation</comment>
-        <translation type="obsolete">Y-Fehler</translation>
+        <translation type="unfinished">Y-Fehler</translation>
     </message>
     <message>
         <source>None</source>
         <comment>plot designation</comment>
-        <translation type="obsolete">Keine</translation>
+        <translation type="unfinished">Keine</translation>
     </message>
     <message>
         <source>&amp;Normalize Columns</source>
-        <translation type="obsolete">Spalten &amp;normieren</translation>
+        <translation type="unfinished">Spalten &amp;normieren</translation>
     </message>
     <message>
         <source>&amp;Normalize Selection</source>
-        <translation type="obsolete">Auswahl &amp;normieren</translation>
+        <translation type="unfinished">Auswahl &amp;normieren</translation>
     </message>
     <message>
         <source>&amp;Sort Columns</source>
-        <translation type="obsolete">Spalten &amp;sortieren</translation>
+        <translation type="unfinished">Spalten &amp;sortieren</translation>
     </message>
     <message>
         <source>Column Statisti&amp;cs</source>
-        <translation type="obsolete">S&amp;paltenstatistik</translation>
+        <translation type="unfinished">S&amp;paltenstatistik</translation>
     </message>
     <message>
         <source>statistics on columns</source>
-        <translation type="obsolete">Spaltenstatistik</translation>
+        <translation type="unfinished">Spaltenstatistik</translation>
     </message>
     <message>
         <source>Change &amp;Type &amp;&amp; Format</source>
-        <translation type="obsolete">Ändere &amp;Typ &amp;&amp; Format</translation>
+        <translation type="unfinished">Ändere &amp;Typ &amp;&amp; Format</translation>
     </message>
     <message>
         <source>Ctrl+Alt+O</source>
@@ -20520,47 +20524,47 @@ doppelter Präzision
     </message>
     <message>
         <source>Edit Column &amp;Description</source>
-        <translation type="obsolete">Bearbeite &amp;Beschreibung der Spalte</translation>
+        <translation type="unfinished">Bearbeite &amp;Beschreibung der Spalte</translation>
     </message>
     <message>
         <source>&amp;Insert Empty Rows</source>
-        <translation type="obsolete">Leere &amp;Zeilen einfügen</translation>
+        <translation type="unfinished">Leere &amp;Zeilen einfügen</translation>
     </message>
     <message>
         <source>Remo&amp;ve Rows</source>
-        <translation type="obsolete">Zeilen &amp;löschen</translation>
+        <translation type="unfinished">Zeilen &amp;löschen</translation>
     </message>
     <message>
         <source>Clea&amp;r Rows</source>
-        <translation type="obsolete">Zeilen&amp;inhalte löschen</translation>
+        <translation type="unfinished">Zeilen&amp;inhalte löschen</translation>
     </message>
     <message>
         <source>&amp;Add Rows</source>
-        <translation type="obsolete">Zeilen hinzufügen</translation>
+        <translation type="unfinished">Zeilen hinzufügen</translation>
     </message>
     <message>
         <source>Row Statisti&amp;cs</source>
-        <translation type="obsolete">&amp;Zeilenstatistik</translation>
+        <translation type="unfinished">&amp;Zeilenstatistik</translation>
     </message>
     <message>
         <source>statistics on rows</source>
-        <translation type="obsolete">Zeilenstatistik</translation>
+        <translation type="unfinished">Zeilenstatistik</translation>
     </message>
     <message>
         <source>Could not write to file: &lt;br&gt;&lt;h4&gt;%1&lt;/h4&gt;&lt;p&gt;Please verify that you have the right to write to this location!</source>
-        <translation type="obsolete">Konnte nicht in Datei &lt;br&gt;&lt;h4&gt; %1 &lt;/h4&gt; schreiben.&lt;p&gt;Bitte überprüfen Sie Ihre Schreibrechte!</translation>
+        <translation type="unfinished">Konnte nicht in Datei &lt;br&gt;&lt;h4&gt; %1 &lt;/h4&gt; schreiben.&lt;p&gt;Bitte überprüfen Sie Ihre Schreibrechte!</translation>
     </message>
     <message>
         <source>Go to Cell</source>
-        <translation type="obsolete">Gehe zu Zelle</translation>
+        <translation type="unfinished">Gehe zu Zelle</translation>
     </message>
     <message>
         <source>Enter column</source>
-        <translation type="obsolete">Spalte eingeben</translation>
+        <translation type="unfinished">Spalte eingeben</translation>
     </message>
     <message>
         <source>Enter row</source>
-        <translation type="obsolete">Zeile eingeben</translation>
+        <translation type="unfinished">Zeile eingeben</translation>
     </message>
     <message>
         <source>Set Table Dimensions</source>
@@ -20568,59 +20572,59 @@ doppelter Präzision
     </message>
     <message>
         <source>%1: move column %2 from position %3 to %4.</source>
-        <translation type="obsolete">%1: Spalte %2 von %3 nach %4 verschoben</translation>
+        <translation type="unfinished">%1: Spalte %2 von %3 nach %4 verschoben</translation>
     </message>
     <message>
         <source>%1: sort column(s)</source>
-        <translation type="obsolete">%1: Spalte(n) sortiert</translation>
+        <translation type="unfinished">%1: Spalte(n) sortiert</translation>
     </message>
     <message>
         <source>invalid row or column count</source>
-        <translation type="obsolete">ungültige Zeilen- oder Spaltenzahl</translation>
+        <translation type="unfinished">ungültige Zeilen- oder Spaltenzahl</translation>
     </message>
     <message>
         <source>Column %1</source>
-        <translation type="obsolete">Spalte %1</translation>
+        <translation type="unfinished">Spalte %1</translation>
     </message>
     <message>
         <source>unknown element &apos;%1&apos;</source>
-        <translation type="obsolete">unbekanntes Element &apos;%1&apos;</translation>
+        <translation type="unfinished">unbekanntes Element '%1'</translation>
     </message>
     <message>
         <source>columns attribute and number of read columns do not match</source>
-        <translation type="obsolete">Spaltenzahl-Attribut und Anzahl gelesener Spalten sind verschieden</translation>
+        <translation type="unfinished">Spaltenzahl-Attribut und Anzahl gelesener Spalten sind verschieden</translation>
     </message>
     <message>
         <source>no table element found</source>
-        <translation type="obsolete">kein Tabelle-Element gefunden</translation>
+        <translation type="unfinished">kein Tabelle-Element gefunden</translation>
     </message>
     <message>
         <source>Hide Comments</source>
-        <translation type="obsolete">Verstecke Kommentare</translation>
+        <translation type="unfinished">Verstecke Kommentare</translation>
     </message>
     <message>
         <source>Show Comments</source>
-        <translation type="obsolete">Zeige Kommentare</translation>
+        <translation type="unfinished">Zeige Kommentare</translation>
     </message>
     <message>
         <source>Hide Controls</source>
-        <translation type="obsolete">Verstecke Kontrollreiter</translation>
+        <translation type="unfinished">Verstecke Kontrollreiter</translation>
     </message>
     <message>
         <source>Show Controls</source>
-        <translation type="obsolete">Zeige Kontrollreiter</translation>
+        <translation type="unfinished">Zeige Kontrollreiter</translation>
     </message>
     <message>
         <source>invalid or missing column index</source>
-        <translation type="obsolete">ungültiger oder fehlender Spaltenindex</translation>
+        <translation type="unfinished">ungültiger oder fehlender Spaltenindex</translation>
     </message>
     <message>
         <source>invalid column width</source>
-        <translation type="obsolete">ungültige Spaltenbreite</translation>
+        <translation type="unfinished">ungültige Spaltenbreite</translation>
     </message>
     <message>
         <source>Table</source>
-        <translation type="obsolete">Tabelle</translation>
+        <translation type="unfinished">Tabelle</translation>
     </message>
 </context>
 <context>
@@ -20759,6 +20763,146 @@ doppelter Präzision
     <message>
         <source>315</source>
         <translation type="obsolete">315</translation>
+    </message>
+</context>
+<context>
+    <name>AddPlot2DDialog</name>
+    <message>
+        <source> Vertical steps</source>
+        <translation type="unfinished"> Vertikale Schritte</translation>
+    </message>
+    <message>
+        <source> Horizontal steps</source>
+        <translation type="unfinished"> Horizontale Schritte</translation>
+    </message>
+</context>
+<context>
+    <name>ApplicationSettingsPage</name>
+    <message>
+        <source>Check for new versions at startup</source>
+        <translation type="unfinished">Beim Starten die Verfügbarkeit einer neuen Version prüfen</translation>
+    </message>
+    <message>
+        <source>Restart AlphaPlot to apply the interface language.</source>
+        <translation>Starten Sie AlphaPlot neu, um die Oberflächensprache zu übernehmen.</translation>
+    </message>
+</context>
+<context>
+    <name>AprojHandler</name>
+    <message>
+        <source>File opening error</source>
+        <translation type="unfinished">Fehler beim Öffnen der Datei</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleWidget</name>
+    <message>
+        <source>Scripting Console</source>
+        <translation type="unfinished">Skriptkonsole</translation>
+    </message>
+
+</context>
+<context>
+    <name>FittingSettings</name>
+    <message>
+        <source>Generated Fit Curve</source>
+        <translation type="unfinished">Generierte Anpassungskurve</translation>
+    </message>
+    <message>
+        <source>Uniform X Function</source>
+        <translation type="unfinished">Uniforme X-Funktion</translation>
+    </message>
+    <message>
+        <source>2 points for linear fits</source>
+        <translation type="unfinished">2 Punkte für lineare Anpassung</translation>
+    </message>
+    <message>
+        <source>Parameters Output</source>
+        <translation type="unfinished">Parameterausgabe</translation>
+    </message>
+    <message>
+        <source>Write Parameters to Result Log</source>
+        <translation type="unfinished">Parameter ins Ergebnislog schreiben</translation>
+    </message>
+    <message>
+        <source>Paste Parameters to Plot</source>
+        <translation type="unfinished">Parameter ins Diagramm einfügen</translation>
+    </message>
+</context>
+<context>
+    <name>FolderTreeWidget</name>
+    <message>
+        <source>Please enter a valid name!</source>
+        <translation type="unfinished">Bitte einen gültigen Namen eingeben!</translation>
+    </message>
+    <message>
+        <source>Please choose another name!</source>
+        <translation type="unfinished">Bitte einen anderen Namen wählen!</translation>
+    </message>
+
+</context>
+<context>
+    <name>Function2DDialog</name>
+    <message>
+        <source>Start limit error</source>
+        <translation type="unfinished">Startwertfehler</translation>
+    </message>
+    <message>
+        <source>End limit error</source>
+        <translation type="unfinished">Endwertfehler</translation>
+    </message>
+</context>
+<context>
+    <name>GeneralNumericFormatSettings</name>
+    <message>
+        <source>Default Number of Decimal Digits</source>
+        <translation type="unfinished">Vorgabe Anzahl Dezimalstellen</translation>
+    </message>
+    <message>
+        <source>Decimal Separators</source>
+        <translation type="unfinished">Dezimaltrenner</translation>
+    </message>
+</context>
+<context>
+    <name>ImageExportDlg</name>
+    <message>
+        <source>Resolution (DPI)</source>
+        <translation type="unfinished">Auflösung (DPI)</translation>
+    </message>
+</context>
+<context>
+    <name>Note</name>
+    <message>
+        <source>XML read error: </source>
+        <comment>prefix for XML error messages</comment>
+        <translation type="unfinished">Fehler beim Lesen von XML-Daten:</translation>
+    </message>
+    <message>
+        <source> (non-critical)</source>
+        <comment>postfix for XML error messages</comment>
+        <translation type="unfinished"> (unkritisch)</translation>
+    </message>
+    <message>
+        <source>aspect name missing or empty</source>
+        <translation type="unfinished">Name des Aspekts fehlt oder ist leer</translation>
+    </message>
+    <message>
+        <source>Invalid creation time for '%1'. Using current time.</source>
+        <translation type="unfinished">Ungültiger Erstellzeitpunkt für '%1'. Aktueller Zeitpunkt wird stattdessen verwendet.</translation>
+    </message>
+</context>
+<context>
+    <name>PropertyItem</name>
+    <message>
+        <source>Background Color</source>
+        <translation type="unfinished">Hintergrundfarbe</translation>
+    </message>
+</context>
+<context>
+    <name>TableBasicSettings</name>
+    <message>
+        <source>Default Column Separator</source>
+        <translation type="unfinished">Standard-Spaltentrenner</translation>
     </message>
 </context>
 </TS>

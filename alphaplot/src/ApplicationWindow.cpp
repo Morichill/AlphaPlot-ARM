@@ -3407,6 +3407,8 @@ void ApplicationWindow::loadSettings() {
 #else  // defined PLUGIN_PATH
   fitPluginsPath = defaultFitPluginsPath;
 #endif
+  if (QDir::isRelativePath(fitPluginsPath))
+    fitPluginsPath = QDir(qApp->applicationDirPath()).absoluteFilePath(fitPluginsPath);
 
 #ifdef Q_OS_WIN
   templatesDir =

@@ -6,7 +6,7 @@
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1050"/>
         <source>&amp;File</source>
-        <translation type="unfinished">ファイル(&amp;F)</translation>
+        <translation>ファイル (&amp;F)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10461"/>
@@ -24,7 +24,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="686"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="720"/>
         <source>&amp;New</source>
-        <translation type="unfinished">新規作成(&amp;N)</translation>
+        <translation>新規 (&amp;N)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10489"/>
@@ -44,7 +44,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10500"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11068"/>
         <source>&amp;Save Project</source>
-        <translation type="unfinished">プロジェクトの保存(&amp;S)</translation>
+        <translation>プロジェクトを保存 (&amp;S)</translation>
     </message>
     <message>
         <source>Save Project &amp;as...</source>
@@ -98,19 +98,19 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10602"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11160"/>
         <source>&amp;Quit</source>
-        <translation type="unfinished">終了(&amp;Q)</translation>
+        <translation>終了 (&amp;Q)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10520"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11084"/>
         <source>&amp;Undo</source>
-        <translation type="unfinished">元に戻す(&amp;U)</translation>
+        <translation>元に戻す (&amp;U)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10525"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11088"/>
         <source>&amp;Redo</source>
-        <translation type="unfinished">やり直す(&amp;R)</translation>
+        <translation>やり直す (&amp;R)</translation>
     </message>
     <message>
         <source>Cu&amp;t selection</source>
@@ -135,7 +135,7 @@
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1051"/>
         <source>&amp;Edit</source>
-        <translation type="unfinished">編集(&amp;E)</translation>
+        <translation>編集 (&amp;E)</translation>
     </message>
     <message>
         <source>Plot &amp;wizard</source>
@@ -159,7 +159,7 @@
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1052"/>
         <source>&amp;View</source>
-        <translation type="unfinished">表示(&amp;V)</translation>
+        <translation>表示 (&amp;V)</translation>
     </message>
     <message>
         <source>&amp;Add/Remove curve</source>
@@ -216,7 +216,7 @@
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1076"/>
         <source>&amp;Graph</source>
-        <translation type="unfinished">グラフ(&amp;G)</translation>
+        <translation>グラフ (&amp;G)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10651"/>
@@ -230,7 +230,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11203"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11246"/>
         <source>&amp;Scatter</source>
-        <translation type="unfinished">点のみ(&amp;S)</translation>
+        <translation>散布図 (&amp;S)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10659"/>
@@ -274,7 +274,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10700"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11233"/>
         <source>&amp;Histogram</source>
-        <translation type="unfinished">ヒストグラム(&amp;H)</translation>
+        <translation>ヒストグラム (&amp;H)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="691"/>
@@ -292,7 +292,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="195"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="673"/>
         <source>Project Explorer</source>
-        <translation type="unfinished"></translation>
+        <translation>プロジェクトエクスプローラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="202"/>
@@ -329,7 +329,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="232"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="669"/>
         <source>View</source>
-        <translation type="unfinished"></translation>
+        <translation>表示</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="233"/>
@@ -388,7 +388,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="392"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="681"/>
         <source>File</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="410"/>
@@ -399,7 +399,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="429"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="682"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>編集</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="441"/>
@@ -424,7 +424,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13086"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13132"/>
         <source>Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>グラフ</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="449"/>
@@ -557,7 +557,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="570"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="679"/>
         <source>Plot</source>
-        <translation type="unfinished"></translation>
+        <translation>プロット</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="580"/>
@@ -574,7 +574,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13078"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13122"/>
         <source>Table</source>
-        <translation type="unfinished"></translation>
+        <translation>テーブル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="639"/>
@@ -665,7 +665,7 @@
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1129"/>
         <source>&amp;Table</source>
-        <translation type="unfinished"></translation>
+        <translation>テーブル (&amp;T)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1133"/>
@@ -729,7 +729,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13737"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13740"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1472"/>
@@ -824,7 +824,7 @@
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13074"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13117"/>
         <source>Matrix</source>
-        <translation type="unfinished"></translation>
+        <translation>行列</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="1745"/>
@@ -1218,7 +1218,7 @@ Various parts of this file may not be displayed as expected.</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="6731"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="9137"/>
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="4880"/>
@@ -1407,7 +1407,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="6193"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="7677"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="6235"/>
@@ -1536,7 +1536,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="8109"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="8199"/>
         <source>&amp;Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>コピー (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="7545"/>
@@ -1586,7 +1586,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10545"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11107"/>
         <source>&amp;Delete Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>選択範囲を削除 (&amp;D)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="7773"/>
@@ -1734,7 +1734,7 @@ Are you sure you want to continue?</source>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="8200"/>
         <source>&amp;Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>貼り付け (&amp;P)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="8202"/>
@@ -1895,7 +1895,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10465"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11034"/>
         <source>New &amp;Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>新規グラフ (&amp;G)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10466"/>
@@ -1919,7 +1919,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10476"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11045"/>
         <source>New &amp;Matrix</source>
-        <translation type="unfinished"></translation>
+        <translation>新規行列 (&amp;M)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10477"/>
@@ -1986,7 +1986,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11072"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="12520"/>
         <source>Save Project &amp;As...</source>
-        <translation type="unfinished"></translation>
+        <translation>プロジェクトに名前を付けて保存… (&amp;A)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10508"/>
@@ -2056,7 +2056,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10541"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11103"/>
         <source>&amp;Paste Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>選択範囲に貼り付け (&amp;P)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10542"/>
@@ -2706,7 +2706,7 @@ Are you sure you want to continue?</source>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11031"/>
         <source>Open a new project</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいプロジェクトを開く</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11035"/>
@@ -3584,7 +3584,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13082"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13127"/>
         <source>Note</source>
-        <translation type="unfinished"></translation>
+        <translation>ノート</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="13090"/>
@@ -4018,7 +4018,7 @@ Are you sure you want to continue?</source>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="10820"/>
         <location filename="../../libscidavis/src/ApplicationWindow.cpp" line="11299"/>
         <source>&amp;Help</source>
-        <translation type="unfinished">ヘルプ(&amp;H)</translation>
+        <translation>ヘルプ (&amp;H)</translation>
     </message>
     <message>
         <source>&amp;About</source>
@@ -4029,6 +4029,62 @@ Are you sure you want to continue?</source>
         <source>English</source>
         <comment>translate this to the language of the translation file, NOT to the meaning of English!</comment>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fi&amp;le</source>
+        <translation>ファイル (&amp;L)</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>ヘルプ</translation>
+    </message>
+    <message>
+        <source>Pl&amp;ot</source>
+        <translation>プロット (&amp;O)</translation>
+    </message>
+    <message>
+        <source>Scatter</source>
+        <translation>散布図</translation>
+    </message>
+    <message>
+        <source>Analysis</source>
+        <translation>解析</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>ツール</translation>
+    </message>
+    <message>
+        <source>&amp;Open...</source>
+        <translation>開く… (&amp;O)</translation>
+    </message>
+    <message>
+        <source>Sa&amp;ve Project As...</source>
+        <translation>プロジェクトに名前を付けて保存… (&amp;V)</translation>
+    </message>
+    <message>
+        <source>&amp;Print...</source>
+        <translation>印刷… (&amp;P)</translation>
+    </message>
+    <message>
+        <source>&amp;New Project</source>
+        <translation>新規プロジェクト (&amp;N)</translation>
+    </message>
+    <message>
+        <source>N&amp;ew Table</source>
+        <translation>新規テーブル (&amp;E)</translation>
+    </message>
+    <message>
+        <source>&amp;Cut Selection</source>
+        <translation>選択範囲を切り取る (&amp;C)</translation>
+    </message>
+    <message>
+        <source>Copy &amp;Selection</source>
+        <translation>選択範囲をコピー (&amp;S)</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>エクスポート</translation>
     </message>
 </context>
 <context>
@@ -4083,7 +4139,7 @@ Are you sure you want to continue?</source>
     <message>
         <location filename="../../libscidavis/src/AssociationsDialog.cpp" line="79"/>
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/AssociationsDialog.cpp" line="305"/>
@@ -5377,7 +5433,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/Convolution.cpp" line="92"/>
         <location filename="../../libscidavis/src/Convolution.cpp" line="117"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Convolution.cpp" line="58"/>
@@ -5437,7 +5493,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/Correlation.cpp" line="97"/>
         <location filename="../../libscidavis/src/Correlation.cpp" line="127"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Correlation.cpp" line="59"/>
@@ -5708,7 +5764,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/DataSetDialog.cpp" line="66"/>
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル (&amp;C)</translation>
     </message>
 </context>
 <context>
@@ -5805,7 +5861,11 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/ErrDialog.cpp" line="203"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
     </message>
 </context>
 <context>
@@ -5877,7 +5937,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/ExpDecayDialog.cpp" line="112"/>
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>色</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ExpDecayDialog.cpp" line="119"/>
@@ -5887,7 +5947,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/ExpDecayDialog.cpp" line="122"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ExpDecayDialog.cpp" line="195"/>
@@ -5945,7 +6005,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/ExportDialog.cpp" line="45"/>
         <source>Table</source>
-        <translation type="unfinished"></translation>
+        <translation>テーブル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ExportDialog.cpp" line="50"/>
@@ -6006,17 +6066,17 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/ExportDialog.cpp" line="93"/>
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ExportDialog.cpp" line="95"/>
         <source>&amp;Help</source>
-        <translation type="unfinished">ヘルプ(&amp;H)</translation>
+        <translation>ヘルプ (&amp;H)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ExportDialog.cpp" line="115"/>
         <source>Help</source>
-        <translation type="unfinished"></translation>
+        <translation>ヘルプ</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ExportDialog.cpp" line="143"/>
@@ -6057,7 +6117,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/FFT.cpp" line="195"/>
         <location filename="../../libscidavis/src/FFT.cpp" line="343"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FFT.cpp" line="76"/>
@@ -6196,7 +6256,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FFTDialog.cpp" line="114"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FFTDialog.cpp" line="144"/>
@@ -6206,7 +6266,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FFTDialog.cpp" line="159"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FFTDialog.cpp" line="159"/>
@@ -6236,7 +6296,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/FFTFilter.cpp" line="68"/>
         <location filename="../../libscidavis/src/FFTFilter.cpp" line="90"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FFTFilter.cpp" line="69"/>
@@ -6293,7 +6353,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/Filter.cpp" line="122"/>
         <location filename="../../libscidavis/src/Filter.cpp" line="215"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Filter.cpp" line="84"/>
@@ -6395,7 +6455,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/FilterDialog.cpp" line="84"/>
         <location filename="../../libscidavis/src/FilterDialog.cpp" line="90"/>
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>色</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FilterDialog.cpp" line="95"/>
@@ -6405,7 +6465,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FilterDialog.cpp" line="97"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FilterDialog.cpp" line="123"/>
@@ -6498,7 +6558,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FindDialog.cpp" line="105"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
 </context>
 <context>
@@ -6506,7 +6566,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/Fit.cpp" line="233"/>
         <source>Plot</source>
-        <translation type="unfinished"></translation>
+        <translation>プロット</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Fit.cpp" line="234"/>
@@ -6604,7 +6664,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/Fit.cpp" line="402"/>
         <location filename="../../libscidavis/src/Fit.cpp" line="422"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Fit.cpp" line="372"/>
@@ -6726,7 +6786,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="134"/>
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>色</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="143"/>
@@ -6793,7 +6853,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/FitDialog.cpp" line="296"/>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="411"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="197"/>
@@ -6823,7 +6883,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="233"/>
         <source>Basic</source>
-        <translation type="unfinished"></translation>
+        <translation>基本</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="234"/>
@@ -6864,7 +6924,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="274"/>
         <source>&amp;Save</source>
-        <translation type="unfinished"></translation>
+        <translation>保存 (&amp;S)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="276"/>
@@ -6890,7 +6950,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="294"/>
         <source>Rese&amp;t</source>
-        <translation type="unfinished"></translation>
+        <translation>リセット (&amp;T)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="298"/>
@@ -6971,7 +7031,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="406"/>
         <source>&amp;Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>適用 (&amp;A)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="453"/>
@@ -6979,7 +7039,7 @@ The following special codes can be used:
         <location filename="../../libscidavis/src/FitDialog.cpp" line="475"/>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="482"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/FitDialog.cpp" line="454"/>
@@ -7852,7 +7912,7 @@ The following special codes can be used:
     <message>
         <location filename="../../libscidavis/src/ImportASCIIDialog.cpp" line="92"/>
         <source>New Table</source>
-        <translation type="unfinished"></translation>
+        <translation>新規テーブル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ImportASCIIDialog.cpp" line="93"/>
@@ -7995,7 +8055,7 @@ have the same number of rows.</source>
     <message>
         <location filename="../../libscidavis/src/ImportASCIIDialog.cpp" line="164"/>
         <source>&amp;Help</source>
-        <translation type="unfinished">ヘルプ(&amp;H)</translation>
+        <translation>ヘルプ (&amp;H)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ImportASCIIDialog.cpp" line="220"/>
@@ -8047,7 +8107,7 @@ have the same number of rows.</source>
     <message>
         <location filename="../../libscidavis/src/ImportASCIIDialog.cpp" line="231"/>
         <source>Help</source>
-        <translation type="unfinished"></translation>
+        <translation>ヘルプ</translation>
     </message>
 </context>
 <context>
@@ -8107,12 +8167,12 @@ have the same number of rows.</source>
     <message>
         <location filename="../../libscidavis/src/IntDialog.cpp" line="76"/>
         <source>&amp;Help</source>
-        <translation type="unfinished">ヘルプ(&amp;H)</translation>
+        <translation>ヘルプ (&amp;H)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/IntDialog.cpp" line="77"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/IntDialog.cpp" line="102"/>
@@ -8203,7 +8263,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/Integration.cpp" line="92"/>
         <location filename="../../libscidavis/src/Integration.cpp" line="124"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Integration.cpp" line="84"/>
@@ -8238,7 +8298,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/Integration.cpp" line="130"/>
         <source>Plot</source>
-        <translation type="unfinished"></translation>
+        <translation>プロット</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Integration.cpp" line="131"/>
@@ -8296,7 +8356,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/Interpolation.cpp" line="94"/>
         <location filename="../../libscidavis/src/Interpolation.cpp" line="139"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Interpolation.cpp" line="57"/>
@@ -8406,7 +8466,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/InterpolationDialog.cpp" line="79"/>
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>色</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/InterpolationDialog.cpp" line="86"/>
@@ -8416,7 +8476,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/InterpolationDialog.cpp" line="88"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/InterpolationDialog.cpp" line="110"/>
@@ -8887,7 +8947,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/Matrix.cpp" line="304"/>
         <location filename="../../libscidavis/src/Matrix.cpp" line="335"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Matrix.cpp" line="305"/>
@@ -8912,7 +8972,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/Matrix.cpp" line="533"/>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>削除</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Matrix.cpp" line="533"/>
@@ -8922,7 +8982,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/Matrix.cpp" line="533"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Matrix.cpp" line="725"/>
@@ -9501,7 +9561,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/MyWidget.cpp" line="83"/>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>削除</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/MyWidget.cpp" line="83"/>
@@ -9511,7 +9571,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/MyWidget.cpp" line="83"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/MyWidget.cpp" line="109"/>
@@ -9532,6 +9592,10 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/MyWidget.cpp" line="124"/>
         <source>Maximized</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Window</source>
+        <translation>ウィンドウ</translation>
     </message>
 </context>
 <context>
@@ -11027,12 +11091,12 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/PlotWizard.cpp" line="108"/>
         <source>&amp;Plot</source>
-        <translation type="unfinished"></translation>
+        <translation>プロット (&amp;P)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/PlotWizard.cpp" line="112"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/PlotWizard.cpp" line="147"/>
@@ -11052,7 +11116,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/PlotWizard.cpp" line="282"/>
         <location filename="../../libscidavis/src/PlotWizard.cpp" line="321"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/PlotWizard.cpp" line="148"/>
@@ -11180,7 +11244,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/PolynomFitDialog.cpp" line="72"/>
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>色</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/PolynomFitDialog.cpp" line="77"/>
@@ -11195,7 +11259,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/PolynomFitDialog.cpp" line="85"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/PolynomFitDialog.cpp" line="109"/>
@@ -11262,6 +11326,14 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/globals.cpp" line="160"/>
         <source>About SciDAVis</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Window</source>
+        <translation>ウィンドウ</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>全般</translation>
     </message>
 </context>
 <context>
@@ -11390,12 +11462,12 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/ScriptEdit.cpp" line="76"/>
         <source>&amp;Import</source>
-        <translation type="unfinished"></translation>
+        <translation>インポート (&amp;I)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ScriptEdit.cpp" line="79"/>
         <source>&amp;Export</source>
-        <translation type="unfinished"></translation>
+        <translation>エクスポート (&amp;E)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ScriptEdit.cpp" line="125"/>
@@ -11500,7 +11572,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/ScriptingLangDialog.cpp" line="46"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/ScriptingLangDialog.cpp" line="79"/>
@@ -11572,7 +11644,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/SmoothCurveDialog.cpp" line="81"/>
         <location filename="../../libscidavis/src/SmoothCurveDialog.cpp" line="94"/>
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>色</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/SmoothCurveDialog.cpp" line="87"/>
@@ -11587,7 +11659,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/SmoothCurveDialog.cpp" line="102"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
 </context>
 <context>
@@ -11625,7 +11697,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/SmoothFilter.cpp" line="425"/>
         <location filename="../../libscidavis/src/SmoothFilter.cpp" line="432"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/SmoothFilter.cpp" line="72"/>
@@ -11764,7 +11836,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/SurfaceDialog.cpp" line="108"/>
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる (&amp;C)</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/SurfaceDialog.cpp" line="169"/>
@@ -11933,7 +12005,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/Table.cpp" line="1110"/>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>削除</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Table.cpp" line="1110"/>
@@ -11943,7 +12015,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/Table.cpp" line="1110"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/Table.cpp" line="1342"/>
@@ -11977,7 +12049,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <location filename="../../libscidavis/src/TableStatistics.cpp" line="90"/>
         <location filename="../../libscidavis/src/TableStatistics.cpp" line="124"/>
         <source>Mean</source>
-        <translation type="unfinished"></translation>
+        <translation>平均</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/TableStatistics.cpp" line="91"/>
@@ -12027,7 +12099,7 @@ The limits must be within the range of x; If you do not know the maximum (minimu
     <message>
         <location filename="../../libscidavis/src/TableStatistics.cpp" line="123"/>
         <source>Rows</source>
-        <translation type="unfinished"></translation>
+        <translation>行</translation>
     </message>
     <message>
         <location filename="../../libscidavis/src/TableStatistics.cpp" line="128"/>
@@ -12311,5 +12383,328 @@ The limits must be within the range of x; If you do not know the maximum (minimu
         <source>&amp;Line</source>
         <translation type="obsolete">直線(&amp;L)</translation>
     </message>
+</context>
+<context>
+    <name>AddPlot2DDialog</name>
+    <message>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
+    </message>
+</context>
+<context>
+    <name>ApplicationSettingsPage</name>
+    <message>
+        <source>Language</source>
+        <translation>言語</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>全般</translation>
+    </message>
+    <message>
+        <source>Basic</source>
+        <translation>基本</translation>
+    </message>
+    <message>
+        <source>Restart AlphaPlot to apply the interface language.</source>
+        <translation>インターフェースの言語を変更するには AlphaPlot を再起動してください。</translation>
+    </message>
+</context>
+<context>
+    <name>ArrangeLegend2D</name>
+    <message>
+        <source>Cancel</source>
+        <translation>キャンセル</translation>
+    </message>
+</context>
+<context>
+    <name>AsciiTableImportFilter</name>
+    <message>
+        <source>Table</source>
+        <translation>テーブル</translation>
+    </message>
+
+</context>
+<context>
+    <name>CharacterMapWidget</name>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>コピー (&amp;C)</translation>
+    </message>
+</context>
+<context>
+    <name>ControlTabs</name>
+    <message>
+        <source>Appl&amp;y</source>
+        <translation>適用 (&amp;Y)</translation>
+    </message>
+</context>
+<context>
+    <name>FittingSettings</name>
+    <message>
+        <source>Defaults</source>
+        <translation>既定値</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+
+</context>
+<context>
+    <name>FolderTreeWidget</name>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
+    </message>
+</context>
+<context>
+    <name>GeneralAppreanceSettings</name>
+    <message>
+        <source>Table</source>
+        <translation>テーブル</translation>
+    </message>
+    <message>
+        <source>Defaults</source>
+        <translation>既定値</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+</context>
+<context>
+    <name>GeneralConfirmationSettings</name>
+    <message>
+        <source>Defaults</source>
+        <translation>既定値</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+</context>
+<context>
+    <name>GeneralNumericFormatSettings</name>
+    <message>
+        <source>Defaults</source>
+        <translation>既定値</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+</context>
+<context>
+    <name>Legend2D</name>
+    <message>
+        <source>Legend</source>
+        <translation>凡例</translation>
+    </message>
+</context>
+<context>
+    <name>MatrixControlTabs</name>
+    <message>
+        <source>Appl&amp;y</source>
+        <translation>適用 (&amp;Y)</translation>
+    </message>
+</context>
+<context>
+    <name>PropertiesDialog</name>
+    <message>
+        <source>General</source>
+        <translation>全般</translation>
+    </message>
+</context>
+<context>
+    <name>PropertyItem</name>
+    <message>
+        <source>Font</source>
+        <translation>フォント</translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation>色</translation>
+    </message>
+    <message>
+        <source>Scatter</source>
+        <translation>散布図</translation>
+    </message>
+    <message>
+        <source>Median</source>
+        <translation>中央値</translation>
+    </message>
+    <message>
+        <source>Legend</source>
+        <translation>凡例</translation>
+    </message>
+    <message>
+        <source>Histogram</source>
+        <translation>ヒストグラム</translation>
+    </message>
+    <message>
+        <source>Graph</source>
+        <translation>グラフ</translation>
+    </message>
+</context>
+<context>
+    <name>PropertyItemModel</name>
+    <message>
+        <source>Rows</source>
+        <translation>行</translation>
+    </message>
+    <message>
+        <source>Columns</source>
+        <translation>列</translation>
+    </message>
+</context>
+<context>
+    <name>Scatter3D</name>
+    <message>
+        <source>Scatter</source>
+        <translation>散布図</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsDialog</name>
+    <message>
+        <source>General</source>
+        <translation>全般</translation>
+    </message>
+    <message>
+        <source>Table</source>
+        <translation>テーブル</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>設定</translation>
+    </message>
+</context>
+<context>
+    <name>Surface3D</name>
+    <message>
+        <source>Scatter</source>
+        <translation>散布図</translation>
+    </message>
+</context>
+<context>
+    <name>TableBasicSettings</name>
+    <message>
+        <source>Defaults</source>
+        <translation>既定値</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+</context>
+<context>
+    <name>TableColorSettings</name>
+    <message>
+        <source>Defaults</source>
+        <translation>既定値</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+</context>
+<context>
+    <name>TableFontSettings</name>
+    <message>
+        <source>Defaults</source>
+        <translation>既定値</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>適用</translation>
+    </message>
+</context>
+<context>
+    <name>future::Matrix</name>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>コピー (&amp;C)</translation>
+    </message>
+    <message>
+        <source>Past&amp;e</source>
+        <translation>貼り付け (&amp;E)</translation>
+    </message>
+    <message>
+        <source>&amp;Matrix</source>
+        <translation>行列 (&amp;M)</translation>
+    </message>
+    <message>
+        <source>Matrix</source>
+        <translation>行列</translation>
+    </message>
+</context>
+<context>
+    <name>future::SortDialog</name>
+    <message>
+        <source>&amp;Close</source>
+        <translation>閉じる (&amp;C)</translation>
+    </message>
+
+</context>
+<context>
+    <name>future::Table</name>
+    <message>
+        <source>&amp;Table</source>
+        <translation>テーブル (&amp;T)</translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>コピー (&amp;C)</translation>
+    </message>
+    <message>
+        <source>Past&amp;e</source>
+        <translation>貼り付け (&amp;E)</translation>
+    </message>
+    <message>
+        <source>Table</source>
+        <translation>テーブル</translation>
+    </message>
+
 </context>
 </TS>
