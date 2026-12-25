@@ -111,7 +111,7 @@ jobs:
           cd ci-build
           if [ "$RUNNER_OS" = macOS ]; then
             qmake ../alphaplot.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS="$TARGET_CPU"
-            make -j2
+            make -j3
             python ../test/run_regression.py ./alphaplot/alphaplot.app/Contents/MacOS/alphaplot \
               --arch "$TARGET_CPU" --platform cocoa --junit regression.xml
           else
