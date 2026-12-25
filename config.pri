@@ -111,6 +111,8 @@ win32:!mxe {
   isEmpty(GSL_ROOT_PATH): error(Set GSL_ROOT to a GSL installation built for the target compiler and architecture.)
   INCLUDEPATH += "$${GSL_ROOT_PATH}/include"
   msvc {
+    # Generate explicit compile rules for shadow builds with nmake and jom.
+    CONFIG += no_batch
     LIBS += "-L$${GSL_ROOT_PATH}/lib" gsl.lib gslcblas.lib
     QMAKE_CXXFLAGS += /utf-8
   } else {
