@@ -24,6 +24,9 @@ INCLUDEPATH += alphaplot alphaplot/src ../data/translations
 
 include(muparser.pri)
 include(sourcefiles.pri)
+INCLUDEPATH += $$PWD/../test
+HEADERS += ../test/RegressionChecks.h
+SOURCES += ../test/RegressionChecks.cpp
 include(../config.pri)
 
 #############################################################################

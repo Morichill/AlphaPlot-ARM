@@ -75,18 +75,26 @@ open alphaplot/alphaplot.app
 
 ## Validation
 
-The smoke test checks startup, a numeric table edit, the compiled architecture and
-embedded translation catalogs. It accepts `--smoke-test=x86_64` or
-`--smoke-test=arm64`. Add `--lang=zh` to test that the Chinese catalog is applied.
-On Linux CI it runs via Xvfb. Add `--check-3d` on a desktop with an OpenGL context to render a test surface.
+The integration runner writes JUnit results for desktop startup, project
+persistence (plain and compressed), truncated-file rejection, localized UTF-8
+data import, PDF export, architecture checks and all nine interface languages.
+
+```sh
+python test/run_regression.py PATH_TO_ALPHAPLOT --arch x86_64 --junit regression.xml
+```
+
+Use `--arch arm64` for ARM64. Select `--platform windows` on Windows or
+`--platform cocoa` on macOS to exercise the native Qt backend explicitly.
+On Linux, use `xvfb-run -a` with `--platform xcb` when testing without a display.
+Add `--graphics` on a desktop with OpenGL to render a test surface.
 
 Set the interface language in Preferences and restart, or start with
 `--lang=CODE`. The available codes include `en`, `ru`, `be`, `zh` (Simplified
 Chinese), `de`, `fr`, `ja`, `my` and `hi` (Hindi). Untranslated strings
-use the English source. The translation audit reports current coverage and
-flags placeholder differences. Add `--require-complete` to check for full
-coverage of the extracted messages.
+use the English source. The CI audit checks every extracted message for a
+translation and compares its Qt placeholders, line breaks and markup with the
+English source.
 
 ```sh
-python scripts/check_translations.py
+python scripts/check_translations.py --require-complete
 ```

@@ -33,6 +33,7 @@
 
 #include "3Dplot/Layout3D.h"
 #include "ApplicationWindow.h"
+#include "RegressionChecks.h"
 #include "Table.h"
 #include "core/IconLoader.h"
 #include "globals.h"
@@ -129,6 +130,29 @@ void logOutput(QtMsgType type, const QMessageLogContext& context,
 static void loadTranslations(QApplication& app, const QStringList& args,
                              QTranslator& appTranslator,
                              QTranslator& qtTranslator) {
+  // Keep the Qt button labels in the app catalogs as a fallback for kits that
+  // do not ship qtbase catalogs for every AlphaPlot language.
+  [[maybe_unused]] static constexpr const char* standardButtonLabels[] = {
+      QT_TRANSLATE_NOOP("QPlatformTheme", "OK"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Save"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Save All"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Open"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "&Yes"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Yes to &All"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "&No"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "N&o to All"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Abort"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Retry"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Ignore"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Close"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Cancel"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Discard"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Help"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Apply"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Reset"),
+      QT_TRANSLATE_NOOP("QPlatformTheme", "Restore Defaults"),
+  };
+
   QStringList directories{app.applicationDirPath() + "/translations"};
 #ifdef TS_PATH
   directories.append(TS_PATH);
@@ -237,6 +261,7 @@ int main(int argc, char** argv) {
         success = false;
       }
     }
+    const QString fileMenu = QCoreApplication::translate("ApplicationWindow", "&File");
     const QStringList requiredLocales{"ru", "be", "zh", "de", "fr", "ja", "my", "hi"};
     for (const QString& code : requiredLocales) {
       QTranslator catalog;
@@ -244,13 +269,35 @@ int main(int argc, char** argv) {
           catalog.isEmpty()) {
         qCritical("Missing embedded translations for %s", qPrintable(code));
         success = false;
+        continue;
+      }
+      const QString expected = catalog.translate("ApplicationWindow", "&File");
+      const QString cancel = catalog.translate("QPlatformTheme", "Cancel");
+      const QString currentCancel = QCoreApplication::translate("QPlatformTheme", "Cancel");
+      if (args.contains("--lang=" + code) &&
+          (expected.isEmpty() || expected == "&File" || fileMenu != expected ||
+           cancel.isEmpty() || currentCancel == "Cancel")) {
+        qCritical("The requested locale was not applied: %s", qPrintable(code));
+        success = false;
       }
     }
-    if (args.contains("--lang=zh") &&
-        QCoreApplication::translate("ApplicationWindow", "&File") == "&File") {
-      qCritical("The Chinese translation was not applied");
+    if (args.contains("--lang=en") && fileMenu != "&File") {
+      qCritical("English did not use the source string");
       success = false;
     }
+    if (args.contains("--check-project")) {
+      mw->show();
+      app->processEvents();
+      if (!mw->isVisible() || !mw->windowHandle()) {
+        qCritical("The main window could not be opened");
+        success = false;
+      }
+      success = RegressionChecks::projectRoundTrip(*mw) && success;
+    }
+    if (args.contains("--check-import"))
+      success = RegressionChecks::delimitedImport() && success;
+    if (args.contains("--check-pdf"))
+      success = RegressionChecks::plotPdf(*mw) && success;
     if (args.contains("--check-3d")) {
       mw->show();
       app->processEvents();

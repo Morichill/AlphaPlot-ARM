@@ -32,6 +32,8 @@
 #include <QLocale>
 #include <QStringList>
 #include <QTextStream>
+#include <QStringDecoder>
+
 #include <iostream>
 #include <vector>
 
@@ -57,12 +59,13 @@ struct AlphaPlotTextStream {
   operator bool() const { return good; }
   enum { none, simplify, trim } whiteSpaceTreatment;
   QString separator;
+  bool firstRow = true;
   AlphaPlotTextStream(QIODevice& inp, const QString& sep)
       : input(inp), good(true), whiteSpaceTreatment(none), separator(sep) {}
 
   QStringList readRow() {
     char c;
-    QString r;
+    QByteArray bytes;
 
     while ((good = input.getChar(&c))) switch (c) {
         case '\r':
@@ -72,9 +75,14 @@ struct AlphaPlotTextStream {
         case '\n':
           goto breakLoop;
         default:
-          r += c;
+          bytes += c;
       };
   breakLoop:
+    if (firstRow && bytes.startsWith("\xEF\xBB\xBF")) bytes.remove(0, 3);
+    firstRow = false;
+    QStringDecoder decoder(QStringDecoder::Utf8, QStringConverter::Flag::Stateless);
+    QString r = decoder.decode(bytes);
+    if (decoder.hasError()) r = QString::fromLatin1(bytes);
     switch (whiteSpaceTreatment) {
       case none:
         return r.split(separator);
@@ -89,15 +97,16 @@ struct AlphaPlotTextStream {
 };
 
 template <class C>
-C conv(const QString& x, const QLocale locale);
+C conv(const QString& x, const QLocale locale, bool* valid);
 template <>
-QString conv<QString>(const QString& x, const QLocale locale) {
+QString conv<QString>(const QString& x, const QLocale locale, bool* valid) {
   Q_UNUSED(locale)
+  *valid = true;
   return x;
 }
 template <>
-double conv<double>(const QString& x, const QLocale locale) {
-  return locale.toDouble(x);
+double conv<double>(const QString& x, const QLocale locale, bool* valid) {
+  return locale.toDouble(x, valid);
 }
 // we are not using float for now
 /*template <>
@@ -120,37 +129,38 @@ void readCols(QList<Column*>& cols, AlphaPlotTextStream& stream,
   // read first row
   row = stream.readRow();
 
-  int dataSize = row.size();
-  vector<AP<C> > data(dataSize);
-  vector<IntervalAttribute<bool> > invalid_cells(row.size());
+  if (!stream && row == QStringList{QString()}) return;
 
-  if (readColNames)
+  const int dataSize = row.size();
+  vector<AP<C>> data(dataSize);
+  vector<IntervalAttribute<bool>> invalidCells(dataSize);
+  const auto appendCell = [&](int column, const QString &value, bool present) {
+    bool valid = false;
+    const auto converted = conv<typename C::value_type>(value, locale, &valid);
+    if (!present || !valid) invalidCells[column].setValue(data[column]->size(), true);
+    data[column]->append(converted);
+  };
+
+  if (readColNames) {
     column_names = row;
-  else
-    for (i = 0; i < row.size(); ++i) {
+  } else {
+    for (i = 0; i < dataSize; ++i) {
       column_names << QString::number(i + 1);
-      *data[i] << conv<typename C::value_type>(row[i], locale);
+      appendCell(i, row[i], true);
     }
+  }
 
-  // read rest of data
   while (stream) {
     row = stream.readRow();
-    if (stream || (row != QStringList(""))) {
-      for (i = 0; i < row.size() && i < dataSize; ++i)
-        *data[i] << conv<typename C::value_type>(row[i], locale);
-      // some rows might have too few columns (re-use value of i from above
-      // loop)
-      for (; i < dataSize; ++i) {
-        invalid_cells[i].setValue(data[i]->size(), true);
-        *data[i] << conv<typename C::value_type>("", locale);
-      }
-    }
+    if (!stream && row == QStringList{QString()}) break;
+    for (i = 0; i < dataSize; ++i)
+      appendCell(i, row.value(i), i < row.size());
   }
 
   for (i = 0; i < dataSize; ++i) {
     cols << new Column(std::move(column_names[i]),
                        unique_ptr<C>(std::move(data[i])),
-                       std::move(invalid_cells[i]));
+                       std::move(invalidCells[i]));
     if (i == 0)
       cols.back()->setPlotDesignation(AlphaPlot::X);
     else

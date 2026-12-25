@@ -25,8 +25,8 @@ jobs:
         include:
           - {os: ubuntu-24.04, cpu: x86_64, qt_host: linux, qt_arch: linux_gcc_64, qt_dir: gcc_64}
           - {os: ubuntu-24.04-arm, cpu: arm64, qt_host: linux_arm64, qt_arch: linux_gcc_arm64, qt_dir: gcc_arm64}
-          - {os: macos-15-intel, cpu: x86_64, qt_host: mac, qt_arch: clang_64, qt_dir: macos}
-          - {os: macos-15, cpu: arm64, qt_host: mac, qt_arch: clang_64, qt_dir: macos}
+          - {os: macos-26-intel, cpu: x86_64, qt_host: mac, qt_arch: clang_64, qt_dir: macos}
+          - {os: macos-26, cpu: arm64, qt_host: mac, qt_arch: clang_64, qt_dir: macos}
           - {os: windows-2022, cpu: x86_64, qt_host: windows, qt_arch: win64_msvc2022_64, qt_dir: msvc2022_64, triplet: x64-windows, msvc: amd64}
           - {os: windows-11-arm, cpu: arm64, qt_host: windows, qt_arch: win64_msvc2022_arm64_cross_compiled, qt_dir: msvc2022_arm64, triplet: arm64-windows, msvc: amd64_arm64}
     env:
@@ -67,12 +67,16 @@ jobs:
             libx11-xcb1 libxrender1 libxext6 libxi6 libsm6 libice6 libfontconfig1 xvfb xauth
           ldd "$(qmake -query QT_INSTALL_PLUGINS)/platforms/libqxcb.so" | awk '/not found/{print; missing=1} END{exit missing}'
 
-      - name: Audit translation coverage
+      - name: Test and audit translation coverage
         if: matrix.os == 'ubuntu-24.04'
-        run: python scripts/check_translations.py
+        run: |
+          python -m unittest discover -s test -p 'test_*.py'
+          python scripts/check_translations.py --require-complete
 
       - name: Install macOS dependencies
         if: runner.os == 'macOS'
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
         run: |
           brew install gsl
           echo "GSL_ROOT=$(brew --prefix gsl)" >> "$GITHUB_ENV"
@@ -108,14 +112,13 @@ jobs:
           if [ "$RUNNER_OS" = macOS ]; then
             qmake ../alphaplot.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS="$TARGET_CPU"
             make -j2
-            QT_QPA_PLATFORM=offscreen ./alphaplot/alphaplot.app/Contents/MacOS/alphaplot --smoke-test="$TARGET_CPU" --lang=zh
+            python ../test/run_regression.py ./alphaplot/alphaplot.app/Contents/MacOS/alphaplot \
+              --arch "$TARGET_CPU" --platform cocoa --junit regression.xml
           else
             qmake ../alphaplot.pro CONFIG+=release
             make -j2
-            if ! QT_DEBUG_PLUGINS=1 xvfb-run -a ./alphaplot/alphaplot --smoke-test="$TARGET_CPU" --lang=zh > smoke-test.log 2>&1; then
-              tail -n 50 smoke-test.log
-              exit 1
-            fi
+            xvfb-run -a python ../test/run_regression.py ./alphaplot/alphaplot \
+              --arch "$TARGET_CPU" --platform xcb --junit regression.xml
           fi
 
       - name: Build and smoke test on Windows
@@ -129,8 +132,13 @@ jobs:
           jom -j3
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $app = Get-ChildItem alphaplot -Recurse -Filter alphaplot.exe | Select-Object -First 1
-          $env:QT_QPA_PLATFORM = 'offscreen'
-          $log = Join-Path $PWD smoke-test.log
-          $test = Start-Process $app.FullName -ArgumentList "--smoke-test=$env:TARGET_CPU", "--lang=zh" -RedirectStandardError $log -Wait -PassThru -WindowStyle Hidden
-          Get-Content $log
-          exit $test.ExitCode
+          python ../test/run_regression.py $app.FullName --arch $env:TARGET_CPU --platform windows --junit regression.xml
+          exit $LASTEXITCODE
+
+      - name: Upload regression results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: regression-${{ matrix.os }}-${{ matrix.cpu }}
+          path: ci-build/regression.xml
+          if-no-files-found: ignore

@@ -3028,7 +3028,7 @@ void ApplicationWindow::importASCII(const QStringList &files, int import_mode,
         int missing_columns = temp->columnCount() - table->columnCount();
         for (int col = 0; col < missing_columns; col++) {
           Column *new_col = new Column(
-              tr("new_by_import") + QString::number(col + 1),
+              tr("Imported column %1").arg(col + 1),
               local_convert_to_numeric ? AlphaPlot::Numeric : AlphaPlot::Text);
           new_col->setPlotDesignation(AlphaPlot::Y);
           table->d_future_table->addChild(new_col);
