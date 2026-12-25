@@ -72,8 +72,11 @@ win32 {
 
 ###################### TRANSLATIONS #########################################
 TRANSLATIONS = $$files($$PWD/../data/translations/alphaplot_*.ts)
-CONFIG += lrelease embed_translations
+CONFIG += embed_translations
 QM_FILES_RESOURCE_PREFIX = /translations
+load(lrelease)
+# qmake cannot discover dependencies on generated QM files in a clean build.
+rcc.depends += $$QM_FILES
 
 ###################### DOCUMENTATION ########################################
 documentation.files += ../data/manual \

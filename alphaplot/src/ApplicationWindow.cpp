@@ -7013,11 +7013,6 @@ void ApplicationWindow::updateGeneralApplicationOptions() {
   QColor nglowcolor = settings.value("Color", "red").value<QColor>();
   double nglowradius = settings.value("Radius", 8).toDouble();
   settings.endGroup();
-  QString napplanguage =
-      settings.value("Language", QLocale::system().name().section('_', 0, 0))
-          .toString();
-  QString ndefaultscriptinglang =
-      settings.value("ScriptingLang", "muParser").toString();
   bool nautosave = settings.value("AutoSave", true).toBool();
   int nautosavetime = settings.value("AutoSaveTime", 15).toInt();
   int nundolimit = settings.value("UndoLimit", 10).toInt();

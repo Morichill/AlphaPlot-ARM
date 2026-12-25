@@ -67,10 +67,7 @@ void ApplicationSettingsPage::Load() {
   ui->glowIndicatorGroupBox->setChecked(glowstatus_);
   ui->glowThicknessSpinBox->setValue(glowradius_);
   ui->glowColorLabel->setColor(glowcolor_);
-  const int languageIndex = ui->languageComboBox->findData(applanguage_);
-  const int englishIndex = ui->languageComboBox->findData("en");
-  ui->languageComboBox->setCurrentIndex(languageIndex >= 0 ? languageIndex
-                                                           : englishIndex);
+  ui->languageComboBox->setCurrentIndex(ui->languageComboBox->findData(applanguage_));
   ui->scriptingComboBox->setCurrentIndex(
       ScriptingLangManager::languages().indexOf(defaultscriptinglang_));
   ui->saveCheckBox->setChecked(autosave_);
@@ -159,9 +156,7 @@ void ApplicationSettingsPage::loadQsettingsValues() {
   glowcolor_ = settings.value("Color", "red").value<QColor>();
   glowradius_ = settings.value("Radius", 8).toDouble();
   settings.endGroup();
-  applanguage_ =
-      settings.value("Language", QLocale::system().name().section('_', 0, 0))
-          .toString();
+  applanguage_ = AlphaPlot::savedInterfaceLanguage();
   defaultscriptinglang_ =
       settings.value("ScriptingLang", "muParser").toString();
   autosave_ = settings.value("AutoSave", true).toBool();
@@ -202,7 +197,7 @@ void ApplicationSettingsPage::pickApplicationFont() {
 void ApplicationSettingsPage::insertLanguagesList() {
   const QStringList locales = AlphaPlot::getLocales();
   for (const QString &code : locales) {
-    const QLocale locale(code.section('-', 0, 0));
+    const QLocale locale(code == "cs-alt" ? "cs" : code);
     QString name = locale.nativeLanguageName();
     if (name.isEmpty()) name = code;
     if (code == "cs-alt") name += " (alt)";

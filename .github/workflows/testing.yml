@@ -52,15 +52,15 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           Join-Path $qt "$env:QT_VERSION/$env:QT_DIR/bin" >> $env:GITHUB_PATH
 
-      - name: Audit translation coverage
-        if: matrix.os == 'ubuntu-24.04'
-        run: python scripts/check_translations.py
-
       - name: Install Linux dependencies
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update
           sudo apt-get install -y libgsl-dev libgl-dev libglu1-mesa-dev libxkbcommon-x11-0 libxcb-cursor0 xvfb xauth
+
+      - name: Audit translation coverage
+        if: matrix.os == 'ubuntu-24.04'
+        run: python scripts/check_translations.py
 
       - name: Install macOS dependencies
         if: runner.os == 'macOS'
@@ -112,5 +112,6 @@ jobs:
           nmake /NOLOGO
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $app = Get-ChildItem alphaplot -Recurse -Filter alphaplot.exe | Select-Object -First 1
+          $env:QT_QPA_PLATFORM = 'offscreen'
           $test = Start-Process $app.FullName -ArgumentList "--smoke-test=$env:TARGET_CPU", "--lang=zh" -Wait -PassThru -WindowStyle Hidden
           exit $test.ExitCode

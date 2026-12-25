@@ -23,7 +23,6 @@
 #include <QLibraryInfo>
 #include <QLocale>
 #include <QMessageBox>
-#include <QSettings>
 #include <QSplashScreen>
 #include <QSysInfo>
 #include <QTranslator>
@@ -33,6 +32,7 @@
 #include <typeinfo>
 
 #include "ApplicationWindow.h"
+#include "Table.h"
 #include "core/IconLoader.h"
 #include "globals.h"
 
@@ -144,10 +144,7 @@ static void loadTranslations(QApplication& app, const QStringList& args,
   locales.sort();
   AlphaPlot::setLocales(locales);
 
-  const QString systemLanguage = QLocale::system().name().section('_', 0, 0);
-  const QString savedLanguage =
-      QSettings().value("General/Language", systemLanguage).toString();
-  QString language = locales.contains(savedLanguage) ? savedLanguage : "en";
+  QString language = AlphaPlot::savedInterfaceLanguage();
   for (const QString& arg : args) {
     if (arg.startsWith("--lang=") || arg.startsWith("-l=")) {
       const QString requested = arg.section('=', 1).trimmed();
@@ -190,20 +187,22 @@ int main(int argc, char** argv) {
   IconLoader::lumen_ =
       IconLoader::isLight(app->palette().color(QPalette::Window));
 
-  app->setApplicationName("AlphaPlot");
-  app->setApplicationVersion(AlphaPlot::versionString());
-  app->setOrganizationName("AlphaPlot");
-  app->setOrganizationDomain("alphaplot.sourceforge.net");
-
   QStringList args = app->arguments();
   args.removeFirst();  // remove application name
+  const QString smokeTestPrefix = "--smoke-test=";
+  const bool smokeTest =
+      !args.isEmpty() && args.first().startsWith(smokeTestPrefix);
+
+  app->setApplicationName("AlphaPlot");
+  app->setApplicationVersion(AlphaPlot::versionString());
+  app->setOrganizationName(smokeTest ? "AlphaPlot Smoke Test" : "AlphaPlot");
+  app->setOrganizationDomain(smokeTest ? "smoke.alphaplot.invalid"
+                                       : "alphaplot.sourceforge.net");
 
   QTranslator appTranslator;
   QTranslator qtTranslator;
   loadTranslations(*app, args, appTranslator, qtTranslator);
 
-  const QString smokeTestPrefix = "--smoke-test=";
-  const bool smokeTest = !args.isEmpty() && args.first().startsWith(smokeTestPrefix);
   QSplashScreen splash(QPixmap(":/splash/splash.png"));
   if (args.isEmpty()) {
     splash.show();
@@ -212,12 +211,23 @@ int main(int argc, char** argv) {
 
   ApplicationWindow* mw = new ApplicationWindow();
   mw->applyUserSettings();
-  const auto* table = mw->newTable();
+  auto* table = mw->newTable();
   mw->savedProject();
 
   if (smokeTest) {
     const QString architecture = args.first().mid(smokeTestPrefix.size());
-    bool success = table && architecture == QSysInfo::buildCpuArchitecture();
+    bool success = architecture == QSysInfo::buildCpuArchitecture();
+    if (!table || table->numRows() < 1 || table->numCols() < 1) {
+      qCritical("The initial table has no editable cells");
+      success = false;
+    } else {
+      constexpr double testValue = 42.25;
+      table->setCell(0, 0, testValue);
+      if (table->cell(0, 0) != testValue) {
+        qCritical("The initial table did not preserve the numeric value");
+        success = false;
+      }
+    }
     const QStringList requiredLocales{"ru", "be", "zh", "de", "fr", "ja", "my", "hi"};
     for (const QString& code : requiredLocales) {
       QTranslator catalog;
