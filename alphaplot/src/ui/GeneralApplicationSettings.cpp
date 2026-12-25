@@ -1,10 +1,9 @@
 #include "GeneralApplicationSettings.h"
 
 #include <QColorDialog>
-#include <QDir>
+#include <QLocale>
 #include <QFontDialog>
 #include <QSettings>
-#include <QTranslator>
 
 #include "../core/IconLoader.h"
 #include "globals.h"
@@ -51,6 +50,7 @@ ApplicationSettingsPage::ApplicationSettingsPage(SettingsDialog *dialog)
   connect(ui->glowColorButton, &QToolButton::clicked, this,
           &ApplicationSettingsPage::pickColor);
 
+  ui->languageComboBox->setToolTip(tr("Restart AlphaPlot to apply the interface language."));
   insertLanguagesList();
   Load();
 }
@@ -67,7 +67,10 @@ void ApplicationSettingsPage::Load() {
   ui->glowIndicatorGroupBox->setChecked(glowstatus_);
   ui->glowThicknessSpinBox->setValue(glowradius_);
   ui->glowColorLabel->setColor(glowcolor_);
-  // ToDo: language
+  const int languageIndex = ui->languageComboBox->findData(applanguage_);
+  const int englishIndex = ui->languageComboBox->findData("en");
+  ui->languageComboBox->setCurrentIndex(languageIndex >= 0 ? languageIndex
+                                                           : englishIndex);
   ui->scriptingComboBox->setCurrentIndex(
       ScriptingLangManager::languages().indexOf(defaultscriptinglang_));
   ui->saveCheckBox->setChecked(autosave_);
@@ -87,6 +90,7 @@ void ApplicationSettingsPage::LoadDefault() {
   ui->glowIndicatorGroupBox->setChecked(false);
   ui->glowThicknessSpinBox->setValue(8);
   ui->glowColorLabel->setColor(Qt::red);
+  ui->languageComboBox->setCurrentIndex(ui->languageComboBox->findData("en"));
   ui->scriptingComboBox->setCurrentIndex(
       ScriptingLangManager::languages().indexOf("muParser"));
   ui->saveCheckBox->setChecked(true);
@@ -111,7 +115,7 @@ void ApplicationSettingsPage::Save() {
   applicationFont << QString::number(ui->fontvalueLabel->font().weight());
   applicationFont << QString::number(ui->fontvalueLabel->font().italic());
   settings.setValue("Font", applicationFont);
-  settings.setValue("Language", ui->scriptingComboBox->currentText());
+  settings.setValue("Language", ui->languageComboBox->currentData());
   settings.setValue("AutoSave", ui->saveCheckBox->isChecked());
   settings.setValue("AutoSaveTime", ui->saveSpinBox->value());
   settings.setValue("UndoLimit", ui->undoSpinBox->value());
@@ -137,6 +141,7 @@ bool ApplicationSettingsPage::settingsChangeCheck() {
       applicationfont_.italic() != ui->fontvalueLabel->font().italic() ||
       defaultscriptinglang_.toLower() !=
           ui->scriptingComboBox->currentText().toLower() ||
+      applanguage_ != ui->languageComboBox->currentData().toString() ||
       autosave_ != ui->saveCheckBox->isChecked() ||
       autosavetime_ != ui->saveSpinBox->value() ||
       undolimit_ != ui->undoSpinBox->value() ||
@@ -195,34 +200,12 @@ void ApplicationSettingsPage::pickApplicationFont() {
 }
 
 void ApplicationSettingsPage::insertLanguagesList() {
-  ui->languageComboBox->clear();
-  QDir dir(TS_PATH);
-  QStringList locales = AlphaPlot::getLocales();
-  QStringList languages;
-  int lang = 0;
-  QSettings settings;
-  for (int i = 0; i < locales.size(); i++) {
-    if (locales.at(i) == "en")
-      languages.push_back("English");
-    else {
-      QTranslator translator;
-      translator.load("alphaplot_" + locales.at(i), TS_PATH);
-
-      QString language = translator.translate("ApplicationWindow", "English",
-                                              "translate this to the language "
-                                              "of the translation file, NOT to "
-                                              "the meaning of English!");
-      if (!language.isEmpty())
-        languages.push_back(language);
-      else
-        languages.push_back(locales.at(i));
-    }
-
-    if (locales.at(i) ==
-        settings.value("Language", QLocale::system().name().section('_', 0, 0))
-            .toString())
-      lang = i;
+  const QStringList locales = AlphaPlot::getLocales();
+  for (const QString &code : locales) {
+    const QLocale locale(code.section('-', 0, 0));
+    QString name = locale.nativeLanguageName();
+    if (name.isEmpty()) name = code;
+    if (code == "cs-alt") name += " (alt)";
+    ui->languageComboBox->addItem(name, code);
   }
-  ui->languageComboBox->addItems(languages);
-  ui->languageComboBox->setCurrentIndex(lang);
 }

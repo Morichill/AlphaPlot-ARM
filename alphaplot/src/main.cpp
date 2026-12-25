@@ -18,12 +18,16 @@
 */
 
 #include <QApplication>
+#include <QDir>
+#include <QFileInfo>
+#include <QLibraryInfo>
+#include <QLocale>
 #include <QMessageBox>
+#include <QSettings>
 #include <QSplashScreen>
 #include <QSysInfo>
-#include <QThread>
-#include <QTimer>
-#include <QElapsedTimer>
+#include <QSysInfo>
+#include <QTranslator>
 #include <QtGlobal>
 #include <cstdio>
 #include <cstdlib>
@@ -32,10 +36,6 @@
 #include "ApplicationWindow.h"
 #include "core/IconLoader.h"
 #include "globals.h"
-
-#ifdef Q_OS_WIN
-#include <windows.h>
-#endif  // Q_OS_WIN
 
 /*page style Coding Style
   The following rules are not used everywhere (yet), but are
@@ -96,46 +96,91 @@ bool Application::notify(QObject* receiver, QEvent* event) {
 void logOutput(QtMsgType type, const QMessageLogContext& context,
                const QString& msg) {
   QByteArray localMsg = msg.toLocal8Bit();
+  const char* file = context.file ? context.file : "";
+  const char* function = context.function ? context.function : "";
   switch (type) {
     case QtDebugMsg:
       fprintf(stderr, "Debug: %s (%s:%u, %s)\n", localMsg.constData(),
-              context.file, context.line, context.function);
+              file, context.line, function);
       break;
     case QtInfoMsg:
       fprintf(stderr, "Info: %s (%s:%u, %s)\n", localMsg.constData(),
-              context.file, context.line, context.function);
+              file, context.line, function);
       break;
     case QtWarningMsg:
       fprintf(stderr, "Warning: %s (%s:%u, %s)\n", localMsg.constData(),
-              context.file, context.line, context.function);
+              file, context.line, function);
       break;
     case QtCriticalMsg:
       fprintf(stderr, "Critical: %s (%s:%u, %s)\n", localMsg.constData(),
-              context.file, context.line, context.function);
+              file, context.line, function);
       break;
     case QtFatalMsg:
       fprintf(stderr, "Fatal: %s (%s:%u, %s)\n", localMsg.constData(),
-              context.file, context.line, context.function);
+              file, context.line, function);
       abort();
   }
+}
+
+static void loadTranslations(QApplication& app, const QStringList& args,
+                             QTranslator& appTranslator,
+                             QTranslator& qtTranslator) {
+  QStringList directories{app.applicationDirPath() + "/translations"};
+#ifdef TS_PATH
+  directories.append(TS_PATH);
+#endif
+  directories.append(":/translations");
+  directories.removeDuplicates();
+
+  QStringList locales{"en"};
+  for (const QString& path : directories) {
+    const auto files = QDir(path).entryList({"alphaplot_*.qm"}, QDir::Files);
+    for (const QString& file : files)
+      locales.append(QFileInfo(file).completeBaseName().mid(10));
+  }
+  locales.removeDuplicates();
+  locales.sort();
+  AlphaPlot::setLocales(locales);
+
+  const QString systemLanguage = QLocale::system().name().section('_', 0, 0);
+  const QString savedLanguage =
+      QSettings().value("General/Language", systemLanguage).toString();
+  QString language = locales.contains(savedLanguage) ? savedLanguage : "en";
+  for (const QString& arg : args) {
+    if (arg.startsWith("--lang=") || arg.startsWith("-l=")) {
+      const QString requested = arg.section('=', 1).trimmed();
+      if (locales.contains(requested)) language = requested;
+    }
+  }
+
+  if (language == "en") return;
+  for (const QString& path : directories) {
+    if (appTranslator.load("alphaplot_" + language + ".qm", path)) {
+      app.installTranslator(&appTranslator);
+      break;
+    }
+  }
+
+  const QLocale locale(language == "cs-alt" ? "cs" : language);
+  const QString qtPath = QLibraryInfo::path(QLibraryInfo::TranslationsPath);
+  if (qtTranslator.load(locale, "qtbase", "_", qtPath) ||
+      qtTranslator.load(locale, "qtbase", "_",
+                        app.applicationDirPath() + "/translations") ||
+      qtTranslator.load(locale, "qt", "_",
+                        app.applicationDirPath() + "/translations/qt"))
+    app.installTranslator(&qtTranslator);
 }
 
 int main(int argc, char** argv) {
   qInstallMessageHandler(logOutput);
 
 #if defined(Q_OS_LINUX) || defined(Q_OS_FREEBSD)
-  // Force X11 (xcb) on Linux to avoid Wayland QtDataVisualization bugs
-  qputenv("QT_QPA_PLATFORM", "xcb");
+  // Prefer X11 when available because Qt Data Visualization needs OpenGL.
+  if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM") &&
+      !qEnvironmentVariableIsEmpty("DISPLAY"))
+    qputenv("QT_QPA_PLATFORM", "xcb");
 #endif
 
-#ifdef Q_OS_WIN
-  // solves high density dpi scaling in windows
-  // https://vicrucann.github.io/tutorials/osg-qt-high-dpi/
-  // SetProcessDPIAware();
-  // call before the main event loop
-#endif  // Q_OS_WIN
-
-  // https://vicrucann.github.io/tutorials/osg-qt-high-dpi/
   Application* app = new Application(argc, argv);
 
   // icon initiation (mandatory)
@@ -151,24 +196,29 @@ int main(int argc, char** argv) {
   QStringList args = app->arguments();
   args.removeFirst();  // remove application name
 
-  // Show splashscreen
-  QPixmap pixmap(":splash/splash.png");
-  QSplashScreen* splash = new QSplashScreen(pixmap);
-  if (args.count() == 0) {
-    // Close splashscreen after 2 seconds
-    splash->show();
-    QElapsedTimer splashTimer;
-    splashTimer.start();
-    while (splashTimer.elapsed() < 2000) {
-      app->processEvents();
-      QThread::msleep(10);
-    }
+  QTranslator appTranslator;
+  QTranslator qtTranslator;
+  loadTranslations(*app, args, appTranslator, qtTranslator);
+
+  const QString smokeTestPrefix = "--smoke-test=";
+  const bool smokeTest = args.size() == 1 && args.first().startsWith(smokeTestPrefix);
+  QSplashScreen splash(QPixmap(":/splash/splash.png"));
+  if (args.isEmpty()) {
+    splash.show();
+    app->processEvents();
   }
 
   ApplicationWindow* mw = new ApplicationWindow();
   mw->applyUserSettings();
-  mw->newTable();
+  const auto* table = mw->newTable();
   mw->savedProject();
+
+  if (smokeTest) {
+    const QString architecture = args.first().mid(smokeTestPrefix.size());
+    const bool success = table && architecture == QSysInfo::buildCpuArchitecture();
+    delete mw;
+    return success ? EXIT_SUCCESS : EXIT_FAILURE;
+  }
 
 #ifdef SEARCH_FOR_UPDATES
   if (mw->autoSearchUpdates) {
@@ -179,7 +229,7 @@ int main(int argc, char** argv) {
   mw->parseCommandLineArguments(args);
 
   mw->activateWindow();
-  splash->finish(mw);
+  if (splash.isVisible()) splash.finish(mw);
 
   app->connect(app, &Application::lastWindowClosed, app, &Application::quit);
   return app->exec();

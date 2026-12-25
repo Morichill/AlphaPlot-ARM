@@ -79,9 +79,6 @@ contains(PRESET, linux_all_dynamic) {
   ### dynamically link against installed system-wide
   message(Build configuration: Linux all dynamic)
 
-  INCLUDEPATH   = "$(HOME)/usr/include" $$INCLUDEPATH
-  QMAKE_LIBDIR  = "$(HOME)/usr/lib" $$QMAKE_LIBDIR
-
   LIBS         += -lgsl -lgslcblas
 }
 
@@ -98,34 +95,28 @@ contains(PRESET, linux_all_static) {
 }
 
 contains(PRESET, osx_dist) {
-  # Uses HomeBrew supplied versions of the dependencies
-  message(Build configuration: OSX Distro)
-
-  #INCLUDEPATH  += /opt/homebrew/include
-  #QMAKE_LIBDIR += /opt/homebrew/lib
-  #INCLUDEPATH  += /usr/local/homebrew/include
-  #QMAKE_LIBDIR += /usr/local/homebrew/lib
-  INCLUDEPATH  += /usr/local/include
-  QMAKE_LIBDIR += /usr/local/lib
-  LIBS         += -lgsl -lgslcblas
+  message(Build configuration: macOS)
+  GSL_ROOT_PATH = $$clean_path($$(GSL_ROOT))
+  isEmpty(GSL_ROOT_PATH): GSL_ROOT_PATH = $$system(brew --prefix gsl)
+  !isEmpty(GSL_ROOT_PATH) {
+    INCLUDEPATH += "$${GSL_ROOT_PATH}/include"
+    LIBS += "-L$${GSL_ROOT_PATH}/lib"
+  }
+  LIBS += -lgsl -lgslcblas
 }
 
-win32: {
-  !mxe {
-    ### Static linking mostly.
-    message(Build configuration: Win32)
-
-    GSL_ROOT_PATH = $$clean_path($$(GSL_ROOT))
-    !isEmpty(GSL_ROOT_PATH) {
-      INCLUDEPATH  += "$${GSL_ROOT_PATH}/include"
-      LIBS         += "-L$${GSL_ROOT_PATH}/lib" gsl.lib gslcblas.lib opengl32.lib
-    } else {
-      isEmpty(LIBPATH): LIBPATH = ../3rdparty
-      INCLUDEPATH  += "$${LIBPATH}/gsl/include"
-      LIBS         += "$${LIBPATH}/gsl/lib/gsl.lib"
-      LIBS         += "$${LIBPATH}/gsl/lib/gslcblas.lib"
-    }
+win32:!mxe {
+  message(Build configuration: Windows)
+  GSL_ROOT_PATH = $$clean_path($$(GSL_ROOT))
+  isEmpty(GSL_ROOT_PATH): error(Set GSL_ROOT to a GSL installation built for the target compiler and architecture.)
+  INCLUDEPATH += "$${GSL_ROOT_PATH}/include"
+  msvc {
+    LIBS += "-L$${GSL_ROOT_PATH}/lib" gsl.lib gslcblas.lib
+    QMAKE_CXXFLAGS += /utf-8
+  } else {
+    LIBS += "-L$${GSL_ROOT_PATH}/lib" -lgsl -lgslcblas
   }
+  LIBS += -lopengl32
 }
 
 mxe {

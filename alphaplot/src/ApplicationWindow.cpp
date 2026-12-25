@@ -106,7 +106,6 @@
 #include <QTextStream>
 #include <QToolBar>
 #include <QToolButton>
-#include <QTranslator>
 #include <QTreeWidget>
 #include <QTreeWidgetItem>
 #include <QUndoStack>
@@ -951,7 +950,6 @@ ApplicationWindow::ApplicationWindow()
 
   loadSettings();
   setAppColors();
-  createLanguagesList();
 
   connect(scriptEnv, &ScriptingEnv::error, this,
           &ApplicationWindow::scriptError);
@@ -3304,9 +3302,6 @@ void ApplicationWindow::loadSettings() {
   glowcolor_ = settings.value("Color", "red").value<QColor>();
   glowradius_ = settings.value("Radius", 8).toDouble();
   settings.endGroup();
-  appLanguage =
-      settings.value("Language", QLocale::system().name().section('_', 0, 0))
-          .toString();
   show_windows_policy = static_cast<ShowWindowsPolicy>(
       settings.value("ShowWindowsPolicy", ApplicationWindow::ActiveFolder)
           .toInt());
@@ -3662,7 +3657,6 @@ void ApplicationWindow::saveSettings() {
   settings.setValue("Color", glowcolor_);
   settings.setValue("Radius", glowradius_);
   settings.endGroup();
-  settings.setValue("Language", appLanguage);
   settings.setValue("ShowWindowsPolicy", show_windows_policy);
   settings.setValue("RecentProjects", recentProjects);
   settings.setValue("Style", appStyle);
@@ -7238,11 +7232,8 @@ void ApplicationWindow::parseCommandLineArguments(const QStringList &args) {
 #endif
       exit(0);
     } else if (str.startsWith("--lang=") || str.startsWith("-l=")) {
-      QStringList localesplits = str.split("=");
-      QString locale = localesplits.at(1).trimmed();
-      if (locales.contains(locale)) switchToLanguage(locale);
-
-      if (!locales.contains(locale))
+      const QString locale = str.section('=', 1).trimmed();
+      if (!AlphaPlot::getLocales().contains(locale))
         QMessageBox::critical(
             this, tr("Error"),
             tr("<b> %1 </b>: Wrong locale option or no translation available!")
@@ -7317,90 +7308,6 @@ void ApplicationWindow::parseCommandLineArguments(const QStringList &args) {
       a->workingDir = workingDir;
       close();
     }
-  }
-}
-
-void ApplicationWindow::createLanguagesList() {
-  appTranslator = new QTranslator(this);
-  qtTranslator = new QTranslator(this);
-  qApp->installTranslator(appTranslator);
-  qApp->installTranslator(qtTranslator);
-
-  qmPath = TS_PATH;
-
-  QString lng;   // lang, as en_GB
-  QString slng;  // short lang, as en
-  lng = QLocale().name();
-  {
-    if (lng == "C") lng = "en";
-    int i = lng.indexOf(QString("."));
-    if (i >= 0) lng = lng.left(i);
-    i = lng.indexOf(QString("_"));
-    if (i >= 0)
-      slng = lng.left(i);
-    else
-      slng = lng;
-  }
-  if (slng.size() > 2) slng = slng.left(2);
-
-  QDir dir(qmPath);
-  QStringList fileNames = dir.entryList(QStringList("alphaplot_*.qm"));
-  if (fileNames.size() == 0) {
-    // fall back to looking in the executable's directory
-    qmPath = QFileInfo(QCoreApplication::applicationFilePath()).path() +
-             "/translations";
-    dir.setPath(qmPath);
-    fileNames = dir.entryList(QStringList("alphaplot_*.qm"));
-  }
-  for (int i = 0; i < static_cast<int>(fileNames.size()); i++) {
-    QString locale = fileNames[i];
-    locale = locale.mid(locale.indexOf('_') + 1);
-    locale.truncate(locale.indexOf('.'));
-    locales.push_back(locale);
-  }
-  locales.push_back("en");
-  locales.sort();
-  AlphaPlot::setLocales(locales);
-
-  if (appLanguage != "en") {
-    if (!appTranslator->load("alphaplot_" + appLanguage, qmPath))
-      if (!appTranslator->load("alphaplot_" + appLanguage))
-        if (!appTranslator->load("alphaplot_" + lng, qmPath))
-          if (!appTranslator->load("alphaplot_" + lng))
-            if (!appTranslator->load("alphaplot_" + slng, qmPath))
-              appTranslator->load("alphaplot_" + slng);
-    if (!qtTranslator->load("qt_" + appLanguage, qmPath + "/qt"))
-      if (!qtTranslator->load("qt_" + appLanguage))
-        if (!qtTranslator->load("qt_" + lng, qmPath + "/qt"))
-          if (!qtTranslator->load("qt_" + lng))
-            if (!qtTranslator->load("qt_" + slng, qmPath + "/qt"))
-              qtTranslator->load("qt_" + slng);
-  }
-}
-
-void ApplicationWindow::switchToLanguage(int param) {
-  if (param < static_cast<int>(locales.size()))
-    switchToLanguage(locales[param]);
-}
-
-void ApplicationWindow::switchToLanguage(const QString &locale) {
-  if (!locales.contains(locale) || appLanguage == locale) return;
-
-  appLanguage = locale;
-  if (locale == "en") {
-    qApp->removeTranslator(appTranslator);
-    qApp->removeTranslator(qtTranslator);
-    delete appTranslator;
-    delete qtTranslator;
-    appTranslator = new QTranslator(this);
-    qtTranslator = new QTranslator(this);
-    qApp->installTranslator(appTranslator);
-    qApp->installTranslator(qtTranslator);
-  } else {
-    if (!appTranslator->load("AlphaPlot_" + appLanguage, qmPath))
-      appTranslator->load("AlphaPlot_" + appLanguage);
-    if (!qtTranslator->load("qt_" + appLanguage, qmPath + "/qt"))
-      qtTranslator->load("qt_" + appLanguage);
   }
 }
 

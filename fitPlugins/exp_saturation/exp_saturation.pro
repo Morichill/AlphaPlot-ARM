@@ -17,7 +17,5 @@ unix {
 win32: target.path = ../../output/plugins
 
 
-unix:LIBS += -L/usr/lib$${libsuff} -lgsl -lgslcblas
-#unix:LIBS += /usr/lib/libgsl.a /usr/lib/libgslcblas.a
 
 SOURCES = exp_saturation.c
