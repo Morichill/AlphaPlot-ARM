@@ -287,18 +287,24 @@ int main(int argc, char** argv) {
       success = false;
     }
     if (args.contains("--check-project")) {
+      app->setQuitOnLastWindowClosed(false);
       QTimer::singleShot(0, mw, [app, mw] {
         qInfo("Opening the main window");
         mw->show();
-        if (!mw->isVisible() || !mw->windowHandle()) {
+        const bool opened = mw->isVisible() && mw->windowHandle();
+        if (!opened)
           qCritical("The main window could not be opened");
-          app->exit(EXIT_FAILURE);
-          return;
-        }
-        app->exit(RegressionChecks::projectRoundTrip(*mw) ? EXIT_SUCCESS
-                                                         : EXIT_FAILURE);
+        const bool passed = opened && RegressionChecks::projectRoundTrip(*mw);
+        // A test window can contain unsaved data. Hide it before exiting the
+        // native event loop so system termination cannot prompt to save it.
+        mw->hide();
+        QTimer::singleShot(0, app, [app, passed] {
+          qInfo("Project regression completed, exiting the event loop");
+          app->exit(passed ? EXIT_SUCCESS : EXIT_FAILURE);
+        });
       });
       success = app->exec() == EXIT_SUCCESS && success;
+      qInfo("Project regression event loop exited");
     }
     if (args.contains("--check-import"))
       success = RegressionChecks::delimitedImport() && success;
