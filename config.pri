@@ -2,6 +2,15 @@
 ### Choose between common configurations                                       #
 ################################################################################
 
+macx:!contains(QT_CONFIG, static):contains(QMAKE_LIBS_OPENGL, AGL) {
+  # Older shared Qt kits list AGL in both the mkspec and framework .prl files.
+  # The macOS 26 SDK provides OpenGL without the legacy Carbon framework.
+  QMAKE_LIBS_OPENGL = -framework OpenGL
+  QMAKE_LIBS_OPENGL_QT = $$QMAKE_LIBS_OPENGL
+  CONFIG -= link_prl
+  equals(QMAKE_APPLE_DEVICE_ARCHS, arm64): QMAKE_CXXFLAGS += -include arm_acle.h
+}
+
 unix:isEmpty(PRESET) {                     # command-line argument to override
   ### Link dynamically against system-wide installed libraries(default).
   if(!macx) {
