@@ -36,11 +36,13 @@ bool projectRoundTrip(ApplicationWindow &window) {
   AprojHandler handler(&window);
   for (const QString &suffix : {QString(".aproj"), QString(".aproj.gz")}) {
     const QString fileName = directory.filePath(name + suffix);
+    qInfo("Saving project %s", qPrintable(suffix));
     if (!handler.saveproject(fileName, window.projectFolder())) {
       qCritical("Project save failed for %s", qPrintable(suffix));
       return false;
     }
 
+    qInfo("Reopening project %s", qPrintable(suffix));
     std::unique_ptr<ApplicationWindow> reopened(handler.openproject(fileName));
     if (!reopened) {
       qCritical("Project reopen failed for %s", qPrintable(suffix));

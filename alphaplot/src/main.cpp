@@ -25,6 +25,7 @@
 #include <QMessageBox>
 #include <QSplashScreen>
 #include <QSysInfo>
+#include <QTimer>
 #include <QTranslator>
 #include <QtGlobal>
 #include <cstdio>
@@ -286,13 +287,18 @@ int main(int argc, char** argv) {
       success = false;
     }
     if (args.contains("--check-project")) {
-      mw->show();
-      app->processEvents();
-      if (!mw->isVisible() || !mw->windowHandle()) {
-        qCritical("The main window could not be opened");
-        success = false;
-      }
-      success = RegressionChecks::projectRoundTrip(*mw) && success;
+      QTimer::singleShot(0, mw, [app, mw] {
+        qInfo("Opening the main window");
+        mw->show();
+        if (!mw->isVisible() || !mw->windowHandle()) {
+          qCritical("The main window could not be opened");
+          app->exit(EXIT_FAILURE);
+          return;
+        }
+        app->exit(RegressionChecks::projectRoundTrip(*mw) ? EXIT_SUCCESS
+                                                         : EXIT_FAILURE);
+      });
+      success = app->exec() == EXIT_SUCCESS && success;
     }
     if (args.contains("--check-import"))
       success = RegressionChecks::delimitedImport() && success;
