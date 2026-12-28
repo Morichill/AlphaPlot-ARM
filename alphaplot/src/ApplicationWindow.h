@@ -44,12 +44,10 @@ class QCloseEvent;
 class QDropEvent;
 class QTimerEvent;
 class QDragEnterEvent;
-class QTranslator;
 class QDockWidget;
 class QAction;
 class QActionGroup;
 class QLineEdit;
-class QTranslator;
 class QToolButton;
 class QShortcut;
 class QMenu;
@@ -84,10 +82,6 @@ class PropertyBrowser;
 class AxisRect2D;
 class Curve2D;
 class Function2DDialog;
-
-#ifndef TS_PATH
-#define TS_PATH (qApp->applicationDirPath() + "/translations")
-#endif
 
 /* brief AlphaPlot's main window.
  *
@@ -177,8 +171,6 @@ class ApplicationWindow : public QMainWindow,
     ScatterXYError = 27
   };
 
-  QTranslator* appTranslator;
-  QTranslator* qtTranslator;
 #ifdef SCRIPTING_CONSOLE
   ConsoleWidget* consoleWindow;
 #endif
@@ -678,9 +670,6 @@ class ApplicationWindow : public QMainWindow,
 #endif
 
   void parseCommandLineArguments(const QStringList& args);
-  void createLanguagesList();
-  void switchToLanguage(int param);
-  void switchToLanguage(const QString& locale);
 
   bool alreadyUsedName(const QString& label);
   bool projectHas2DPlots();
@@ -960,7 +949,6 @@ class ApplicationWindow : public QMainWindow,
   QColor tableHeaderColor;
   QString projectname;
   QString columnSeparator;
-  QString appLanguage;
   QString configFilePath;
   QString logInfo;
   QString fitPluginsPath;
@@ -984,7 +972,6 @@ class ApplicationWindow : public QMainWindow,
   bool orthogonal3DPlots;
   bool autoscale3DPlots;
   QStringList plot3DColors;
-  QStringList locales;
   // user-defined functions;
   QStringList functions;
   // user functions for parametric and polar plots
@@ -1025,7 +1012,6 @@ class ApplicationWindow : public QMainWindow,
   // The scripting language to use for new projects.
   QString defaultScriptingLang;
   /// location of translation resources
-  QString qmPath;
 #ifdef SEARCH_FOR_UPDATES
   bool autoSearchUpdates;
   // Return true if an auto search for updates was performed on start-up

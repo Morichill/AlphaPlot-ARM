@@ -31,10 +31,12 @@
 
 #include <QDate>
 #include <QIcon>
+#include <QLocale>
 #include <QMessageBox>
 #include <QMetaEnum>
 #include <QMetaObject>
 #include <QObject>
+#include <QSettings>
 #include <QtDebug>
 
 const int AlphaPlot::AlphaPlot_versionNo = 1030000;
@@ -78,6 +80,16 @@ QString AlphaPlot::originalAuthorWithMail() {
 }
 
 QStringList AlphaPlot::getLocales() { return locales_; }
+
+QString AlphaPlot::savedInterfaceLanguage() {
+  const QString saved = QSettings().value("General/Language").toString();
+  if (locales_.contains(saved)) return saved;
+
+  const QString system = QLocale::system().name().toLower().replace('_', '-');
+  if (locales_.contains(system)) return system;
+  const QString language = system.section('-', 0, 0);
+  return locales_.contains(language) ? language : "en";
+}
 
 void AlphaPlot::setLocales(QStringList locales) { locales_ = locales; }
 

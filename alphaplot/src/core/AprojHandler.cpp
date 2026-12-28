@@ -3,6 +3,7 @@
 #include <QFile>
 #include <QMdiSubWindow>
 #include <QMessageBox>
+#include <QSaveFile>
 
 #include "2Dplot/Layout2D.h"
 #include "3Dplot/Layout3D.h"
@@ -440,46 +441,30 @@ Folder *AprojHandler::readxmlstream(ApplicationWindow *app, QFile *file,
 }
 
 QFile *AprojHandler::openCompressedFile(const QString &filename) {
-  QTemporaryFile *tempfile = new QTemporaryFile;
-  std::unique_ptr<QFile> file = std::unique_ptr<QFile>(new QFile(filename));
-  if (!file->open(QIODevice::ReadOnly) || !tempfile->open()) {
+  QFile file(filename);
+  auto tempfile = std::make_unique<QTemporaryFile>();
+  if (!file.open(QIODevice::ReadOnly) || !tempfile->open()) {
     qDebug() << "unable to open " << filename;
-    delete tempfile;
     return nullptr;
   }
-  std::unique_ptr<QByteArray> bytearray =
-      std::unique_ptr<QByteArray>(new QByteArray);
-
-  *bytearray.get() = file->readAll();
-  tempfile->write(qUncompress(*bytearray.get()));
-  bytearray->clear();
+  const QByteArray contents = qUncompress(file.readAll());
+  if (contents.isEmpty() || tempfile->write(contents) != contents.size())
+    return nullptr;
   tempfile->reset();
-  return tempfile;
+  return tempfile.release();
 }
 
 bool AprojHandler::saveproject(const QString &filename, Folder *folder) {
-  bool compress = false;
-  if (filename.endsWith(".gz")) compress = true;
-
-  std::unique_ptr<XmlStreamWriter> xmlwriter;
-  std::unique_ptr<QFile> file = std::unique_ptr<QFile>(new QFile(filename));
-  if (!file->open(QIODevice::WriteOnly | QIODevice::Text)) {
-    qDebug() << "failed to open xml file for writing";
+  const bool compress = filename.endsWith(".gz", Qt::CaseInsensitive);
+  QSaveFile file(filename);
+  if (!file.open(QIODevice::WriteOnly)) {
+    qWarning() << "Unable to open project for saving:" << file.errorString();
     return false;
   }
-  std::unique_ptr<QByteArray> bytearray =
-      std::unique_ptr<QByteArray>(new QByteArray);
 
-  if (!compress) {
-    // Uncompressed file save
-    xmlwriter =
-        std::unique_ptr<XmlStreamWriter>(new XmlStreamWriter(file.get()));
-  } else {
-    // Compressed file save
-    bytearray = std::unique_ptr<QByteArray>(new QByteArray);
-    xmlwriter =
-        std::unique_ptr<XmlStreamWriter>(new XmlStreamWriter(bytearray.get()));
-  }
+  QByteArray contents;
+  auto xmlwriter = compress ? std::make_unique<XmlStreamWriter>(&contents)
+                            : std::make_unique<XmlStreamWriter>(&file);
 
   xmlwriter->setAutoFormatting(false);
   Folder *root = folder;
@@ -498,12 +483,13 @@ bool AprojHandler::saveproject(const QString &filename, Folder *folder) {
   xmlwriter->writeEndElement();
   xmlwriter->writeEndElement();
   xmlwriter->writeEndDocument();
-  // Compressed file
+  if (xmlwriter->hasError()) return false;
   if (compress) {
-    file->write(qCompress(*bytearray.get()));
+    const QByteArray compressed = qCompress(contents);
+    if (compressed.isEmpty() || file.write(compressed) != compressed.size())
+      return false;
   }
-  file->commitTransaction();
-  return true;
+  return file.commit();
 }
 
 void AprojHandler::saveTreeRecursive(Folder *folder,

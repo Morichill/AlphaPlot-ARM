@@ -111,6 +111,7 @@ class AlphaPlot : public QObject {
 
   static QString originalAuthorWithMail();
   static QStringList getLocales();
+  static QString savedInterfaceLanguage();
   static void setLocales(QStringList locales);
 
  private:

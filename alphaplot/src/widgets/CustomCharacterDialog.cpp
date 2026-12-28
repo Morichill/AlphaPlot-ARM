@@ -8,7 +8,7 @@
 CustomCharacterDialog::CustomCharacterDialog(QWidget *parent)
     : QDialog(parent), ui(new Ui_CustomCharacterDialog) {
   ui->setupUi(this);
-  setWindowTitle("Custom Char");
+  setWindowTitle(tr("Custom Character"));
   QRegularExpression rxThreeHexAtTheEnd("(?:[0-9a-fA-F]{5})");
   QRegularExpressionValidator *validator = new QRegularExpressionValidator(rxThreeHexAtTheEnd, this);
   ui->lineEdit->setValidator(validator);

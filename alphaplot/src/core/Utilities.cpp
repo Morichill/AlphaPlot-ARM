@@ -20,7 +20,6 @@
 
 #include <QDateTime>
 #include <QDebug>
-#include <QProcess>
 #include <QStringList>
 #include <QSysInfo>
 #include <cmath>
@@ -29,95 +28,19 @@
 #include <QApplication>
 #include <QStyle>
 
-#ifdef Q_OS_WIN
-#include <assert.h>
-#include <windows.h>
-#endif
-
 double Utilities::rgbRandomSeed_ = static_cast<double>(rand()) / RAND_MAX;
 int Utilities::rgbCounter_ = 0;
 
-int Utilities::getWordSizeApp() {
-#if defined(Q_BUILD_64)
-  return 64;
-#elif defined(Q_BUILD_32)
-  return 32;
-#else
-  return 0;
-#endif
-}
+int Utilities::getWordSizeApp() { return QSysInfo::WordSize; }
 
 QString Utilities::getOperatingSystem() { return QSysInfo::prettyProductName(); }
 
 int Utilities::getWordSizeOfOS() {
-#if defined(Q_OS_WIN64)
-  return 64;  // 64-bit process running on 64-bit windows
-#elif defined(Q_OS_WIN32)
-
-  // determine if 32-bit process running on 64-bit windows in WOW64 emulation
-  // or 32-bit process running on 32-bit windows
-  // default bIsWow64 to false for 32-bit process on 32-bit windows
-
-  BOOL bIsWow64 = false;  // must default to false
-  typedef BOOL(WINAPI * LPFN_ISWOW64PROCESS)(HANDLE, PBOOL);
-
-  LPFN_ISWOW64PROCESS fnIsWow64Process = (LPFN_ISWOW64PROCESS)GetProcAddress(
-      GetModuleHandle(L"kernel32"), "IsWow64Process");
-
-  if (NULL != fnIsWow64Process) {
-    if (!fnIsWow64Process(GetCurrentProcess(), &bIsWow64)) {
-      assert(false);  // something went majorly wrong
-    }
-  }
-  return bIsWow64 ? 64 : 32;
-
-#elif defined(Q_OS_LINUX)
-  // http://stackoverflow.com/questions/246007/how-to-determine-whether-
-  // a-given-linux-is-32-bit-or-64-bit
-  QString exe(QLatin1String("getconf"));
-  QStringList args;
-  args << QLatin1String("LONG_BIT");
-  QProcess proc;
-  proc.setEnvironment(QProcess::systemEnvironment());
-  proc.start(exe, args);
-  if (proc.waitForStarted() && proc.waitForFinished()) {
-    QByteArray info = proc.readAll();
-    info.replace('\n', "");
-    return info.toInt();
-  }
-
-  return 0;  // failed
-
-#elif defined(Q_OS_UNIX) || defined(Q_OS_MAC)
-  QString exe(QLatin1String("uname"));
-  QStringList args;
-  args << QLatin1String("-m");
-  QProcess proc;
-  proc.setEnvironment(QProcess::systemEnvironment());
-  proc.start(exe, args);
-  if (proc.waitForStarted() && proc.waitForFinished()) {
-    QByteArray info = proc.readAll();
-    info.replace('\n', "");
-    if (info.indexOf("x86_64") >= 0)
-      return 64;
-    else if (info.indexOf("amd64") >= 0)
-      return 64;
-    else if (info.indexOf("ia64") >= 0)
-      return 64;
-    else if (info.indexOf("ppc64") >= 0)
-      return 64;
-    else if (info.indexOf("i386") >= 0)
-      return 32;
-    else if (info.indexOf("i686") >= 0)
-      return 32;
-    else if (info.indexOf("x86") >= 0)
-      return 32;
-  }
-
-  return 0;  // failed
-#else
-  return 0;  // unknown
-#endif
+  const QString architecture = QSysInfo::currentCpuArchitecture();
+  if (architecture.isEmpty()) return 0;
+  if (architecture.contains("64") || architecture.startsWith("s390x"))
+    return 64;
+  return 32;
 }
 
 QColor Utilities::getRandColorGoldenRatio(const ColorPal& colpal) {

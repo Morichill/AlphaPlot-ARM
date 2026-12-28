@@ -5,7 +5,8 @@ DEFINES += QCUSTOMPLOT_USE_OPENGL
 
 # Qt modules
 QT += core gui widgets opengl network svg
-QT += printsupport datavisualization
+QT += printsupport datavisualization xml
+qtHaveModule(openglwidgets): QT += openglwidgets
 
 # Qt 6 specific modules
 greaterThan(QT_MAJOR_VERSION, 5) | greaterThan(QT_VERSION_MAJOR, 5) {
@@ -18,20 +19,14 @@ greaterThan(QT_MAJOR_VERSION, 5) | greaterThan(QT_VERSION_MAJOR, 5) {
 CONFIG += c++17
 CONFIG += qt warn_on exceptions opengl thread
 
-
 INCLUDEPATH += alphaplot alphaplot/src ../data/translations
 
 include(muparser.pri)
 include(sourcefiles.pri)
+INCLUDEPATH += $$PWD/../test
+HEADERS += ../test/RegressionChecks.h
+SOURCES += ../test/RegressionChecks.cpp
 include(../config.pri)
-
-# detect application build mode(not proper)
-contains(QMAKE_HOST.arch, x86_64):{
-DEFINES += Q_BUILD_64
-}
-contains(QMAKE_HOST.arch, i386):{
-DEFINES += Q_BUILD_32
-}
 
 #############################################################################
 ###################### BASIC PROJECT PROPERTIES #############################
@@ -78,48 +73,12 @@ win32 {
 }
 
 ###################### TRANSLATIONS #########################################
-TRANSLATIONS     = ../data/translations/alphaplot_de.ts \
-                   ../data/translations/alphaplot_es.ts \
-                   ../data/translations/alphaplot_fr.ts \
-                   ../data/translations/alphaplot_ru.ts \
-                   ../data/translations/alphaplot_ja.ts \
-                   ../data/translations/alphaplot_sv.ts \
-                   ../data/translations/alphaplot_pt-br.ts \
-                   ../data/translations/alphaplot_cs.ts \
-                   ../data/translations/alphaplot_cs-alt.ts \
-
-exists(../data/translations/alphaplot_de.ts) {
-  translationfiles.files   = ../data/translations/alphaplot_de.qm \
-                             ../data/translations/alphaplot_es.qm \
-                             ../data/translations/alphaplot_fr.qm \
-                             ../data/translations/alphaplot_ru.qm \
-                             ../data/translations/alphaplot_ja.qm \
-                             ../data/translations/alphaplot_sv.qm \
-                             ../data/translations/alphaplot_pt-br.qm \
-                             ../data/translations/alphaplot_cs.qm \
-                             ../data/translations/alphaplot_cs-alt.qm \
-
-  unix: tstarget.target  = ../data/translations/alphaplot_de.qm
-  win32: tstarget.target = ..\data\translations\alphaplot_de.qm
-
-  tstarget.commands = (! test -w ../data/translations/alphaplot_de.ts || \
-  $$LUPDATE_BIN src/*.cpp -ts ../data/translations/*.ts) && \
-  $$LRELEASE_BIN ../data/translations/*.ts
-
-  QMAKE_EXTRA_TARGETS     += tstarget
-  QMAKE_CLEAN             += $$translationfiles.files
-
-# comment out for now to get rid of AlphaPlot compile time error
-#  PRE_TARGETDEPS          += ../data/translations/alphaplot_de.qm
-}
-
-!exists(../data/translations/alphaplot_de.ts){
-  message("=======================================")
-  message("Could not find translation (.ts) files.")
-  message("=======================================")
-}
-
-INSTALLS        += translationfiles
+TRANSLATIONS = $$files($$PWD/../data/translations/alphaplot_*.ts)
+CONFIG += embed_translations
+QM_FILES_RESOURCE_PREFIX = /translations
+load(lrelease)
+# qmake cannot discover dependencies on generated QM files in a clean build.
+rcc.depends += $$QM_FILES
 
 ###################### DOCUMENTATION ########################################
 documentation.files += ../data/manual \

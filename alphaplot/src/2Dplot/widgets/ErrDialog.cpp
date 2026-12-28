@@ -147,7 +147,7 @@ ErrDialog::ErrDialog(QWidget *parent, AxisRect2D *axisrect, Qt::WindowFlags fl)
   standardBox->setText(tr("Standard Deviation of Data"));
   yErrBox->setText(tr("&Y Error Bars"));
   buttonCancel->setText(tr("&Close"));
-  columnBox->setText("Existing column");
+  columnBox->setText(tr("Existing column"));
 
   plotNames();
   errorColumnNames();

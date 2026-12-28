@@ -33,17 +33,10 @@ AlphaPlot is an open-source project that has been made possible due to the gener
 |<img width="500" alt="" src="data/screenshots/example7.png">|  <img width="500" alt="" src="data/screenshots/example8.png">|<img width="500" alt="" src="data/screenshots/example9.png">|
 
 # Installation
-Get the code (if you haven't already):
 
-    git clone https://github.com/narunlifescience/AlphaPlot.git 
-
-Compile and install:
-
-    qmake
-    make 
-    sudo make install
-
-For Windows/OSX see [installation notes](data/INSTALL.md)
+See the [build and validation notes](data/INSTALL.md) for Windows, Linux and macOS.
+The [development roadmap](data/ROADMAP.ru.md) covers competitor research, quality
+checks and performance work.
 
 Opening an issue
 ----------------

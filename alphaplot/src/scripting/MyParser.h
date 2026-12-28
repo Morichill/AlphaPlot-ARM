@@ -52,6 +52,7 @@ using namespace mu;
 class MyParser : public Parser {
  public:
   MyParser();
+  static void configureLocale(mu::Parser &parser);
 
   static QStringList functionsList();
   static QString explainFunction(int index);

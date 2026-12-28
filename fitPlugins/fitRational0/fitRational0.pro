@@ -1,5 +1,4 @@
 QMAKE_PROJECT_DEPTH = 0
-linux-g++-64: libsuff=64
 
 include(../../config.pri)
 TARGET            = fitRational0
@@ -13,14 +12,7 @@ CONFIG           += dll
 DESTDIR           = ../
 
 INSTALLS += target
-unix {
-    contains(CONFIG, flatpak): target.path = /app/lib$${libsuff}/AlphaPlot/plugins
-    else: target.path = /usr/lib$${libsuff}/AlphaPlot/plugins
-}
-win32: target.path = ../../output/plugins
-
-
-unix:LIBS += -L/usr/lib$${libsuff} -lgsl -lgslcblas
-#unix:LIBS += /usr/lib/libgsl.a /usr/lib/libgslcblas.a
+target.path = $$plugins.path
+unix:contains(CONFIG, flatpak): target.path = /app/lib/AlphaPlot/plugins
 
 SOURCES += fitRational0.cpp

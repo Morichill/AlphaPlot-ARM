@@ -106,7 +106,6 @@
 #include <QTextStream>
 #include <QToolBar>
 #include <QToolButton>
-#include <QTranslator>
 #include <QTreeWidget>
 #include <QTreeWidgetItem>
 #include <QUndoStack>
@@ -951,7 +950,6 @@ ApplicationWindow::ApplicationWindow()
 
   loadSettings();
   setAppColors();
-  createLanguagesList();
 
   connect(scriptEnv, &ScriptingEnv::error, this,
           &ApplicationWindow::scriptError);
@@ -1711,9 +1709,6 @@ Layout3D *ApplicationWindow::newPlot3D(const QString &formula, const double xl,
                                        const double xr, const double yl,
                                        const double yr, const double zl,
                                        const double zr) {
-  QString label = generateUniqueName(tr("Graph"));
-
-  Layout3D *layout = newGraph3D(Graph3DCommon::Plot3DType::Surface, label);
   Graph3DCommon::Function3DData funcdata;
   funcdata.function = formula;
   funcdata.xl = xl;
@@ -1724,8 +1719,11 @@ Layout3D *ApplicationWindow::newPlot3D(const QString &formula, const double xl,
   funcdata.zu = zr;
   funcdata.xpoints = 50;
   funcdata.ypoints = 50;
-  layout->getSurface3DModifier()->setfunctiondata(
-      generateFunction3ddata(funcdata), funcdata);
+  auto *data = generateFunction3ddata(funcdata);
+  if (!data) return nullptr;
+
+  Layout3D *layout = newGraph3D(Graph3DCommon::Plot3DType::Surface);
+  layout->getSurface3DModifier()->setfunctiondata(data, funcdata);
 
   emit modified();
   return layout;
@@ -1745,11 +1743,10 @@ Layout3D *ApplicationWindow::newPlot3D(const QString &caption,
                                        const double zr) {
   Layout3D *layout = newPlot3D(formula, xl, xr, yl, yr, zl, zr);
 
-  QString label = caption;
-  while (alreadyUsedName(label)) label = layout->name();
-
-  layout->setWindowTitle(label);
-  layout->setName(label);
+  if (layout && !caption.isEmpty() && !alreadyUsedName(caption)) {
+    layout->setWindowTitle(caption);
+    layout->setName(caption);
+  }
   return layout;
 }
 
@@ -3031,7 +3028,7 @@ void ApplicationWindow::importASCII(const QStringList &files, int import_mode,
         int missing_columns = temp->columnCount() - table->columnCount();
         for (int col = 0; col < missing_columns; col++) {
           Column *new_col = new Column(
-              tr("new_by_import") + QString::number(col + 1),
+              tr("Imported column %1").arg(col + 1),
               local_convert_to_numeric ? AlphaPlot::Numeric : AlphaPlot::Text);
           new_col->setPlotDesignation(AlphaPlot::Y);
           table->d_future_table->addChild(new_col);
@@ -3304,9 +3301,6 @@ void ApplicationWindow::loadSettings() {
   glowcolor_ = settings.value("Color", "red").value<QColor>();
   glowradius_ = settings.value("Radius", 8).toDouble();
   settings.endGroup();
-  appLanguage =
-      settings.value("Language", QLocale::system().name().section('_', 0, 0))
-          .toString();
   show_windows_policy = static_cast<ShowWindowsPolicy>(
       settings.value("ShowWindowsPolicy", ApplicationWindow::ActiveFolder)
           .toInt());
@@ -3412,6 +3406,8 @@ void ApplicationWindow::loadSettings() {
 #else  // defined PLUGIN_PATH
   fitPluginsPath = defaultFitPluginsPath;
 #endif
+  if (QDir::isRelativePath(fitPluginsPath))
+    fitPluginsPath = QDir(qApp->applicationDirPath()).absoluteFilePath(fitPluginsPath);
 
 #ifdef Q_OS_WIN
   templatesDir =
@@ -3662,7 +3658,6 @@ void ApplicationWindow::saveSettings() {
   settings.setValue("Color", glowcolor_);
   settings.setValue("Radius", glowradius_);
   settings.endGroup();
-  settings.setValue("Language", appLanguage);
   settings.setValue("ShowWindowsPolicy", show_windows_policy);
   settings.setValue("RecentProjects", recentProjects);
   settings.setValue("Style", appStyle);
@@ -6479,40 +6474,28 @@ ApplicationWindow::generateFunctiondata(const int type,
 QList<QPair<QPair<double, double>, double>>
     *ApplicationWindow::generateFunction3ddata(
         const Graph3DCommon::Function3DData &funcdata) {
-  QList<QPair<QPair<double, double>, double>> *data =
-      new QList<QPair<QPair<double, double>, double>>();
-  QString name = "surface3d";
+  if (funcdata.xpoints < 2 || funcdata.ypoints < 2) return nullptr;
+
+  auto data = std::make_unique<QList<QPair<QPair<double, double>, double>>>();
+  data->reserve(static_cast<qsizetype>(funcdata.xpoints) * funcdata.ypoints);
   std::unique_ptr<Script> script(
-      scriptEnv->newScript(funcdata.function, 0, name));
-  QObject::connect(script.get(),
-                   SIGNAL(error(const QString &, const QString &, int)), this,
-                   SLOT(scriptError(const QString &, const QString &, int)));
-  const double points = funcdata.xpoints;
-  const double xstep =
-      (funcdata.xu - funcdata.xl) / static_cast<double>(points - 1);
-  const double ystep =
-      (funcdata.yu - funcdata.yl) / static_cast<double>(points - 1);
-  for (int i = 0; i < points; i++) {
-    double x = qMin(funcdata.xu, i * xstep + funcdata.xl);
-    for (int j = 0; j < points; j++) {
-      double y = qMin(funcdata.yu, j * ystep + funcdata.yl);
-      script->setDouble(x, QString("x").toUtf8().constData());
-      script->setDouble(y, QString("y").toUtf8().constData());
-      QVariant result = script->eval();
-      if (result.type() != QVariant::Double) {
-        delete data;
-        data = nullptr;
-        return data;
-      } else {
-        QPair<QPair<double, double>, double> tuple;
-        tuple.first.first = x;
-        tuple.first.second = y;
-        tuple.second = result.toDouble();
-        data->append(tuple);
-      }
+      scriptEnv->newScript(funcdata.function, nullptr, "surface3d"));
+  connect(script.get(), &Script::error, this, &ApplicationWindow::scriptError);
+
+  const double xstep = (funcdata.xu - funcdata.xl) / (funcdata.xpoints - 1);
+  const double ystep = (funcdata.yu - funcdata.yl) / (funcdata.ypoints - 1);
+  for (int i = 0; i < funcdata.xpoints; ++i) {
+    const double x = qMin(funcdata.xu, i * xstep + funcdata.xl);
+    if (!script->setDouble(x, "x")) return nullptr;
+    for (int j = 0; j < funcdata.ypoints; ++j) {
+      const double y = qMin(funcdata.yu, j * ystep + funcdata.yl);
+      if (!script->setDouble(y, "y")) return nullptr;
+      const QVariant result = script->eval();
+      if (result.userType() != QMetaType::Double) return nullptr;
+      data->append(qMakePair(qMakePair(x, y), result.toDouble()));
     }
   }
-  return data;
+  return data.release();
 }
 
 void ApplicationWindow::clearLogInfo() {
@@ -7017,11 +7000,6 @@ void ApplicationWindow::updateGeneralApplicationOptions() {
   QColor nglowcolor = settings.value("Color", "red").value<QColor>();
   double nglowradius = settings.value("Radius", 8).toDouble();
   settings.endGroup();
-  QString napplanguage =
-      settings.value("Language", QLocale::system().name().section('_', 0, 0))
-          .toString();
-  QString ndefaultscriptinglang =
-      settings.value("ScriptingLang", "muParser").toString();
   bool nautosave = settings.value("AutoSave", true).toBool();
   int nautosavetime = settings.value("AutoSaveTime", 15).toInt();
   int nundolimit = settings.value("UndoLimit", 10).toInt();
@@ -7238,11 +7216,8 @@ void ApplicationWindow::parseCommandLineArguments(const QStringList &args) {
 #endif
       exit(0);
     } else if (str.startsWith("--lang=") || str.startsWith("-l=")) {
-      QStringList localesplits = str.split("=");
-      QString locale = localesplits.at(1).trimmed();
-      if (locales.contains(locale)) switchToLanguage(locale);
-
-      if (!locales.contains(locale))
+      const QString locale = str.section('=', 1).trimmed();
+      if (!AlphaPlot::getLocales().contains(locale))
         QMessageBox::critical(
             this, tr("Error"),
             tr("<b> %1 </b>: Wrong locale option or no translation available!")
@@ -7317,90 +7292,6 @@ void ApplicationWindow::parseCommandLineArguments(const QStringList &args) {
       a->workingDir = workingDir;
       close();
     }
-  }
-}
-
-void ApplicationWindow::createLanguagesList() {
-  appTranslator = new QTranslator(this);
-  qtTranslator = new QTranslator(this);
-  qApp->installTranslator(appTranslator);
-  qApp->installTranslator(qtTranslator);
-
-  qmPath = TS_PATH;
-
-  QString lng;   // lang, as en_GB
-  QString slng;  // short lang, as en
-  lng = QLocale().name();
-  {
-    if (lng == "C") lng = "en";
-    int i = lng.indexOf(QString("."));
-    if (i >= 0) lng = lng.left(i);
-    i = lng.indexOf(QString("_"));
-    if (i >= 0)
-      slng = lng.left(i);
-    else
-      slng = lng;
-  }
-  if (slng.size() > 2) slng = slng.left(2);
-
-  QDir dir(qmPath);
-  QStringList fileNames = dir.entryList(QStringList("alphaplot_*.qm"));
-  if (fileNames.size() == 0) {
-    // fall back to looking in the executable's directory
-    qmPath = QFileInfo(QCoreApplication::applicationFilePath()).path() +
-             "/translations";
-    dir.setPath(qmPath);
-    fileNames = dir.entryList(QStringList("alphaplot_*.qm"));
-  }
-  for (int i = 0; i < static_cast<int>(fileNames.size()); i++) {
-    QString locale = fileNames[i];
-    locale = locale.mid(locale.indexOf('_') + 1);
-    locale.truncate(locale.indexOf('.'));
-    locales.push_back(locale);
-  }
-  locales.push_back("en");
-  locales.sort();
-  AlphaPlot::setLocales(locales);
-
-  if (appLanguage != "en") {
-    if (!appTranslator->load("alphaplot_" + appLanguage, qmPath))
-      if (!appTranslator->load("alphaplot_" + appLanguage))
-        if (!appTranslator->load("alphaplot_" + lng, qmPath))
-          if (!appTranslator->load("alphaplot_" + lng))
-            if (!appTranslator->load("alphaplot_" + slng, qmPath))
-              appTranslator->load("alphaplot_" + slng);
-    if (!qtTranslator->load("qt_" + appLanguage, qmPath + "/qt"))
-      if (!qtTranslator->load("qt_" + appLanguage))
-        if (!qtTranslator->load("qt_" + lng, qmPath + "/qt"))
-          if (!qtTranslator->load("qt_" + lng))
-            if (!qtTranslator->load("qt_" + slng, qmPath + "/qt"))
-              qtTranslator->load("qt_" + slng);
-  }
-}
-
-void ApplicationWindow::switchToLanguage(int param) {
-  if (param < static_cast<int>(locales.size()))
-    switchToLanguage(locales[param]);
-}
-
-void ApplicationWindow::switchToLanguage(const QString &locale) {
-  if (!locales.contains(locale) || appLanguage == locale) return;
-
-  appLanguage = locale;
-  if (locale == "en") {
-    qApp->removeTranslator(appTranslator);
-    qApp->removeTranslator(qtTranslator);
-    delete appTranslator;
-    delete qtTranslator;
-    appTranslator = new QTranslator(this);
-    qtTranslator = new QTranslator(this);
-    qApp->installTranslator(appTranslator);
-    qApp->installTranslator(qtTranslator);
-  } else {
-    if (!appTranslator->load("AlphaPlot_" + appLanguage, qmPath))
-      appTranslator->load("AlphaPlot_" + appLanguage);
-    if (!qtTranslator->load("qt_" + appLanguage, qmPath + "/qt"))
-      qtTranslator->load("qt_" + appLanguage);
   }
 }
 

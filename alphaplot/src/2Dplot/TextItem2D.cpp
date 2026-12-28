@@ -223,7 +223,7 @@ bool TextItem2D::load(XmlStreamReader *xmlreader) {
     if (ok)
       setText(itemtext);
     else {
-      setText("Text");
+      setText(tr("Text"));
       xmlreader->raiseWarning(tr("TextItem2D text property setting error"));
     }
 

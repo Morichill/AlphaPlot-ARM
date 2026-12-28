@@ -145,8 +145,8 @@ AddPlot2DDialog::AddPlot2DDialog(QWidget *parent, AxisRect2D *axisrect,
   vl2->addWidget(boxYaxis_);
   groupBox_ = new QGroupBox(tr("Row Select"));
   vl2->addWidget(groupBox_);
-  rowFromLabel_ = new QLabel("From");
-  rowToLabel_ = new QLabel("To");
+  rowFromLabel_ = new QLabel(tr("From"));
+  rowToLabel_ = new QLabel(tr("To"));
   rowFromBox_ = new QSpinBox();
   rowToBox_ = new QSpinBox();
   QHBoxLayout *froml = new QHBoxLayout;
