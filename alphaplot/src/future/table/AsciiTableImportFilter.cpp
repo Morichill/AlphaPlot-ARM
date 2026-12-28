@@ -29,16 +29,15 @@
 
 #include "table/AsciiTableImportFilter.h"
 
+#include <QIODevice>
 #include <QLocale>
-#include <QStringList>
-#include <QTextStream>
 #include <QStringDecoder>
+#include <QStringList>
 
-#include <iostream>
+#include <memory>
 #include <vector>
 
 #include "core/column/Column.h"
-#include "core/datatypes/String2DoubleFilter.h"
 #include "lib/IntervalAttribute.h"
 #include "table/future_Table.h"
 using namespace std;
@@ -51,8 +50,7 @@ QStringList AsciiTableImportFilter::fileExtensions() const {
 }
 
 namespace {
-// redirect to QIODevice's readLine so that we can override it to handle '\r'
-// line terminators
+// Read rows terminated by LF, CRLF or bare CR.
 struct AlphaPlotTextStream {
   QIODevice& input;
   bool good;
@@ -67,17 +65,15 @@ struct AlphaPlotTextStream {
     char c;
     QByteArray bytes;
 
-    while ((good = input.getChar(&c))) switch (c) {
-        case '\r':
-          if (input.getChar(&c) && c != '\n')  // eat \n following \r
-            input.ungetChar(c);
-          goto breakLoop;
-        case '\n':
-          goto breakLoop;
-        default:
-          bytes += c;
-      };
-  breakLoop:
+    while ((good = input.getChar(&c))) {
+      if (c == '\r') {
+        if (input.getChar(&c) && c != '\n') input.ungetChar(c);
+        break;
+      }
+      if (c == '\n') break;
+      bytes += c;
+    }
+
     if (firstRow && bytes.startsWith("\xEF\xBB\xBF")) bytes.remove(0, 3);
     firstRow = false;
     QStringDecoder decoder(QStringDecoder::Utf8, QStringConverter::Flag::Stateless);
@@ -97,42 +93,27 @@ struct AlphaPlotTextStream {
 };
 
 template <class C>
-C conv(const QString& x, const QLocale locale, bool* valid);
+C conv(const QString& x, const QLocale& locale, bool* valid);
 template <>
-QString conv<QString>(const QString& x, const QLocale locale, bool* valid) {
-  Q_UNUSED(locale)
+QString conv<QString>(const QString& x, const QLocale&, bool* valid) {
   *valid = true;
   return x;
 }
 template <>
-double conv<double>(const QString& x, const QLocale locale, bool* valid) {
+double conv<double>(const QString& x, const QLocale& locale, bool* valid) {
   return locale.toDouble(x, valid);
 }
-// we are not using float for now
-/*template <>
-float conv<float>(const QString& x) {
-  return x.toFloat();
-}*/
-
-template <class T>
-struct AP : public std::unique_ptr<T> {
-  AP() : std::unique_ptr<T>(new T) {}
-  AP(const AP& x) : std::unique_ptr<T>(new T(*x)) {}
-};
 
 template <class C>
 void readCols(QList<Column*>& cols, AlphaPlotTextStream& stream,
-              bool readColNames, QLocale locale) {
-  QStringList row, column_names;
-  int i = 0;
-
-  // read first row
-  row = stream.readRow();
-
+              bool readColNames, const QLocale& locale) {
+  QStringList row = stream.readRow();
   if (!stream && row == QStringList{QString()}) return;
 
+  QStringList columnNames;
   const int dataSize = row.size();
-  vector<AP<C>> data(dataSize);
+  vector<unique_ptr<C>> data(dataSize);
+  for (auto& column : data) column = make_unique<C>();
   vector<IntervalAttribute<bool>> invalidCells(dataSize);
   const auto appendCell = [&](int column, const QString &value, bool present) {
     bool valid = false;
@@ -142,10 +123,10 @@ void readCols(QList<Column*>& cols, AlphaPlotTextStream& stream,
   };
 
   if (readColNames) {
-    column_names = row;
+    columnNames = row;
   } else {
-    for (i = 0; i < dataSize; ++i) {
-      column_names << QString::number(i + 1);
+    for (int i = 0; i < dataSize; ++i) {
+      columnNames << QString::number(i + 1);
       appendCell(i, row[i], true);
     }
   }
@@ -153,13 +134,12 @@ void readCols(QList<Column*>& cols, AlphaPlotTextStream& stream,
   while (stream) {
     row = stream.readRow();
     if (!stream && row == QStringList{QString()}) break;
-    for (i = 0; i < dataSize; ++i)
+    for (int i = 0; i < dataSize; ++i)
       appendCell(i, row.value(i), i < row.size());
   }
 
-  for (i = 0; i < dataSize; ++i) {
-    cols << new Column(std::move(column_names[i]),
-                       unique_ptr<C>(std::move(data[i])),
+  for (int i = 0; i < dataSize; ++i) {
+    cols << new Column(std::move(columnNames[i]), std::move(data[i]),
                        std::move(invalidCells[i]));
     if (i == 0)
       cols.back()->setPlotDesignation(AlphaPlot::X);

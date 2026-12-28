@@ -441,20 +441,17 @@ Folder *AprojHandler::readxmlstream(ApplicationWindow *app, QFile *file,
 }
 
 QFile *AprojHandler::openCompressedFile(const QString &filename) {
-  QTemporaryFile *tempfile = new QTemporaryFile;
-  std::unique_ptr<QFile> file = std::unique_ptr<QFile>(new QFile(filename));
-  if (!file->open(QIODevice::ReadOnly) || !tempfile->open()) {
+  QFile file(filename);
+  auto tempfile = std::make_unique<QTemporaryFile>();
+  if (!file.open(QIODevice::ReadOnly) || !tempfile->open()) {
     qDebug() << "unable to open " << filename;
-    delete tempfile;
     return nullptr;
   }
-  const QByteArray contents = qUncompress(file->readAll());
-  if (contents.isEmpty() || tempfile->write(contents) != contents.size()) {
-    delete tempfile;
+  const QByteArray contents = qUncompress(file.readAll());
+  if (contents.isEmpty() || tempfile->write(contents) != contents.size())
     return nullptr;
-  }
   tempfile->reset();
-  return tempfile;
+  return tempfile.release();
 }
 
 bool AprojHandler::saveproject(const QString &filename, Folder *folder) {
